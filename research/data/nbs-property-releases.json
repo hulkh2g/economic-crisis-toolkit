@@ -1,0 +1,228 @@
+{
+  "source": "国家统计局数据发布目录",
+  "directory": "https://www.stats.gov.cn/sj/zxfb/",
+  "discoveredAt": "2026-11-25T18:00:27.245Z",
+  "scope": "2021年11月起目录可发现的房地产全国发布；不足1995年以来全史；每个文章须按正文发布日期及统计期重新校验。",
+  "releases": [
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901307.html",
+      "title": "2021年1—11月份全国房地产开发投资增长6.0%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901340.html",
+      "title": "2021年全国房地产开发投资增长4.4%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901405.html",
+      "title": "2022年1—2月份全国房地产开发投资增长3.7%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901430.html",
+      "title": "2022年1—3月份全国房地产开发投资增长0.7%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901463.html",
+      "title": "2022年1—4月份全国房地产开发投资下降2.7%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901489.html",
+      "title": "2022年1—5月份全国房地产开发投资下降4.0%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901516.html",
+      "title": "2022年1—6月份全国房地产开发投资下降5.4%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901551.html",
+      "title": "2022年1—7月份全国房地产开发投资下降6.4%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901582.html",
+      "title": "2022年1—8月份全国房地产开发投资下降7.4%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901618.html",
+      "title": "2022年1—9月份全国房地产开发投资下降8.0%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901654.html",
+      "title": "2022年1—10月份全国房地产开发投资下降8.8%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901681.html",
+      "title": "2022年1—11月份全国房地产开发投资下降9.8%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901712.html",
+      "title": "2022年全国房地产开发投资下降10.0%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
+      "title": "2023年1—2月份全国房地产开发投资下降5.7%"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202304/t20230418_1938709.html",
+      "title": "2023年1—3月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202305/t20230516_1939489.html",
+      "title": "2023年1—4月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202306/t20230615_1940629.html",
+      "title": "2023年1—5月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202308/t20230815_1941961.html",
+      "title": "2023年1—7月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202309/t20230915_1942847.html",
+      "title": "2023年1—8月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202310/t20231018_1943656.html",
+      "title": "2023年1—9月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202311/t20231115_1944529.html",
+      "title": "2023年1—10月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202312/t20231215_1945574.html",
+      "title": "2023年1—11月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202401/t20240116_1946623.html",
+      "title": "2023年全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202307/t20230715_1941273.html",
+      "title": "2023年上半年全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202403/t20240322_1948133.html",
+      "title": "2024年1—2月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202404/t20240416_1948571.html",
+      "title": "2024年1—3月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202405/t20240520_1950423.html",
+      "title": "2024年1—4月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202406/t20240617_1954711.html",
+      "title": "2024年1—5月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202407/t20240715_1955605.html",
+      "title": "2024年1—6月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202408/t20240815_1955982.html",
+      "title": "2024年1—7月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202409/t20240914_1956482.html",
+      "title": "2024年1—8月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202410/t20241018_1957040.html",
+      "title": "2024年1—9月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202411/t20241115_1957428.html",
+      "title": "2024年1—10月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202412/t20241216_1957761.html",
+      "title": "2024年1—11月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958328.html",
+      "title": "2024年全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202503/t20250317_1959016.html",
+      "title": "2025年1—2月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202504/t20250416_1959323.html",
+      "title": "2025年1—3月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959865.html",
+      "title": "2025年1—4月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960170.html",
+      "title": "2025年1—5月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960787.html",
+      "title": "2025年1—7月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961183.html",
+      "title": "2025年1—8月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961609.html",
+      "title": "2025年1—9月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961853.html",
+      "title": "2025年1—10月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251215_1962072.html",
+      "title": "2025年1—11月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962324.html",
+      "title": "2025年全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960410.html",
+      "title": "2025年上半年全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962785.html",
+      "title": "2026年1—2月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963327.html",
+      "title": "2026年1—3月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963729.html",
+      "title": "2026年1—4月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963950.html",
+      "title": "2026年1—5月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964126.html",
+      "title": "2026年1—6月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965053.html",
+      "title": "2026年1—7月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965310.html",
+      "title": "2026年1—8月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965615.html",
+      "title": "2026年1—9月份全国房地产市场基本情况"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965840.html",
+      "title": "2026年1—10月份全国房地产市场基本情况"
+    }
+  ]
+}

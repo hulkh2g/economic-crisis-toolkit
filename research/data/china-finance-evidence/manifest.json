@@ -1,0 +1,859 @@
+{
+  "checkedAt": "2026-11-26T17:57:07.028Z",
+  "through": "2026-11-27",
+  "documents": [
+    {
+      "year": 2026,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317235249469.htm",
+      "file": "098dad9d42734e58ec459e5e341948b9be6416be93b9bdbd5280285968153c8b.html",
+      "sha256": "bf54888f33eb230e229eeb9d199c8f517c91128e5dfb3518ea8baa35efbcfc4a",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/shrzgm/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/02/2026021416101512219.htm",
+      "file": "d4085a0847a50bef51ba8eaabcd91974810919a021e8ef006172d37eb3a0c4fb.html",
+      "sha256": "b795f57dddadd87bd2e38486c3ec2d3fa280155e226309aae296d4f8e81348bf",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570885/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111416250469423.htm",
+      "file": "1929a1f8310cd6cba2a349419d863288b5a42b7035e32dc8a8204552ee19b849.html",
+      "sha256": "96e12bc95fb75d2c15961058579a540da54c97131088e649478036aebd81093b",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225359/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110415542195680.htm",
+      "file": "9e5c1607156f83a1ee8e2fc059a46eb4f7c09eb5e3e0dc3e7fc711f601b25788.html",
+      "sha256": "bc292cb4bd48c6898aa5caf6f8b347cffe32655cd57b88ace7f7ff448f1c4ce6",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780804/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110416580445143.htm",
+      "file": "0690efd3caba3ea5fcc0dcaeda0e0154d0a0e7be9dd1991e70e4299b7f4bd566.html",
+      "sha256": "42f9a7f7c2aa2078b99e1064a53644338cc4f9ca6ce95c8ba0ca918af407089d",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458450/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110509593373628.htm",
+      "file": "6328de7e996dedf2192c3de2e248b10403cf1cdb0367172547674731170d264b.html",
+      "sha256": "adf75100453813027e48afa4866dfb7ac4bbb5103994f6c4749ab8acb4e49d31",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184110/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110510113682835.htm",
+      "file": "68fa8c6914060024da99b63e135e60760eb270379b7a08b81070a3c30592c42e.html",
+      "sha256": "3f0f1ff142a7c91dd0bdbbe08ad3683084c5994c05dad76751cf892676586f1c",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959051/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110511302371935.htm",
+      "file": "c09b98bcc0a526180fc4fe52d8b8c1aa0e4d75869c89b053792a23610cc8121c.html",
+      "sha256": "0d683a3bc999bbe9841385fcce23cf990f6d9be8a4debd9acd8bc4d16ccaf65a",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750282/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2019/01/2019011618533643491.htm",
+      "file": "2776685c345b6f81325ffb0aef4a844805797bb6f6c3a75e68486eeec132239b.html",
+      "sha256": "4f373cce7ab28565605c0b6a12efc67fe048c2c67c41e49f69f3fa20b91c74fd",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471757/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2018/04/2018041118102745057.htm",
+      "file": "4854a84cbdcc71529c60ee71353ecd3082666be0ab42ed120cdee1f7d28aeb86.html",
+      "sha256": "8afcfff4b94c7d0143d676b2655b384b0412d8e402bea0c730309b0d039090e4",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245811/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2018/04/2018041118065466576.htm",
+      "file": "603ecc964ceba06778a32038619224c987223475f43803a721b38f1fc7b8f6b4.html",
+      "sha256": "6587f5dfbaf169cbcb5679d332c193d2aacc114dc562ee6ecabed90f506d7d0f",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013639/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "社会融资规模",
+      "title": "社会融资规模增量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2018/04/2018041118034695174.htm",
+      "file": "cc111ca2bcac21a620bb2feab2fcea58e0e5f80931bc503ce83100fd6ec0a5bf.html",
+      "sha256": "e140808e5627de2500edfec397cf48c7e62f5fc4ff35a5df5036bacfdedb54b1",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161336/index.html"
+    },
+    {
+      "year": 2026,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317240340459.htm",
+      "file": "db7550e49d143fc256edd3de6b7c67da5366007546ce6802b3088861d3f2d2b3.html",
+      "sha256": "54ea3617e9d9642d668e8b7a4b9fdb2024d0f69f67ac876e80086dc3f8eb8338",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/shrzgm/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/02/2026021416101539242.htm",
+      "file": "097fc6f0c3fde7555cb83a6aee200c20964a4aa1adb4ddb3d3fa1a1826a4cd02.html",
+      "sha256": "fcf865f1e3e1f2b30dbdaf50fb553fc0d93205df6f716e3144ab03674d39b01c",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570885/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111416272086731.htm",
+      "file": "09e97da650f8097dd2032c447e36bbe8d0f3e990fcb2ad69cbcd8052f90ccb89.html",
+      "sha256": "2715666713c63ea6737fcdd492758c593bd96a5cc124755d174b98d5aadd0cb4",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225359/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110416000696359.htm",
+      "file": "eeea50ccca250ef539f1e214d7c36f32f4b50536a56a5a0bdfbd9be5f1df9753.html",
+      "sha256": "e41165c828b609ac4603a220853fa737a53ac61df0e011f91c0c2c559f1c72a5",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780804/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110417020995044.htm",
+      "file": "1f15356e03fa65a94a4262f2aa81801c498fbcc33d617b6bea00365b13f08e14.html",
+      "sha256": "409da139f784a6771aebaab6022d1c97b1112b5a37f2b546e24c1b9c36c8e12a",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458450/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110510031398134.htm",
+      "file": "f21bfce1ac3220134cfcee760cd1f3d98a2afab979478a776c669ca4a9b5c5a6.html",
+      "sha256": "122f549a812186e21c321df848d215331f6516d509f336e6f7b98823497167b0",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184110/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110510124316581.htm",
+      "file": "224274cf78329c053efbda6966e5531609c32ffd98ffd6c6bacdaa324ea870eb.html",
+      "sha256": "4e158881f47c97d389aa19a056b4760a07157fe63281d58b3706b1d1ef2b058e",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959051/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110511314310358.htm",
+      "file": "bd797e6b305d35bd48e226c7489cca9c28d7460c3dbe20a8e3d9670602cc683b.html",
+      "sha256": "4b2b5061d452be24ea5e8bec4643b142db4a80f0aeca2b7162c09761a4a848b3",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750282/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2019/01/2019011618550978711.htm",
+      "file": "0cd411b5bf36fc4aaf617cf4d8d7518dcf1674c9f20ac12c77ee0660f3d27da1.html",
+      "sha256": "c678e0ff853742dc70d6818c57e4067ed5f37ec1b6796852bcf6d1b9402a2599",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471757/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2018/04/2018041118111916933.htm",
+      "file": "6b7aa7fb5151987c42ae52774ff688511ddfa221f0602dff9712c9c057a5b750.html",
+      "sha256": "252d0639f9a5f8a33242040848f83096d9eb0289fa55cb81d0e4a225069ce421",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245811/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2018/04/2018041118085441632.htm",
+      "file": "9d6a101cd585febaac78e3e4df60542b004bd9d8ead6c6b347a3d9ad6306246b.html",
+      "sha256": "eaaae74fb3bb003fbd515b917bbbacf7a7d7eb30f183bbc669963b95f64c6b63",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013639/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "社会融资规模",
+      "title": "社会融资规模存量统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/fileDir/resource/cms/2016/02/2016022916041348863.htm",
+      "file": "3e1b9fb558dcecef0af68eda0e56597bcfd39b79f9d7da0d01a4672906cd0ff2.html",
+      "sha256": "51a2752669201c90c266b114d985d8878d90c0d0d20e90bcaa0d2b5e36add926",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161336/index.html"
+    },
+    {
+      "year": 2026,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317281660811.htm",
+      "file": "afbfdff4d39b910a71528caff79ddeefd74b55639ce6b5933af4f8cdf8a6fbd5.html",
+      "sha256": "e19e603ceeab83687c13ea50b2da9bf0ed4adca8ede1de8f36ba2b6e4973f72f",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrjgxdsztj/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026011516053141218.htm",
+      "file": "35e0fb03252618b858df62e2a469ad4bd1c46597d2a34e51736224912b4802cc.html",
+      "sha256": "b61aeb900c865cb195b0913acd3cada5f70d706e9970bf3193b112ebb4010fb4",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570888/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817274927346.htm",
+      "file": "ce59da7657047d8603ac7e20ac8e9f198ff4f9a07993dcd000b112c7fdb78a25.html",
+      "sha256": "d8c92dbba7aa7cba2bb931801d12ce3eefcc63563dc74f6adf8d8baf33a0ffab",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225362/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817163388840.htm",
+      "file": "168f37f664de792b811e6c8133fb1bb4c5139e0b89d0fd83a66bb870865fe397.html",
+      "sha256": "f9f432ddf339d46106a5165780fa175a9d066a9ed42f661a1653c05e56971d15",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780807/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816421197774.htm",
+      "file": "16562c6f07cbc988521929baa4b753ec1f61190c370556a13cb57d8db89cdc61.html",
+      "sha256": "4a2c4ab72035afa2264092dc43952856e710508d2857fd2d0b700dd3c6850e0c",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458453/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816274387344.htm",
+      "file": "b56fd1e17f7bebe60388bca54faa79cbbf411933f6532712bff5af79f61f3254.html",
+      "sha256": "98212cdbb73b70b23ae3b329eef89c97e02824d54f4e07fde86fe503aaf0d16a",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184113/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816065921419.htm",
+      "file": "9f1ca3d8ca203cd72a5cb1e86b5cfccf60cd021fec6e2c08b3c75d5a0f0bfff0.html",
+      "sha256": "358fddb36a3be19d5133971322d84dbaca2d3583adf190f36db797b0eb4328cf",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959053/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815534271317.htm",
+      "file": "8f52951e42d444d899fd07637aa5b0cf927e03e8e5d6aee4d5354045e4d4e226.html",
+      "sha256": "bca63b2e34a0f610c9839832fcf36936774129d4055b53017306881868fd9de4",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750286/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815282350430.htm",
+      "file": "a98ee24cf72711a6b5876f7a9c3ed182c7fc4ac5ccc0f000592a83f2bd4971e8.html",
+      "sha256": "497dd29e28c2b841ce1297aa4ff41b354f115542744e957fea6e8194f78808f9",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471763/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111814234123870.htm",
+      "file": "d3d7435013c8dfacc1afe84b5a88a3b0554168bc016ef8e4e8509fee45c17683.html",
+      "sha256": "1d6460039eb70a2bb73fe9b88c1851c0ae90a66f089cd0e01dc323d8a36cfac9",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245876/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811261149897.htm",
+      "file": "356c1fdd4bf53b0ccdf811673227e0e923e6d60442fd7a4d024cb8e6a47aca80.html",
+      "sha256": "da769bbb93c434fd1feafe389e2398714ceac4d80118c6c801660e919e507c01",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013643/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "金融机构信贷收支统计",
+      "title": "金融机构人民币信贷收支表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111810563215044.htm",
+      "file": "30a0e120c384aecdd9bbf24d174017a086a1e94732de53a38848df7ee1adf704.html",
+      "sha256": "515779ed6d81daf0580caabc7ce03bde36a675ab6a151009f1d6fc02233ac249",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161344/index.html"
+    },
+    {
+      "year": 2026,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/10/2026103015581023411.htm",
+      "file": "e62f15d7c906065eb501cbba6d100dd14df73372884512e14eafc8ede02b4e5d.html",
+      "sha256": "32631db3c63bd381e602075c361edd3af84744e1c2ca88ce7eba9bf18b9edefe",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrsctj/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026013016042660667.htm",
+      "file": "0bf39838c6f85d082a631690049b0d85fa7b287b35059f2e477f1e2e9426857e.html",
+      "sha256": "c636e27396c3946049214158c1db009c2c4f0f41ad3db420d3eecafa734201fb",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570889/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817434889106.htm",
+      "file": "fa17ab6d40a654b4c961583cd9929c10fcdab62dfeef7339223871024946eddb.html",
+      "sha256": "8746674b6965a9c8f935f8edd953499ab202343c5aa88a2f76d0b2a666562f9a",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225363/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110417370975005.htm",
+      "file": "cec46375b126fca25e7a9c22a8a387dbf00d0b720f675290fc37d440df5a7348.html",
+      "sha256": "b599a5bc9154025314a47fd6a95e7c761c5f3cfe5814cf33272413c053cc5616",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780808/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816595965670.htm",
+      "file": "f76ff76dd58888056e2b68dbcffef675b0391fc28ebb5b92613cdf9f11b3bbb6.html",
+      "sha256": "1608003ea6c11b5c6f060574685e6c04cbd7467cc0fa6d43e99c436bbf9e0e30",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458454/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816325255671.htm",
+      "file": "df140ff134da92f5b9f2a7208f982c1476572d84b6f71e64e315f82d552643af.html",
+      "sha256": "c13666b0b441157a846db549bb0041186f93920e54ea7a2c2414b6c806f6211e",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184114/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816125286134.htm",
+      "file": "87fb5f647a35677eb2f8dba3c1ee8146dbaed6277d1e67f9324e87ca445f5423.html",
+      "sha256": "5f349739cac0ccb82861653860d881da875542f90dc92daf8336ac32f698a5fa",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959054/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815591947152.htm",
+      "file": "fc5865cbae657f7273e7406a0d124fbb8fe49c3df2b8b500aefc9a9194a6710b.html",
+      "sha256": "23dc1670e1d67ac3ce6b9ae68727695f138b61fcfbd78b846a407c5fdbb2e80f",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750288/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815443411434.htm",
+      "file": "8ff73eb509c8660f33095ff2289d257960f9bbe0f13ec0e8de1564930dc39331.html",
+      "sha256": "f155ce3d6c70c821869f6595f5a157334dc26e3102f179bee836b24961118a34",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471766/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111814324413203.htm",
+      "file": "4a13db2c9b70c9fe97ddd82e57b81ddf964f024cee5eade51594e2a2646370c3.html",
+      "sha256": "a3cf3a030708585970690013818440bd97cbb81b6e1f4ea86b1ff2e9370f3ea0",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245905/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811430179746.htm",
+      "file": "16a7eacc2d8de3473bc189c29dcdbc095916709bd618888419d579f111d7d36b.html",
+      "sha256": "fa9aeea720473b62f9cf39ac123fd835485c8a6be257596838b70bcacd9a7887",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013645/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "金融市场统计",
+      "title": "中债国债收益统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811052420977.htm",
+      "file": "52fca6246d1c2abc1597e1b6ca9e27200c82e951467c7fc816e7cc081c4791d1.html",
+      "sha256": "533bb40ee0a4a78dfc957351f8bb3bef2e74a4be0cba196d5b93fb49c6c87503",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161348/index.html"
+    },
+    {
+      "year": 2026,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/10/2026103015583954349.htm",
+      "file": "5b4e4dbcfc8521f0c6b3f39c03c5b61848f34c87a31ea9bc17b9b630f091dfef.html",
+      "sha256": "6e3d4d92ca0f2c9242f70544c87a1432608dc895ff07fca77163798269799af9",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrsctj/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026013016060644392.htm",
+      "file": "ea0efe22cb3504609a975bdba49d57b7575da277beaf1261f8d9d0028967760b.html",
+      "sha256": "e68603ab04f5fd9c1edcc6b3ee8416d4d3e1e0bcaaecf03c7ebad634b1dfa9bf",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570889/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817455556130.htm",
+      "file": "74b82229103e11ce09534c44199f3c70b95370a74d72c28ca470c4fa4e14d324.html",
+      "sha256": "fd8c80cb01f7e09ca4212e138430d23b04356c42e238f5014861c59f7b943aca",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225363/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110417440855902.htm",
+      "file": "442a40875d7444b0f611a0809d4785aec5ffc24bdf0e954e389fa0b8e5f2cbea.html",
+      "sha256": "c68b7b14d83f7886b8301d5e90a34552cbe4dbabfbaa1966df30cfa9fadf0d82",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780808/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817024528792.htm",
+      "file": "977c18237e187a9cc7cabaeec4a112afda9b950cdbdfe1966b24e4c8d90fc9db.html",
+      "sha256": "4c43ab95531e6335aad3ace2a6c21a00cbf06692c8301df34bcef94a9b47e5a7",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458454/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816350321002.htm",
+      "file": "dd2e02bc7ffab955d9bbc4734ff30aa44293e767828a6059c77105afe274187a.html",
+      "sha256": "8908a276f006a36b63f40ad54e29ec2c28eec4d5bb587c1de59481e3282ffd89",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184114/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816150181549.htm",
+      "file": "a2e03f9c9b53a77ac3e6fdc6a3d1c86ec434b58b497dcf548e2f9bda8541747a.html",
+      "sha256": "647599debeee5b21eddbc0f3a9fcc5dcd4e7c887cbe2b1f879ff0c198031b676",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959054/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816013627868.htm",
+      "file": "16ca73ff7161fa5289438cae5a414d0aa8c069fc7095c5ee84c374432a922d00.html",
+      "sha256": "0e137ac86eedb5441b87d47b2681a076c3fb0c62a10c1bec2b2ba65325dba33d",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750288/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815463846849.htm",
+      "file": "1845fac9efc5870c482b97ad179cb5576391bc88cf044256ba44f76a10d5ee04.html",
+      "sha256": "e265fb57b420d07ed35b50d061fc0cd8b8fcd0395b1323965b40c14c72b2fcbe",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471766/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815184666626.htm",
+      "file": "3fde03a9f6c315bdcd5ae1e8489ed84df2e0097e28515aecdc3c603c3c801726.html",
+      "sha256": "b93554668d74102b3899de4ca1a9fd8d3a0d6e5aa957001fe3ce01cd55598db3",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245905/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811454382687.htm",
+      "file": "7841286291aa4f0521c9cadd3cc4ffc6f47587c571bf07277c34cf0497dd7e68.html",
+      "sha256": "96541162675fe1af6d7796f83a8485cd8081bf9204cd7d4347e413db68194f4e",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013645/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "金融市场统计",
+      "title": "Shibor统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811090082088.htm",
+      "file": "922d3f1b6b49fdd7c1fccfcd61a8ce9c78de7bf5e81f860f635c3d6a4eaaf531.html",
+      "sha256": "c7ed7e15ff878fb3026345d7c0cc136722ba7400e3d3142f2614e18391f0511b",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161348/index.html"
+    },
+    {
+      "year": 2026,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/10/2026103015582992843.htm",
+      "file": "988fc7ba78092d052743207ea5663dd4dcb9708baefae69fc0d4b339607eb7ba.html",
+      "sha256": "d239b7ae90eda05f414cc27ad9812dab0ccf2690ad797f5f244f6134a48e6bd7",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/jrsctj/index.html"
+    },
+    {
+      "year": 2025,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026013016052918590.htm",
+      "file": "a0b7eb7dbc561e475ef5b4d482396a3e48f7619b058a19fa5c9505874dcfa25f.html",
+      "sha256": "88e748a89df4860480d3f9c1abd860cf00c71411be8a19d5b748e120f80e8596",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570889/index.html"
+    },
+    {
+      "year": 2024,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817451057162.htm",
+      "file": "795dccd062c5488a98a52738a2fcc0cb7e7ab51b37823134cd116bf21b24a226.html",
+      "sha256": "600d2e583040b5b968ee7aa6dcac3f5405554b8730930c03ea1396277998d1cf",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5225358/5225363/index.html"
+    },
+    {
+      "year": 2023,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025110417410640084.htm",
+      "file": "878560a929c58df2b16bd68ba25466323ddb4aa49669074b9c25b5875bb17558.html",
+      "sha256": "aaa54f094d47e5b55efe4b36a885cda6e7e01fd97b9e37fa31b27112ba5aedbd",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4780803/4780808/index.html"
+    },
+    {
+      "year": 2022,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111817015959297.htm",
+      "file": "609d25b753368613775886c38fc14d452b9927ff2b77d5d45b1e3c3f36d1b278.html",
+      "sha256": "8229b32f55e8c2b10c1bfa700eaf6f2f967484f1960a5c8ed92f7f2dda775e23",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4458449/4458454/index.html"
+    },
+    {
+      "year": 2021,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816341616410.htm",
+      "file": "39ada2861fee1fc75cb634cdfd8f9dfafe6630b48502f38c6a199adca2a4e4a1.html",
+      "sha256": "a1419b26971ce5fbc91bec20236fba1206964386d19ec47ff3ded72f5f226a07",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/4184109/4184114/index.html"
+    },
+    {
+      "year": 2020,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816141284421.htm",
+      "file": "ce86d6faf83c830506b6a0a35e093217620cb285370faf0b1b0b323e7e32f746.html",
+      "sha256": "064064a9e3b802241289e4a34d95c4dd21ee7ecbef00b7b8375a398dafcb5670",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3959050/3959054/index.html"
+    },
+    {
+      "year": 2019,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111816004770690.htm",
+      "file": "bfb569722b854a33fe044da9206c1696ea37eb8d587b604a50bbeb5d60a3228f.html",
+      "sha256": "92bd692e9dac24586cda4fa2b723ec5486765783d50ce6c4782ff566e92f32f1",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3750274/3750288/index.html"
+    },
+    {
+      "year": 2018,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815455228693.htm",
+      "file": "0e4b0cc6db8d9d26d8f2ab2849168bd69a924d79cad3ba30b53510f8aca5d55b.html",
+      "sha256": "e47f7f57c0eea1b83c083111b912e52bc011fb1ed0ccfdbb71b93a57eebde37b",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3471721/3471766/index.html"
+    },
+    {
+      "year": 2017,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111815175227495.htm",
+      "file": "3c861782ceb193096cf66ad4f192aadd961d36559843d5cce1cdb1c653239fc3.html",
+      "sha256": "9280455e9bae0b8e1cc7b93145172948225bfdf667282c22b4e6e2bd1e82eb40",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3245697/3245905/index.html"
+    },
+    {
+      "year": 2016,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811444046805.htm",
+      "file": "2c37df0aea9e978e1a0bb4ecfaf8c3fbca01699a5a3a7319c35ca75f3f207b72.html",
+      "sha256": "632e2cb90ce66cd445e40439b832567120091834a7a975fbbfab5bceb88ed3a1",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/3013637/3013645/index.html"
+    },
+    {
+      "year": 2015,
+      "category": "金融市场统计",
+      "title": "全国银行间质押式回购交易统计表",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2025/11/2025111811074798555.htm",
+      "file": "ce6899b63b4775ca9f2438f4b95070db379511ede6a44f41ee423d62efa97fd7.html",
+      "sha256": "d70e52b332285f08519257acffc260d5aa1a2e92a428601f0d14190ef46e6426",
+      "directory": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2161324/2161348/index.html"
+    },
+    {
+      "year": 2026,
+      "title": "官方储备资产（2026）",
+      "url": "https://www.safe.gov.cn/safe/2026/0206/27116.html",
+      "file": "a3d0c139847790a09ce39e8e435e84d3f8f0cb3fce6f1aec0da1b77c1b129718.html",
+      "sha256": "0ffb831dc85bb3eaa22f92b05be0eb70bf3e7deb9a482c61d5a493c15f65c376",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2025,
+      "title": "官方储备资产（2025）",
+      "url": "https://www.safe.gov.cn/safe/2025/0206/27115.html",
+      "file": "611ec6f1ce23c22395dc7a222bae1c975e336051db5cd8f39740a2b4c333bd0e.html",
+      "sha256": "5d54db50bc49d4d1ad130d883bea5f4c0d465bc19c53e7115b91b632642e3699",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2024,
+      "title": "官方储备资产（2024）",
+      "url": "https://www.safe.gov.cn/safe/2022/0207/23934.html",
+      "file": "61c0f5cc4d627eee9df444eb5844a1e7a602e3c70564bed5e2d87daafee3fcc7.html",
+      "sha256": "253bac2cab0ba3379c6fffd7d5c7b630a721376c87ea426c11a45ea703bb9fdd",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2023,
+      "title": "官方储备资产（2023）",
+      "url": "https://www.safe.gov.cn/safe/2022/0207/20625.html",
+      "file": "a068fba5445d65661a47ae59637ee20bcd6bb921d08eed4f1a0d06d24fc292d5.html",
+      "sha256": "465627fb7f85d5a5559cbe102176864e407aa58350186521ec17fa35800a8938",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2022,
+      "title": "官方储备资产（2022）",
+      "url": "https://www.safe.gov.cn/safe/2022/0207/22233.html",
+      "file": "d622326c79670a3c31db0ee2d2b6c676f3b66610f49424805fea1472e92771c9.html",
+      "sha256": "45278d4e27949a189101be4e698a564cffe335ff13f1007b3f2f8e3078e44bf9",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2021,
+      "title": "官方储备资产（2021）",
+      "url": "https://www.safe.gov.cn/safe/2021/0202/18181.html",
+      "file": "2aaa56b0e5e25fce24ad6f60f4d4dccc6533ef21fc33eddb62d5b93d2cbb45bf.html",
+      "sha256": "f75a5f71c1aab5c6f59ec406effa33067c42a1336b119c3ddc2c9487b1492ebf",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2020,
+      "title": "官方储备资产（2020）",
+      "url": "https://www.safe.gov.cn/safe/2020/0207/15340.html",
+      "file": "47dac38e37ca9da0d0fff6f160c15f956df5e03dca075c98783c03bd6d9f59cc.html",
+      "sha256": "729928c76c17dd835a8d3d1a9d587b311e1e7bd815c097a998deb65033863585",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2019,
+      "title": "官方储备资产（2019）",
+      "url": "https://www.safe.gov.cn/safe/2019/0211/11348.html",
+      "file": "df1d1a6bb48e4e72fdf00ea836c890914da1e73bcda7752c4f5132a6f278a4bd.html",
+      "sha256": "5cb3a323fcbd80068e4c95025261ccd8059298de1f4e6b7472ef130d3ed977f9",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    },
+    {
+      "year": 2018,
+      "title": "官方储备资产（2018年）",
+      "url": "https://www.safe.gov.cn/safe/2018/0408/8785.html",
+      "file": "a1b6d3ca1f9e0a39ec269a03987f91f785d834fb0a029e154eed45929ed9fc0a.html",
+      "sha256": "1c8801e56696b30027a6d3ab64747086d4931fbcd515a68f8bea9babb971ecb1",
+      "directory": "https://www.safe.gov.cn/safe/gfcbzc/"
+    }
+  ],
+  "coverage": [
+    {
+      "id": "CN_PBC_TSF_FLOW",
+      "documents": 12,
+      "count": 142,
+      "first": [
+        "2015-01-01",
+        20516
+      ],
+      "last": [
+        "2026-10-01",
+        11429
+      ]
+    },
+    {
+      "id": "CN_PBC_TSF_STOCK",
+      "documents": 12,
+      "count": 134,
+      "first": [
+        "2015-03-01",
+        127.68
+      ],
+      "last": [
+        "2026-10-01",
+        469.16
+      ]
+    },
+    {
+      "id": "CN_PBC_TSF_YOY",
+      "documents": 12,
+      "count": 134,
+      "first": [
+        "2015-03-01",
+        13.1
+      ],
+      "last": [
+        "2026-10-01",
+        7.2
+      ]
+    },
+    {
+      "id": "CN_PBC_RMB_LOANS",
+      "documents": 12,
+      "count": 142,
+      "first": [
+        "2015-01-01",
+        836985.96
+      ],
+      "last": [
+        "2026-10-01",
+        2833303.57
+      ]
+    },
+    {
+      "id": "CN_PBC_HH_LOANS",
+      "documents": 12,
+      "count": 142,
+      "first": [
+        "2015-01-01",
+        235753.83
+      ],
+      "last": [
+        "2026-10-01",
+        818065.88
+      ]
+    },
+    {
+      "id": "CN_PBC_GB1Y",
+      "documents": 12,
+      "count": 141,
+      "first": [
+        "2015-01-01",
+        3.098
+      ],
+      "last": [
+        "2026-09-01",
+        1.2197
+      ]
+    },
+    {
+      "id": "CN_PBC_GB10Y",
+      "documents": 12,
+      "count": 141,
+      "first": [
+        "2015-01-01",
+        3.4966
+      ],
+      "last": [
+        "2026-09-01",
+        1.6822
+      ]
+    },
+    {
+      "id": "CN_PBC_SHIBOR3M",
+      "documents": 12,
+      "count": 141,
+      "first": [
+        "2015-01-01",
+        4.914
+      ],
+      "last": [
+        "2026-09-01",
+        1.43
+      ]
+    },
+    {
+      "id": "CN_PBC_R007",
+      "documents": 12,
+      "count": 141,
+      "first": [
+        "2015-01-01",
+        3.99
+      ],
+      "last": [
+        "2026-09-01",
+        1.43
+      ]
+    },
+    {
+      "id": "CN_SAFE_RESERVES",
+      "documents": 9,
+      "count": 106,
+      "first": [
+        "2018-01-01",
+        31614.57
+      ],
+      "last": [
+        "2026-10-01",
+        34051.78
+      ]
+    }
+  ],
+  "errors": []
+}

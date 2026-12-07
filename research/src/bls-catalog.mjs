@@ -1,0 +1,6 @@
+export const BLS_CONVENTION='BLS调查公布轮次';
+export const blsCatalog=[['EA_BLS_STANDARDS','ST','S','企业贷款标准收紧净差额','standards'],['EA_BLS_DEMAND','ZZ','D','企业贷款需求增加净差额','demand']].map(([id,domain,role,label,blsMetric])=>{
+ const sourceKey='BLS.Q.U2.ALL.O.E.Z.B3.'+domain+'.'+role+'.WFNET';
+ return{id,label:'欧元区'+label,blsMetric,provider:'ecb',sourceKey,sourceUnit:'PC',sourceUnitMultiplier:'0',region:'EA',geography:'欧元区可变成员组成；BLS参调银行',group:'lending',frequency:'Q',unit:'净差额·百分点',seasonal:'非季调的定性调查；需求问卷排除通常季节波动',active:true,vintageCandidate:false,historyStart:'2003-01-01',periodConvention:BLS_CONVENTION,url:'https://data.ecb.europa.eu/data/datasets/BLS/'+sourceKey,downloadUrl:'https://data-api.ecb.europa.eu/service/data/BLS/'+sourceKey.slice(4)+'?format=csvdata',sourceDimensions:{FREQ:'Q',REF_AREA:'U2',BANK_SELECTION:'ALL',BLS_ITEM:'O',BLS_COUNT:'E',BLS_COUNT_DETAIL:'Z',TIME_HORIZON:'B3',EFFECT_DOMAIN:domain,MARKET_ROLE:role,BLS_AGG_METHOD:'WFNET'},note:(blsMetric==='standards'?'收紧银行比例减放松比例的加权净差额，正值为净收紧；不是收紧银行本身的百分比或贷款增速。':'报告需求增加的银行比例减需求下降比例的加权净差额，正值为净增加；不是实际贷款额或贷款增长率。')+'来源季度是调查公布轮次，回顾此前三个月，不是整个标签季度的统计值。当前WFNET是2018年统一分母方法下的含回溯修订历史，不等于历次当时公布值；不与扩散指数WDINX混用。不是危机概率。',readingNote:'BLS公布轮次标签；B3回顾前三个月，非标签整季，图示位置非公布日。WFNET为欧元区加权净差额，2018年统一分母已回溯历史；当时版本未完整重建，不作为实时预测输入。'};
+});
+export const blsIds=blsCatalog.map(s=>s.id);

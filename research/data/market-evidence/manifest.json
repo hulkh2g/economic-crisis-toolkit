@@ -1,0 +1,52 @@
+{
+  "builtAt": "2026-11-26T13:32:46.625Z",
+  "identity": "Retained public source responses for local private historical research; not real-time vintages or probability model inputs",
+  "series": {
+    "NASDAQCOM": {
+      "file": "NASDAQCOM.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=1994-01-01&coed=2026-11-26",
+      "fetchedAt": "2026-11-26T13:23:10.942Z",
+      "sha256": "3a19bf325548b7e8b815aa679aeed5020e0a9b23510fed69c755491d9f2a7d57",
+      "first": "1994-01-03",
+      "last": "2026-11-25",
+      "positions": 8582,
+      "nonNull": 8282
+    },
+    "VIXCLS": {
+      "file": "VIXCLS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=1994-01-01&coed=2026-11-26",
+      "fetchedAt": "2026-11-26T13:23:10.994Z",
+      "sha256": "dfd12fb0c780b3fb7d88dff4b3fa9d8899b75987b61406a8d1ca1920ead5d752",
+      "first": "1994-01-03",
+      "last": "2026-11-24",
+      "positions": 8582,
+      "nonNull": 8312
+    }
+  },
+  "documents": [
+    {
+      "file": "nasdaq-fred.html",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "sha256": "2dbbf4272656dc3be0be8bb656e2b5f2b092d90d4797504a4ec81ac25058e565",
+      "savedAt": "2026-11-26T13:24:04.351Z"
+    },
+    {
+      "file": "vix-fred.html",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "sha256": "97c4f792a80f1baae6deb2c9a501bef68b4f4a798e005fb91a1bcabd633203f4",
+      "savedAt": "2026-11-26T13:24:05.129Z"
+    },
+    {
+      "file": "vix-history.html",
+      "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "sha256": "349cb97081bb66c9ad35959e482f4d2621d589dde9023da7c8c7c632df092bcf",
+      "savedAt": "2026-11-26T13:24:07.261Z"
+    },
+    {
+      "file": "cboe-vix.csv",
+      "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "sha256": "ed60df4d8699594795bf3d31614ea3d9f159fa4bd5365cc1318e091500de3b65",
+      "savedAt": "2026-11-26T13:24:03.117Z"
+    }
+  ]
+}

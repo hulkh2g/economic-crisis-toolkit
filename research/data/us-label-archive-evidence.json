@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-26T16:16:49.840Z",
+  "sourceUrl": "https://alfred.stlouisfed.org/series/downloaddata?seid=USREC",
+  "sourceSha256": "adcaaab279d3cc7cae9c43e29af3c4ad5356d36234a0fd640527087811adb3b3",
+  "firstListedVintage": "2014-09-18",
+  "lastListedVintage": "2026-11-02",
+  "listedRevisionDates": 121,
+  "downloadUrl": "/api/label-archive-evidence?download=1",
+  "scope": "本次公开版本列表；不是USREC统计历史起点或永久覆盖承诺",
+  "probes": [
+    {
+      "requested": "2008-11-30",
+      "httpStatus": 404,
+      "accepted": false
+    },
+    {
+      "requested": "2008-12-01",
+      "httpStatus": 404,
+      "accepted": false
+    },
+    {
+      "requested": "2012-01-01",
+      "httpStatus": 200,
+      "returnedColumn": "USREC_20261126",
+      "accepted": false,
+      "reason": "returned vintage differs from requested date"
+    },
+    {
+      "requested": "2014-01-01",
+      "httpStatus": 200,
+      "returnedColumn": "USREC_20261126",
+      "accepted": false,
+      "reason": "returned vintage differs from requested date"
+    }
+  ]
+}

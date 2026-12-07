@@ -1,0 +1,21 @@
+{
+  "name": "economic-crisis-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "经济危机研究工具的纯静态只读展示版，包含指标曲线、历史事件和已保存模型快照。",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "verify": "node scripts/check-snapshots.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hulkh2g/economic-crisis-toolkit.git",
+    "directory": "demo"
+  },
+  "homepage": "https://wj.photohp.space/"
+}

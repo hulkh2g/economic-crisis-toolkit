@@ -1,0 +1,21 @@
+{
+  "id": "us-vintage-label-protocol-1.0",
+  "fixedAt": "2026-11-26T16:08:11.076Z",
+  "purpose": "At each information date use exact-date archived GS10, TB3MS and USREC for training; latest labels only score eventual outcomes.",
+  "earliestLabelArchive": "2014-09-18",
+  "unknownBeforeArchive": "withhold, never use later labels clipped to the requested date",
+  "sameModelAs": "us-vintage-input-hazard-research-1.0",
+  "inputLagMonths": 1,
+  "labelDelayMonths": 24,
+  "ridge": 2,
+  "threshold": 0.3,
+  "refit": "each historical month end and requested current date",
+  "announcementRule": "Only announcements published by the information date may determine recognized states. Source encoding lag after a known trough causes withholding until aligned.",
+  "comparison": "Same archived interest-rate inputs and fitting rules, different label vintages. Training-origin and outcome differences are recorded; no blanket same-training-sample claim.",
+  "knownBeforeDesign": [
+    "The 2014 label archive boundary and 2021-07-19/20 source encoding lag were observed before fitting.",
+    "2022+ failures of earlier models are known; this is a provenance correction, not a newly untouched model selection test."
+  ],
+  "resultLabels": "Use the separately identified latest USREC snapshot to score complete windows; extra 24m buffer and supplementary provisional scores are distinct.",
+  "publication": "research_only; do not promote or overwrite existing reports"
+}

@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-11-26T01:46:23.985815+00:00",
+  "passed": true,
+  "scope": "Primary source facts, publication timing, original statistical definitions; not a quantitative causal estimate",
+  "documents": [
+    {
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1lbnea2023002.pdf",
+      "file": "7180af2b3aaf3c8007f0.pdf",
+      "sha256": "cd52f77a7bf237de3d5ad83491a51116425ddd20d47ed2e50cbd0f022a9a6383",
+      "pdfPages": 79,
+      "pages": [
+        {
+          "pdfPage": 4,
+          "anchors": [
+            "Excluding gold and encumbered assets"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 9,
+          "anchors": [
+            "began reversing in 2018",
+            "default on Eurobond debt service in March 2020",
+            "explosion at the Beirut Port in August 2020"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 10,
+          "anchors": [
+            "1,507.5",
+            "15,000",
+            "February 2023"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 36,
+          "anchors": [
+            "Excluding gold and encumbered assets"
+          ],
+          "anchorsMatched": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        4,
+        9,
+        10,
+        36
+      ],
+      "sourcePublished": "2023-06-29",
+      "publicationNote": "Public release date; May 18 report completion and June 1 Board discussion are distinct."
+    }
+  ],
+  "html": [
+    {
+      "file": "655354f919164ffebea2.html",
+      "sha256": "83ba01025a9eb4ef8b4e148e4a8169a68ed23f3075c023bc42fe40d40f4aa2ff",
+      "anchors": [
+        "August 5, 2020",
+        "yesterday afternoon"
+      ],
+      "anchorsMatched": true
+    },
+    {
+      "file": "c7859181517fd72a5aa1.html",
+      "sha256": "c7d90ea9c22f4e4c34f020a5d337621fa43e69794ab617936e63bcaafc2968dd",
+      "anchors": [
+        "April 7, 2022",
+        "46-month",
+        "approval by IMF management and the Executive Board",
+        "prior actions"
+      ],
+      "anchorsMatched": true
+    }
+  ],
+  "remoteOnly": [
+    {
+      "url": "https://www.finance.gov.lb/en-us/Finance/PublicDebt/Info%20for%20Creditors/Lebanon%20will%20discontinue%20payments%20on%20all%20its%20foreign%20currency%20denominated%20Eurobonds.pdf",
+      "pdfPages": 2,
+      "textReviewedPages": [
+        1,
+        2
+      ],
+      "reviewedFacts": [
+        "Body dated 23 March 2020, despite stale internal March 7 filename",
+        "March 7 decision; March 9 maturity; 6.375% US$1.2bn bonds",
+        "March 23 decision covers all outstanding USD Eurobonds"
+      ],
+      "localOriginalAvailable": false,
+      "method": "Official PDF text retrieved using web tool; local download failed"
+    }
+  ],
+  "excludedDayNode": {
+    "month": "2023-02",
+    "reason": "Reviewed IMF text establishes month of official rate adjustment, not an independently verified exact implementation day. No February 1 event created."
+  }
+}

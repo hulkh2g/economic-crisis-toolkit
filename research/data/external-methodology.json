@@ -1,0 +1,13 @@
+{
+  "id": "BN.CAB.XOKA.GD.ZS_METHODS",
+  "url": "https://api.worldbank.org/v2/sources/2/series/BN.CAB.XOKA.GD.ZS/metadata?format=json",
+  "file": "5e8e9ab1270458109e25.json",
+  "sha256": "5e8e9ab1270458109e2583fdb7f2333a75a7e3f38ded7eb1fea27ec6ba1ae0f6",
+  "fetchedAt": "2026-11-25T22:47:56.190Z",
+  "fields": {
+    "Othernotes": "Note: Data are based on the sixth edition of the IMF's Balance of Payments Manual (BPM6) and are only available from 2005 onwards.",
+    "Referenceperiod": "1960-2025",
+    "Statisticalconceptandmethodology": "Methodology: Balance of payments statistics are compiled in accordance with international standards: Balance of Payments and International Investment Position Manual, 6th or 5th editions. Specific information on how countries compile their balance of payments statistics can be found on the IMF website: https://dsbb.imf.org/\nStatistical concept(s): The international accounts for an economy summarize the economic relationships between residents of that economy and nonresidents. They comprise the following:\n\n\n\n(a) the international investment position (IIP)—a statement that shows at a point in time the value of: financial assets of residents of an economy that are claims on nonresidents or are gold bullion held as reserve assets; and the liabilities of residents of an economy to nonresidents;\n\n\n\n(b) the balance of payments—a statement that summarizes economic transactions between residents and nonresidents during a specific time period; and\n\n\n\n(c) the other changes in financial assets and liabilities accounts—a statement that shows other flows, such as valuation changes, that reconciles the balance of payments and IIP for a specific period, by showing changes due to economic events other than transactions between residents and nonresidents."
+  },
+  "interpretation": "官方元数据同时列第5/6版标准，并注明BPM6数据从2005起；实际API有更早数值。未取得逐国转换日期，长档案不视为全期统一BPM6。2007年起信息月份单列检验，因年度输入滞后2年；该分段不证明各国已统一口径。"
+}

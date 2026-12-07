@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-theme="terminal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="page-type" content="software"><meta name="site-kind" content="software">
+  <meta name="description" content="在同一时间轴上查看经济指标、危机区间与历史事件；悬停曲线，查看数值、相关事件和证据。">
+  <meta name="theme-color" content="#0d131c"><title>经济危机预测 · 只读展示版</title>
+  <script defer src="files/readonly-api.js"></script>
+  <link rel="stylesheet" href="files/readonly.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23167569'/%3E%3Cpath d='m5 24 6-7 5 3 5-13 6 4' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="files/chart-workspace.css"><link rel="stylesheet" href="files/chart-inspector.css"><link rel="stylesheet" href="files/service.css"><link rel="stylesheet" href="files/probability-timeline.css"><link rel="stylesheet" href="files/banking-outcomes.css">
+  <link rel="stylesheet" href="files/terminal.css"><link rel="stylesheet" href="files/risk-tracking.css"><script defer src="files/terminal-theme.js"></script><script defer src="files/risk-curves.js"></script>
+  <script defer src="files/us-risk-monitor.js"></script>
+  <script defer src="files/echarts.min.js"></script><script defer src="files/timeline-events.js"></script><script defer src="files/historical-evidence.js"></script><script defer src="files/market-evidence.js"></script><script defer src="files/asian-evidence.js"></script><script defer src="files/lebanon-evidence.js"></script><script defer src="files/argentina-turkey-evidence.js"></script><script defer src="files/sri-lanka-evidence.js"></script><script defer src="files/iceland-evidence.js"></script><script defer src="files/greece-evidence.js"></script><script defer src="files/ireland-evidence.js"></script><script defer src="files/japan-evidence.js"></script><script defer src="files/chart-inspector.js"></script><script defer src="files/main-probability.js"></script><script defer src="files/banking-outcomes.js"></script><script defer src="files/crisis-directory.js"></script><script defer src="files/probability-timeline.js"></script><script defer src="files/us-outcome-review.js"></script><script defer src="files/us-constant-hazard.js"></script><script defer src="files/realtime-evidence.js"></script><script defer src="files/probability.js"></script><script defer src="files/vintages.js"></script><script defer src="files/cyprus-evidence.js"></script><script defer src="files/bootstrap.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#chartTitle">跳到走势图</a>
+  <main>
+    <section class="workspace" aria-label="指标与事件走势图">
+      <div class="research-body">
+        <div class="chart-area">
+          <h2 id="chartTitle" class="sr-only">经济指标走势图</h2>
+          <div class="chart-tools"><div class="zoom-buttons"><button id="zoomIn" aria-label="放大时间范围" title="放大">＋</button><button id="zoomOut" aria-label="缩小时间范围" title="缩小">−</button></div><button id="brushZoom" class="subtle" aria-pressed="false" title="拖出一段时间放大">框选</button><button id="resetRange" class="subtle" title="回到所选危机的初始时段">重置</button><button id="detailButton" class="subtle">详情 ↗</button><button id="releasePin" class="subtle" hidden>取消固定</button></div>
+          <div id="timelineChart" role="img" aria-label="美国经济指标与历史事件共用时间轴。可通过事件按钮及日期筛选操作。"></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="indicator-row"><div id="indicatorChoices" class="indicator-choices" aria-label="指标图例，点击显示或隐藏曲线"></div><div class="view-modes" aria-label="图表显示方式"><button data-mode="overlay" class="selected" title="各指标按当前区间均值与标准差转换，纵轴为Z分数">Z叠加</button><button data-mode="tracks" title="按指标分行，各纵轴保留原始单位">原值</button></div></div>
+        <div class="period-row"><div class="presets" aria-label="选择观察时段"><button data-preset="panic1907" hidden>1907 银行恐慌</button><button data-preset="depression" hidden>1929 大萧条</button><button data-preset="dotcom" hidden>2000 科技股</button><button data-preset="gfc" class="selected" title="2008年金融危机">2008 金融危机</button><button data-preset="covid" title="2020年疫情冲击">2020 疫情</button><button data-preset="svb" title="2023年银行业动荡">2023 银行业</button><button data-preset="all">全部历史</button></div><div class="secondary-controls"><details class="custom-dates"><summary>日期</summary><div class="date-fields"><label>开始<input id="dateFrom" type="date" min="1995-01-01" max="2026-11-25" value="2007-01-01"></label><label>结束<input id="dateTo" type="date" min="1995-01-01" max="2026-11-25" value="2010-12-31"></label><button id="applyRange">应用日期</button><span id="dateError" role="alert"></span></div></details><button id="tableButton" class="subtle">数据表 ↗</button><button id="guideButton" class="subtle">说明</button></div></div>
+      </div>
+      <div class="events-row"><div class="events-heading"><h3>事件</h3><span id="eventCount"></span></div><div id="eventStrip" class="event-strip" aria-label="当前时间范围内的历史事件"></div></div>
+      <span id="hoverState" class="sr-only" role="status"></span>
+    </section>
+  </main>
+  <dialog id="detailDrawer" class="detail-drawer" aria-labelledby="drawerTitle"><div class="drawer-heading"><h2 id="drawerTitle">指标与事件</h2><button id="closeDrawer" aria-label="关闭事件详情">×</button></div><aside id="pointDetail" class="point-detail" aria-label="所选指标与事件详情" tabindex="-1"></aside></dialog>
+  <dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><h2 id="dialogTitle">数据与预览范围</h2><button id="closeDialog" aria-label="关闭详情">×</button></div><div id="dialogBody"></div></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

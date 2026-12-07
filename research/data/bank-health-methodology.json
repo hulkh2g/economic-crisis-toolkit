@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-26T04:42:33.543Z",
+  "sources": [
+    {
+      "kind": "npl",
+      "format": "html",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/FB.AST.NPER.ZS",
+      "file": "bank-health-npl-definition.html",
+      "sha256": "128dd8d298396882e723745286963dbc5fff409eeb80c6a0b883e46473543030",
+      "fetchedAt": "2026-11-26T04:38:53.522Z",
+      "textReviewed": true
+    },
+    {
+      "kind": "npl",
+      "format": "json",
+      "url": "https://api.worldbank.org/v2/indicator/FB.AST.NPER.ZS?format=json",
+      "file": "bank-health-npl-api-definition.json",
+      "sha256": "79f272e3b2675e5b9e1432261ece5a84aa6554bca0c9d6676fa9278010fbdd55",
+      "fetchedAt": "2026-11-26T04:42:33.548Z",
+      "textReviewed": true
+    },
+    {
+      "kind": "capital",
+      "format": "html",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/FB.BNK.CAPA.ZS",
+      "file": "bank-health-capital-definition.html",
+      "sha256": "f61140bce78da27c394d74f48b94902a4bbc0975f83caaae2e2231668d1ab7fe",
+      "fetchedAt": "2026-11-26T04:38:53.524Z",
+      "textReviewed": true
+    },
+    {
+      "kind": "capital",
+      "format": "json",
+      "url": "https://api.worldbank.org/v2/indicator/FB.BNK.CAPA.ZS?format=json",
+      "file": "bank-health-capital-api-definition.json",
+      "sha256": "82a061d3080bbe920b03c27330061c2baa903bdf89868d45a3b4694226a563ee",
+      "fetchedAt": "2026-11-26T04:42:33.543Z",
+      "textReviewed": true
+    }
+  ],
+  "note": "Current WDI glossary and API metadata agree. Annual historical institutional and consolidation scope is not reconstructed; values are not risk-weighted regulatory capital ratios."
+}

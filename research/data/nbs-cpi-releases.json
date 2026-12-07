@@ -1,0 +1,642 @@
+{
+  "discoveredAt": "2026-11-26T11:22:33.461Z",
+  "directory": "https://www.stats.gov.cn/sj/zxfb/",
+  "sources": [
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/",
+      "file": "index-0.html",
+      "sha256": "620847b4d38bc69729fb11e1849a6c45209f8065f1d01ecf3a27df0ca2d3936b"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_1.html",
+      "file": "index-1.html",
+      "sha256": "b0d5fc1ed9c9b288060a44eb4a190af3ab5c8af2919d384d881cd29dc0f09191"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_2.html",
+      "file": "index-2.html",
+      "sha256": "5bd9119399817d91281cf76da26975bff3030ed9a8948f1b718b3cbd26d154ed"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_3.html",
+      "file": "index-3.html",
+      "sha256": "d94997238573e7ba245a00a41adb37ff9dd1a146ba115cc5e4fb4393e95e4049"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_4.html",
+      "file": "index-4.html",
+      "sha256": "b07cf536a27d8671bd835f54a62f9310b4fdad207f20896ad29d4a66c868a241"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_5.html",
+      "file": "index-5.html",
+      "sha256": "58cb74ba73dba2bf60ed6e7d883245b64d484dff02d8102e7f055603c4af4c31"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_6.html",
+      "file": "index-6.html",
+      "sha256": "3192a588d8310a8ee8cda70b22aadaa904036fbc6df7f62f55aaee7a73538c43"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_7.html",
+      "file": "index-7.html",
+      "sha256": "005fc02384501918ed37c4f1de6d7cf3be38e6d53f9a1fe749c18a51e502a8a8"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_8.html",
+      "file": "index-8.html",
+      "sha256": "dc9b993cbfa24b38590cb3ab2930e6733bec054075cda4e090115ed3f8684e3e"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_9.html",
+      "file": "index-9.html",
+      "sha256": "f9e618fa3d0c8ebc7579b2fed0d30ffa760ae211396ba78f254b21a1058d9d3d"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_10.html",
+      "file": "index-10.html",
+      "sha256": "6b90559e51c2792f4058bad05325f2ff8444d3d027553bbc51658d5949cea18f"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_11.html",
+      "file": "index-11.html",
+      "sha256": "f321e80462276a8cffab1bb8a952b1a17921fb96ef6786511ffa123328e54d05"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_12.html",
+      "file": "index-12.html",
+      "sha256": "43f48068c71280f1e508ff2d16363c6670b25235f1da4693e975a5b214bdb6ff"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_13.html",
+      "file": "index-13.html",
+      "sha256": "2ebe90c8ba8ad6ca693a6104bed04dfcc8c5e2f71672cdf51783fb7733c474b7"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_14.html",
+      "file": "index-14.html",
+      "sha256": "715710ed7886c268edc9c22af4858cb39c0e38ccfe74ac1984ef6380567214b6"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_15.html",
+      "file": "index-15.html",
+      "sha256": "b3ad1e9fb63270671828673009514203341f6b8f61b2a0ba2e069d197fb53b54"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_16.html",
+      "file": "index-16.html",
+      "sha256": "58d33562a6d9a0dca085299edd64b6016b701aafa2d51893811a26604fe93183"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_17.html",
+      "file": "index-17.html",
+      "sha256": "4bf78c271c5cc2f3beceb4c529aee06e171b51c1ff71fe0b04340a0668b672a7"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_18.html",
+      "file": "index-18.html",
+      "sha256": "074d04e2dc1adbebbcfa1c47ff527fdf468c5bb7e1ef24854258724afee265bc"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_19.html",
+      "file": "index-19.html",
+      "sha256": "9a729649cbd11d25ea8df25deaba25c761fd0673dd28a01739212eafb79fb91e"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_20.html",
+      "file": "index-20.html",
+      "sha256": "b0a4c458326da85de01c7da5214915590c7710837a128286c7dbe9bd458ff892"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_21.html",
+      "file": "index-21.html",
+      "sha256": "f394dc63a85c30d43a6e4b0bbe4eaf19a9f8bc29a2adf092a9cbc1578b1d1ba4"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_22.html",
+      "file": "index-22.html",
+      "sha256": "611b043f363a6245bd93f7d80173c6f5c0c9c57a06de6e4bfe9a800d5f0c9414"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_23.html",
+      "file": "index-23.html",
+      "sha256": "6a6187e610703588a26ae0bea3990bc63abefc4a88fa8d765968e91d4c97616d"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_24.html",
+      "file": "index-24.html",
+      "sha256": "dda7dae9a5a42583d24ed13eaefb124d6dab6c9be7147ba70b8f8754ec8fc369"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_25.html",
+      "file": "index-25.html",
+      "sha256": "44709df901b5d42f1fb87c87492e1993c22c2010e3a141ed5ae4135c5935618b"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_26.html",
+      "file": "index-26.html",
+      "sha256": "a9edf97419c354079e589248b29ce25e84b2299ad64685dd5dd91915d48e8887"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_27.html",
+      "file": "index-27.html",
+      "sha256": "7138934c1eec4ee41b27690efbd72c55e5b3a5ac30bdac46b77f58f80b29b4f3"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_28.html",
+      "file": "index-28.html",
+      "sha256": "3f49a0c6f20ea4d35cf72cbcb69d0d7d733723e04e168863430140cb9351ef24"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_29.html",
+      "file": "index-29.html",
+      "sha256": "d72f83d65c99814a345925e773d7404834b022959cc22a034f74982272fcb589"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_30.html",
+      "file": "index-30.html",
+      "sha256": "02a15247059ed52c79e8d97f4f43812637548ab12e8d86da05599fed38797522"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_31.html",
+      "file": "index-31.html",
+      "sha256": "f789662cfe189aace7d15c2ff656300e686ddb18bab4f2ac1ed7ce19e051c09d"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_32.html",
+      "file": "index-32.html",
+      "sha256": "791e63ac59de81221ed6b136eadfa428c0f4aa9b49e51959986344c3755b94fe"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_33.html",
+      "file": "index-33.html",
+      "sha256": "aaa6bd55549f1fa2162019c753b8c0409a248030143897b75d04844b95a4ad5a"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_34.html",
+      "file": "index-34.html",
+      "sha256": "d8f49f3f253567604a49982c7f94bc95b4a41437b2be888e814218b944b8bb57"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_35.html",
+      "file": "index-35.html",
+      "sha256": "c9ba0c98d01e734868635c6e6d0825c2f729b9a83cebc8843853ce70a3e79df4"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_36.html",
+      "file": "index-36.html",
+      "sha256": "a0909e8274bb1de0eb356d14d495417a7b0ea5bdcdad0b3d56641cf624ede7f2"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_37.html",
+      "file": "index-37.html",
+      "sha256": "0327600a184fc9b117d43214b2bcc4613d22306c7ce3eaea5c3953e418b83c1f"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_38.html",
+      "file": "index-38.html",
+      "sha256": "01f3e3f217b3ea980689fd0cfc6af73d1d56227d0717cc68ae9304f7929bfe1f"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_39.html",
+      "file": "index-39.html",
+      "sha256": "a270b7114fc8fe8e9bd6a575f08682647ab22dba2095ccf38387e14007d6d221"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_40.html",
+      "file": "index-40.html",
+      "sha256": "8a04b12ddb8c24df1975534eaa2be85074c80872e8c942324b61d4657c128090"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_41.html",
+      "file": "index-41.html",
+      "sha256": "3b026e77d5db63722cd693013d159a09f5f57022e3567ceb28183da60bfb969d"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_42.html",
+      "file": "index-42.html",
+      "sha256": "5b8affb871e0a8a5ae39601799b69f70990357ba86528eb253f3b8451df24ccd"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_43.html",
+      "file": "index-43.html",
+      "sha256": "79683b1b714980f8f09ac32985a589ed3f639e6822c227b63e78d1fa64cd644e"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_44.html",
+      "file": "index-44.html",
+      "sha256": "66d585a3c6f73f4fa8e3c43cac21c9b2db76fe98db8112c602d3c2df1d7459af"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_45.html",
+      "file": "index-45.html",
+      "sha256": "f9e8eca941bd50ef39cf411d0e2cb147b3d7335f565a2464d902b141ab76a6d3"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_46.html",
+      "file": "index-46.html",
+      "sha256": "ffbb1562f692426ec2ab40d4a85622a06cae1fec5dfee051e1bc1ecc778d079f"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_47.html",
+      "file": "index-47.html",
+      "sha256": "2293228818a1ae72df2db9b43fded39bb2a416d9594f0afae4178538fe502995"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_48.html",
+      "file": "index-48.html",
+      "sha256": "c33e4310cd030cc9f1947a8ebfd8fc686d81b878943c17fc3a2b0723b6a53ca0"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_49.html",
+      "file": "index-49.html",
+      "sha256": "7c69fa681c891a7451c16dcfcace950ff6bbc43cd3ad50956b31ce7354a1cd37"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_50.html",
+      "file": "index-50.html",
+      "sha256": "4522c3d6d159fc98fc424d7eb6f1c9a4626e4ca7683a26b777c476838c79a842"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_51.html",
+      "file": "index-51.html",
+      "sha256": "3e0f0c90e3324a4d665085a89e78a27b19a9dc8536e6d2c5738295a52214921a"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_52.html",
+      "file": "index-52.html",
+      "sha256": "02f74f1b06cb65d4f452632fd66510ab94029bb18ea177249c163581c65346b9"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_53.html",
+      "file": "index-53.html",
+      "sha256": "c0e0ec94b02dad71f2adc423a63e17cc9ebf2f818c583a18f23483576d470e5a"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_54.html",
+      "file": "index-54.html",
+      "sha256": "8c5726da1fc3137b920638de0324393e5dbd5cfac6bf4ff360a5462f22710cf9"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_55.html",
+      "file": "index-55.html",
+      "sha256": "c186a10967f63066c6981fa51ea276d89d62bef4c851c32fea79c30b94537ff4"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_56.html",
+      "file": "index-56.html",
+      "sha256": "eb4830aa602b957488396d70c310643869f1d65474dbe6cdad055a25fde53ff3"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_57.html",
+      "file": "index-57.html",
+      "sha256": "bfc922b41b852c92b82840b1c3fb1ec95b0f0eae199124545ed4a665be089e15"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_58.html",
+      "file": "index-58.html",
+      "sha256": "60e5651e5281b326ea84ecaa05a242d2bad7c673e694652d6c52c14a8adda99b"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_59.html",
+      "file": "index-59.html",
+      "sha256": "967919f12a8d29fc2fdcc655017b8809c7121974263d85e62fed8364b1ff7386"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_60.html",
+      "file": "index-60.html",
+      "sha256": "9d40fcdb9118439e93aaf6877fed8e817c2884cd6d41e0d82669074766f2d9cc"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_61.html",
+      "file": "index-61.html",
+      "sha256": "cacb99aa49fabd7b01466860c5dec6eb52d58ca2a1893674695766bc3b0c3787"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_62.html",
+      "file": "index-62.html",
+      "sha256": "264c4df117818f34847b738117cfd9bdb840db50bad5bb0cc693d27234762dc0"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_63.html",
+      "file": "index-63.html",
+      "sha256": "c01b12490a62442f814c9bb7e8a35750b47623d1fa7662546736cf3d209ad108"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_64.html",
+      "file": "index-64.html",
+      "sha256": "aad850918af7c42b29c7f3a48544871ecf3b194e1799d73360469adbbe47f5c4"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_65.html",
+      "file": "index-65.html",
+      "sha256": "94499f384d0331b6294768b42b9f22b5f363de05ae374d0c1c4d7951c61878d0"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_66.html",
+      "file": "index-66.html",
+      "sha256": "8a2a51e49e1e01be49a56edb2d38b041ab62cea89927441bd9dc8b569a6f2ee8"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/index_67.html",
+      "error": "HTTP 404"
+    }
+  ],
+  "releases": [
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
+      "title": "2026年10月份居民消费价格同比上涨0.7%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261014_1965477.html",
+      "title": "2026年9月份居民消费价格同比上涨0.9%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260909_1965263.html",
+      "title": "2026年8月份居民消费价格同比上涨0.8%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202608/t20260809_1965008.html",
+      "title": "2026年7月份居民消费价格同比上涨0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202607/t20260709_1964084.html",
+      "title": "2026年6月份居民消费价格同比上涨1.0%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202606/t20260610_1963923.html",
+      "title": "2026年5月份居民消费价格同比上涨1.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963659.html",
+      "title": "2026年4月份居民消费价格同比上涨1.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202604/t20260410_1963264.html",
+      "title": "2026年3月份居民消费价格同比上涨1.0%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962732.html",
+      "title": "2026年2月份居民消费价格同比上涨1.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260211_1962588.html",
+      "title": "2026年1月份居民消费价格同比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962273.html",
+      "title": "2025年12月份居民消费价格同比上涨0.8%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251210_1962015.html",
+      "title": "2025年11月份居民消费价格同比上涨0.7%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202511/t20251109_1961826.html",
+      "title": "2025年10月份居民消费价格同比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961521.html",
+      "title": "2025年9月份居民消费价格同比下降0.3%环比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202509/t20250910_1961112.html",
+      "title": "2025年8月份居民消费价格同比下降0.4%环比持平",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202508/t20250809_1960635.html",
+      "title": "2025年7月份居民消费价格同比持平",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202507/t20250709_1960370.html",
+      "title": "2025年6月份居民消费价格同比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202506/t20250609_1960094.html",
+      "title": "2025年5月份居民消费价格同比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202505/t20250510_1959771.html",
+      "title": "2025年4月份居民消费价格同比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202504/t20250410_1959261.html",
+      "title": "2025年3月份居民消费价格同比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202503/t20250309_1958915.html",
+      "title": "2025年2月份居民消费价格同比下降0.7%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202502/t20250209_1958646.html",
+      "title": "2025年1月份居民消费价格同比上涨0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250109_1958170.html",
+      "title": "2024年12月份居民消费价格同比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202412/t20241209_1957689.html",
+      "title": "2024年11月份居民消费价格同比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202411/t20241109_1957353.html",
+      "title": "2024年10月份居民消费价格同比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202410/t20241013_1956899.html",
+      "title": "2024年9月份居民消费价格同比上涨0.4%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202409/t20240909_1956311.html",
+      "title": "2024年8月份居民消费价格同比上涨0.6%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202408/t20240809_1955948.html",
+      "title": "2024年7月份居民消费价格上涨0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202407/t20240710_1955508.html",
+      "title": "2024年6月份居民消费价格同比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202406/t20240612_1954519.html",
+      "title": "2024年5月份居民消费价格同比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202405/t20240511_1950302.html",
+      "title": "2024年4月份居民消费价格同比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202404/t20240411_1948448.html",
+      "title": "2024年3月份居民消费价格同比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202403/t20240321_1948077.html",
+      "title": "2024年2月份居民消费价格同比上涨0.7%环比上涨1.0%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202402/t20240208_1947623.html",
+      "title": "2024年1月份居民消费价格环比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202401/t20240112_1946465.html",
+      "title": "2023年12月份居民消费价格同比下降0.3%环比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202312/t20231209_1945394.html",
+      "title": "2023年11月份居民消费价格同比下降0.5%环比下降0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202311/t20231109_1944382.html",
+      "title": "2023年10月份居民消费价格同比下降0.2%环比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202310/t20231013_1943548.html",
+      "title": "2023年9月份居民消费价格同比持平环比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202309/t20230909_1942695.html",
+      "title": "2023年8月份居民消费价格同比上涨0.1%环比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202308/t20230809_1941863.html",
+      "title": "2023年7月份居民消费价格同比下降0.3%环比上涨0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202307/t20230710_1941147.html",
+      "title": "2023年6月份居民消费价格同比持平环比下降0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202306/t20230609_1940479.html",
+      "title": "2023年5月份居民消费价格同比上涨0.2%环比下降0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202305/t20230511_1939347.html",
+      "title": "2023年4月份居民消费价格同比上涨0.1%环比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202304/t20230411_1938507.html",
+      "title": "2023年3月份居民消费价格同比上涨0.7%环比下降0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230309_1936952.html",
+      "title": "2023年2月份居民消费价格同比上涨1.0%环比下降0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230220_1913661.html",
+      "title": "2023年1月份居民消费价格同比上涨2.1%环比上涨0.8%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901703.html",
+      "title": "2022年12月份居民消费价格同比上涨1.8%环比持平",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901670.html",
+      "title": "2022年11月份居民消费价格同比上涨1.6%环比下降0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901647.html",
+      "title": "2022年10月份居民消费价格同比上涨2.1%环比上涨0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901613.html",
+      "title": "2022年9月份居民消费价格同比上涨2.8%环比上涨0.3%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901570.html",
+      "title": "2022年8月份居民消费价格同比上涨2.5%环比下降0.1%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901542.html",
+      "title": "2022年7月份居民消费价格同比上涨2.7%环比上涨0.5%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901504.html",
+      "title": "2022年6月份居民消费价格同比上涨2.5%环比持平",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901482.html",
+      "title": "2022年5月份居民消费价格同比上涨2.1%环比下降0.2%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901456.html",
+      "title": "2022年4月份居民消费价格同比上涨2.1%环比上涨0.4%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901421.html",
+      "title": "2022年3月份居民消费价格同比上涨1.5%环比持平",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901398.html",
+      "title": "2022年2月份居民消费价格同比上涨0.9%环比上涨0.6%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901367.html",
+      "title": "2022年1月份居民消费价格同比上涨0.9%环比上涨0.4%",
+      "category": "cpi"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901328.html",
+      "title": "2021年12月份居民消费价格同比上涨1.5%环比下降0.3%",
+      "category": "cpi"
+    }
+  ]
+}

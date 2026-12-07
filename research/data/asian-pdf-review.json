@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-11-26T00:40:47.709071+00:00",
+  "passed": true,
+  "scope": "Asian historical event dates, table rows, page numbers and source timezone footnotes; not causal identification",
+  "documents": [
+    {
+      "url": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Ind.pdf",
+      "file": "1f7b1c366548c99b91ec.pdf",
+      "sha256": "fa8fc80379f936728175107698bbcc12bddd1a915f55a58762a59c8abe6129fd",
+      "pdfPages": 33,
+      "pages": [
+        {
+          "pdfPage": 16,
+          "anchors": [
+            "closure of the 16 banks"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 26,
+          "anchors": [
+            "mistake was not the closure",
+            "absence of a com"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 32,
+          "anchors": [
+            "8/14/97",
+            "11/1/97",
+            "11/5/97",
+            "1/27/98"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 33,
+          "anchors": [
+            "Local time",
+            "U.S. eastern standard time"
+          ],
+          "anchorsMatched": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        32
+      ]
+    },
+    {
+      "url": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Kor.pdf",
+      "file": "6bfe98b4cf5aa8a90948.pdf",
+      "sha256": "ac5cac9afafd01e54c484243f049ec968e88a9adc9b538e98021f3db4cb8836a",
+      "pdfPages": 27,
+      "pages": [
+        {
+          "pdfPage": 26,
+          "anchors": [
+            "7/24/97",
+            "11/21/97",
+            "12/4/97"
+          ],
+          "anchorsMatched": true
+        },
+        {
+          "pdfPage": 27,
+          "anchors": [
+            "12/16/97",
+            "1/28/98",
+            "3/16/98",
+            "Eastern standard time"
+          ],
+          "anchorsMatched": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        26,
+        27
+      ]
+    }
+  ]
+}

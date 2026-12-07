@@ -1,0 +1,257 @@
+{
+  "revision": "d92ba2c",
+  "eventCount": 37,
+  "eventHashes": {
+    "bear": "229ea183e4c8b1ba2330ad021cf8bca44bc163539d69dba2afb218d243c2381b",
+    "lehman": "5bb8d3b13eeeeaf04ec9688053732cd182dd0447393be3a40ae55639b467721d",
+    "aig": "6db7366dbf8644886d074180feb7a55922add6161148adabcd8e5547db35372d",
+    "cut": "2507e427c83f095b78d1b4c2e97e8b1e1fcc7938f307ccdbf751248cd126aa58",
+    "nber": "03fe08a8142543fe74003a4809692740dae4eccfcefb88683458806139becf8a",
+    "zero": "df90066bb01792ee81ecedfb971efb860670da5af908d1f354c5efd5cf58d257",
+    "qe": "ddcef25b741fb81de5db4e365ef2a14cfcb52a1b5ff026f5939ce35c0b04227a",
+    "covidrate": "65bc56ade3492a411256728b9c76a7974da25c74f50146f746d95fd65275bbd3",
+    "stayhome": "107c702ce0f19779250a192d1b1f2c4850e9baa3023d2a66e28a61d48ce2a1aa",
+    "jobs2020": "73033c126ba7501712a485d56bf6cc8f373f74d48c7bd48b1c033df114bd77ef",
+    "svb": "bbd9272e22a343c6d517e6a5da34cca49cc4d4eebf1fff63f1c09fee8c5abfee",
+    "btfp": "ad1785deb3d1216f0863f93e4a7877ed3edacb3770c1d106144980a9334fefe8",
+    "cn-stimulus-2008": "137de51aff72064bed161711d902e4ee25cac64cf0dc239f603fe3d67939f4ee",
+    "cn-fx-2015": "30dc3ba3f06b567dd180a949f08852abf5d440120421a35047422df21415259d",
+    "cn-wuhan-2020": "0ad6c3ea3fdd40b08ed6de53b0bde4f73b7200adc7f8f7e8ba0f23ab8ba84f22",
+    "ea-greece-2010": "7833d179c8e6ff933ec284961cfa53307dfe1e05761792449b45b01e4e42551d",
+    "ea-draghi-2012": "e32f7b1b2045d1f255b5d0b710d154286842befd4754aee8a692276e38d8b7fa",
+    "ea-omt-2012": "01b7fb3984f48fff6903cea100b7de1734328b8db4a22c43e6591e4a754b0517",
+    "ea-pepp-2020": "f2e588a86591fb0641076a5f3743d118683408b3629e40be3ff4ccdd990b2758",
+    "ea-rate-decision-2022": "f4cf01c2438aaa371abb62ad0de9b0d757f92eb76c23e7a9fad5ae88ff09fce7",
+    "ea-rate-effective-2022": "850985343bdf52359832f6530b201a9fb4487434023fa15dca39674ced1760f2",
+    "th-baht-1997": "e291d1f8ed1a1ed7a8b0a562cb93fa2e67043f84f4b6dde40696eba7bb293508",
+    "ru-debt-1998": "e355482852974bdc121eeab7c5692a9a6fadae1fea4885cb0076f0af9eefb574",
+    "ltcm-recapitalisation-1998": "3203d40b066948189fe45e0dc09d0fbb68395c1b3318801f9f478802f0b24157",
+    "us-fed-cut-2001": "a4ad5dc136586b777ef1eea0d655b474efeed9823ba6bd1b51baa4c0814b7468",
+    "us-september-11-2001": "9e6a024fbd11c8e42bb187852e415006a26e9fccfa1f10d450c1b5e103fb1ef7",
+    "us-fannie-appointed-2008": "af657c9452fd99b65fdb8c9a1603967b81944b5b6a632c9953f780b38150241b",
+    "us-gse-announced-2008": "d48d274c9d0769eb68f3ecda9bb1e1f9c92514456c0c6d7b6970f9e4fd225a2b",
+    "us-wamu-2008": "39642bf951a54b7bd0a291074bcee7739a0447c6b99f7b0d987c321741451e64",
+    "cn-bank-capital-notice-1998": "eb097cb3e8765845c0ab0f0e7883479818ba2e21e9b362352901edeaef0b75a7",
+    "cn-bank-capital-issue-1998": "9bfca35c895a487d44a33e4ec263274a6db5422d2b35f06fd1b801c27f23bcf6",
+    "cn-shanghai-notice-2022": "a82cb658f96db6e09bb4c864b5f26de76b428d88ba3f5595b9c0b6051097dd82",
+    "cn-shanghai-start-2022": "3188a43765cde116636f18eefc963211145dfdeb51701af976c56edee880b2c7",
+    "cn-gdp-release-2022q2": "141173d6b66fd4782be0e01b16d1ebd92c5b6336ec763babfa7105064ec52e65",
+    "cn-policy-rate-effective-2024": "9a88cd2b8163cfed394cb355f5d940afc108beb25a46ce26cff3ed92daef031f",
+    "ea-ukraine-war-2022": "56e4ab3e581c6e0816e66a5f7c9461cf2ec72c7441c565634000d50b96d548a7",
+    "ch-credit-suisse-2023": "5b9539d3cc9caf5c8ba90042d447490acdbd2ad14326cb0950b27c4ce555c3ca"
+  },
+  "archiveHashes": {
+    "abf9656cb161403855f1.html": "07916e283c8307af8d7588e1ca3e1dd4c01d6f62383f088258c037025558455f",
+    "571a17c3d2b2dcb82935.html": "2069832575b83dd619106064b154e689ca3f8820275cf2bf7c7c238fc7c7053e",
+    "6a872bbb987290613e50.html": "922c4960c5181418d986e2db850d6e7793d958e5a6dbfe9533ab6e4d45783d87",
+    "7c39b7316fb6390bfe73.html": "6bc64df5a83349227429a0d82d120752a51d0c5d00f9ddcb36d1ed76d8086d10",
+    "33b6f2275fe1b1df202f.pdf": "330f206dcf770e24128089c6d61baf3e149db5fc3c1287527dd26846a462be32",
+    "ae4f10f5e2798837f864.html": "b39f8df3ef5fb9861172c4ef5114d71fbf0d369605210c369b35d8e6d0967942",
+    "03cfc6190a21b8cff732.pdf": "d401c9da72dabef7a56fcbc428052b5eeabf3a8ea9d7fcdf4eca7ad034dae2db",
+    "a259802f8b699ea6abd5.html": "9ba14f23ba91488136c1f837f58a77aa8fed2eb87b5f73b7d864cb34b170a52d",
+    "d1963d11b4a449033296.html": "3ac4c2bb155d3a9483ac1ce29f10b14fcd985e41ef2b0acf4954b430bf909b1f",
+    "da1710ebc7c4ec722bd2.html": "e16c47e156de87615c83073b2da97580b9c117775e45627b686165f78cb057f2",
+    "1cd7f4c1eace9775abbd.html": "0cdf688c3c1f9c1bbf52aa40e85382868454f2101af2db945e0af09644479ea8",
+    "c91b255702e727449f2e.html": "afb5497d5c51ed02ece18af41a8c529173aee34b601d809e1ebdcad28f736441",
+    "152ad1307f83dd87b8c3.pdf": "9cc0ad3d58c2c575f03b6d71d8a85ad8e74801870db571b8515601eb69f93683"
+  },
+  "directoryFileHashes": {
+    "crises": "0320862d71e5e0cf71a57f8981ee954534d99dd36f612f7e2fe450eabc39ca95",
+    "cycles": "299121acb2c9154a620ae537ee41bc8002894a4acf4d339afffef04ade403a2d",
+    "currency": "5e71c38171d17f14e80cd192b370f3eb051c1a76416a9c5c109341659f3c17d7",
+    "banking-months": "d5de0ab5618e04d93e7b8c887434895acd377adb2072774aeb5456431813c803"
+  },
+  "eventIdentities": {
+    "bear": {
+      "date": "2008-03-16",
+      "kind": "金融机构",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20080316a.htm"
+    },
+    "lehman": {
+      "date": "2008-09-15",
+      "kind": "金融机构",
+      "source": "https://www.fdic.gov/analysis/2011-01/orderly-liquidation-lehman-brothers-holdings-inc-under-dodd-frank-act"
+    },
+    "aig": {
+      "date": "2008-09-16",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm"
+    },
+    "cut": {
+      "date": "2008-10-08",
+      "kind": "政策应对",
+      "source": "https://fraser.stlouisfed.org/files/docs/historical/FOMC/meetingdocuments/20081008statement.pdf"
+    },
+    "nber": {
+      "date": "2008-12-01",
+      "kind": "事后认定",
+      "source": "https://www.nber.org/research/business-cycle-dating/business-cycle-dating-committee-announcements"
+    },
+    "zero": {
+      "date": "2008-12-16",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm"
+    },
+    "qe": {
+      "date": "2009-03-18",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20090318a.htm"
+    },
+    "covidrate": {
+      "date": "2020-03-15",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a1.htm"
+    },
+    "stayhome": {
+      "date": "2020-03-19",
+      "kind": "公共卫生限制",
+      "source": "https://www.gov.ca.gov/2020/03/19/governor-gavin-newsom-issues-stay-at-home-order/"
+    },
+    "jobs2020": {
+      "date": "2020-05-08",
+      "kind": "数据发布",
+      "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm"
+    },
+    "svb": {
+      "date": "2023-03-10",
+      "kind": "金融机构",
+      "source": "https://dfpi.ca.gov/press_release/california-financial-regulator-takes-possession-of-silicon-valley-bank/"
+    },
+    "btfp": {
+      "date": "2023-03-12",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm"
+    },
+    "cn-stimulus-2008": {
+      "date": "2008-11-09",
+      "kind": "政策应对",
+      "source": "https://www.qingdao.gov.cn/lslm/zt/jdxx/sjbs/202111/t20211119_3845831.shtml"
+    },
+    "cn-fx-2015": {
+      "date": "2015-08-11",
+      "kind": "制度调整",
+      "source": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125227/125957/2161441/4e34b7dafed8490d8612a70b893f479f/2015110619161324598.pdf"
+    },
+    "cn-wuhan-2020": {
+      "date": "2020-01-23",
+      "kind": "公共卫生限制",
+      "source": "https://www.huangpi.gov.cn/ywdt/hpyw/202004/t20200420_1036249.html"
+    },
+    "ea-greece-2010": {
+      "date": "2010-05-09",
+      "kind": "政策应对",
+      "source": "https://www.imf.org/external/np/sec/pr/2010/pr10187.htm"
+    },
+    "ea-draghi-2012": {
+      "date": "2012-07-26",
+      "kind": "政策沟通",
+      "source": "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html"
+    },
+    "ea-omt-2012": {
+      "date": "2012-09-06",
+      "kind": "政策应对",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html"
+    },
+    "ea-pepp-2020": {
+      "date": "2020-03-18",
+      "kind": "政策应对",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200318_1~3949d6f266.en.html"
+    },
+    "ea-rate-decision-2022": {
+      "date": "2022-07-21",
+      "kind": "政策调整",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.en.html"
+    },
+    "ea-rate-effective-2022": {
+      "date": "2022-07-27",
+      "kind": "政策实施",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.en.html"
+    },
+    "th-baht-1997": {
+      "date": "1997-07-02",
+      "kind": "制度调整",
+      "source": "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9712"
+    },
+    "ru-debt-1998": {
+      "date": "1998-08-17",
+      "kind": "主权风险",
+      "source": "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9830"
+    },
+    "ltcm-recapitalisation-1998": {
+      "date": "1998-09-23",
+      "kind": "风险处置",
+      "source": "https://www.federalreserve.gov/boarddocs/testimony/1998/19981001.htm"
+    },
+    "us-fed-cut-2001": {
+      "date": "2001-01-03",
+      "kind": "政策应对",
+      "source": "https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/"
+    },
+    "us-september-11-2001": {
+      "date": "2001-09-11",
+      "kind": "外部冲击",
+      "source": "https://www.federalreservehistory.org/essays/september-11"
+    },
+    "us-fannie-appointed-2008": {
+      "date": "2008-09-06",
+      "kind": "政策实施",
+      "source": "https://www.fhfa.gov/document/notice-regarding-determination-and-appointment-of-conservator-0"
+    },
+    "us-gse-announced-2008": {
+      "date": "2008-09-07",
+      "kind": "政策公告",
+      "source": "https://www.fhfa.gov/news/fact-sheet/conservatorship-of-fannie-mae-and-freddie-mac"
+    },
+    "us-wamu-2008": {
+      "date": "2008-09-25",
+      "kind": "金融机构",
+      "source": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf"
+    },
+    "cn-bank-capital-notice-1998": {
+      "date": "1998-08-17",
+      "kind": "政策公告",
+      "source": "https://czj.sh.gov.cn/zys_8908/zcfg_8983/zcfb_8985/gkgl_8991/gjzw/20030325/0017-155608.html"
+    },
+    "cn-bank-capital-issue-1998": {
+      "date": "1998-08-18",
+      "kind": "政策实施",
+      "source": "https://czj.sh.gov.cn/zys_8908/zcfg_8983/zcfb_8985/gkgl_8991/gjzw/20030325/0017-155608.html"
+    },
+    "cn-shanghai-notice-2022": {
+      "date": "2022-03-27",
+      "kind": "政策公告",
+      "source": "https://www.shanghai.gov.cn/nw12344/20220327/632dcce0c3804f33a39b0236a792dea8.html"
+    },
+    "cn-shanghai-start-2022": {
+      "date": "2022-03-28",
+      "kind": "公共卫生限制",
+      "source": "https://www.shanghai.gov.cn/nw12344/20220327/632dcce0c3804f33a39b0236a792dea8.html"
+    },
+    "cn-gdp-release-2022q2": {
+      "date": "2022-07-15",
+      "kind": "数据发布",
+      "source": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202207/t20220715_1886444.html"
+    },
+    "cn-policy-rate-effective-2024": {
+      "date": "2024-09-27",
+      "kind": "政策实施",
+      "source": "https://app.www.gov.cn/govdata/gov/202409/27/519932/article.html"
+    },
+    "ea-ukraine-war-2022": {
+      "date": "2022-02-24",
+      "kind": "外部冲击",
+      "source": "https://www.consilium.europa.eu/en/press/press-releases/2022/02/24/european-council-conclusions-24-february-2022/"
+    },
+    "ch-credit-suisse-2023": {
+      "date": "2023-03-19",
+      "kind": "风险处置",
+      "source": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2023/pre_20230319_1/publications0_en/pre_20230319.en.pdf"
+    }
+  },
+  "wordingCorrection": {
+    "id": "th-baht-1997",
+    "before": "当前没有接入泰国本国汇率和资产负债表，不能把中美欧压力曲线当成泰国指标，也不能由同日走势测出这一节点的净影响。",
+    "after": "本主图展示中美欧外部背景，不能当成泰国指标；独立汇率复盘已提供泰国汇率与储备，但未提供完整资产负债表，亦未测定该节点的净影响。",
+    "reason": "跨国汇率与储备档案已在早先交付加入；修正过时的未接入表述，主图仍为中美欧背景，事件事实和来源不变。"
+  }
+}

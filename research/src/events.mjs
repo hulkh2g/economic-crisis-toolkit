@@ -1,0 +1,9 @@
+import {readFileSync,existsSync} from 'node:fs';
+import vm from 'node:vm';
+import {validateEvents,isReference} from '../public/files/event-evidence.js';
+const scripts=['timeline-events.js','historical-evidence.js','asian-evidence.js','lebanon-evidence.js','argentina-turkey-evidence.js','sri-lanka-evidence.js','iceland-evidence.js','greece-evidence.js','ireland-evidence.js','japan-evidence.js','thailand-evidence.js','market-evidence.js','cyprus-evidence.js'];
+export function readTimelineEvents(){const scope={window:{}};for(const script of scripts)vm.runInNewContext(readFileSync(new URL('../public/files/'+script,import.meta.url),'utf8'),scope,{timeout:1000});return validateEvents(JSON.parse(JSON.stringify(scope.window.TIMELINE_EVENTS)));}
+const events=readTimelineEvents(),manifestPath=new URL('../data/event-source-manifest.json',import.meta.url),manifest=existsSync(manifestPath)?JSON.parse(readFileSync(manifestPath,'utf8')):{sources:{}};
+export function eventEvidence(){return {events,archives:manifest.sources,coverage:{total:events.length,referenceNodes:events.filter(isReference).length,byRegion:Object.fromEntries(['US','CN','EA'].map(region=>[region,events.filter(e=>(e.regions||['US']).includes(region)).length])),archivedSources:Object.values(manifest.sources).filter(s=>s.available).length,complete:false,note:'关联节点是有限复盘资料；数量不代表事件完整或已证明因果。'}};}
+export function crisisEvidence(id){const linked=events.flatMap(event=>(event.crisisLinks||[]).filter(link=>link.id===id).map(link=>({...event,crisisRelationship:link.relationship,crisisNote:link.note})));return {status:linked.length?'partial':'unlinked',complete:false,eventCount:linked.length,events:linked};}
+export function eventSource(id){return Object.values(manifest.sources).find(source=>source.id===id&&source.available)||null;}

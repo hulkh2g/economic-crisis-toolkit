@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-26T02:11:06.266Z",
+  "url": "https://www.banqueducanada.ca/wp-content/uploads/2023/07/tr124.pdf",
+  "file": "boc-method-2026.pdf",
+  "sha256": "c695f5b1ebe194cb6e4dcd0cf2dcbcd5bd9721dc37ff56e131e3156f16badc5f",
+  "scope": "Quality score definition: 1 high relative reliability, 4 least. Annual debt stocks and source definitions. Not causal identification.",
+  "textReviewedPages": [
+    4,
+    13
+  ],
+  "visuallyReviewedPages": [
+    13
+  ],
+  "qualityScorePage": {
+    "pdfPage": 13,
+    "printedPage": 12,
+    "anchors": [
+      "1 (denoting high reliability)",
+      "4 (denoting least reliability)"
+    ]
+  }
+}

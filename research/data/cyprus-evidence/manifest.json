@@ -1,0 +1,35 @@
+{
+  "builtAt": "2026-11-26T14:34:57.553Z",
+  "series": {
+    "CY_DEPOSITS": {
+      "file": "deposits.csv",
+      "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.CY.N.A.L20.A.1.U2.2300.Z01.E?format=csvdata",
+      "fetchedAt": "2026-11-26T14:26:33.741Z",
+      "sha256": "23abac531b70eab93c01a6aec05943a339cc3c0c82b70c42d519c4355fafd8c7",
+      "positions": 252,
+      "nonNull": 252,
+      "first": "2005-11-01",
+      "last": "2026-10-01"
+    },
+    "CY_UNRATE": {
+      "file": "unemployment.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?lang=EN&geo=CY&sex=T&age=TOTAL&unit=PC_ACT&s_adj=SA&sinceTimePeriod=1995-01",
+      "fetchedAt": "2026-11-26T14:27:51.331Z",
+      "sha256": "44c74d0d855971261b3d361d1add6c75e1cf557ee4aa0f1dc3610c9719514d36",
+      "positions": 382,
+      "nonNull": 321,
+      "first": "2000-01-01",
+      "last": "2026-09-01"
+    },
+    "CY_GDP_QOQ": {
+      "file": "gdp.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?lang=EN&geo=CY&na_item=B1GQ&unit=CLV_PCH_PRE&s_adj=SCA&sinceTimePeriod=1995-Q1",
+      "fetchedAt": "2026-11-26T14:27:54.241Z",
+      "sha256": "60c83a0e4787cc3ff7533e9630b397fad8cadf32a412ab198f8630a679d448d5",
+      "positions": 127,
+      "nonNull": 122,
+      "first": "1996-04-01",
+      "last": "2026-07-01"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "id": "DT.DOD.DSTC.IR.ZS",
+      "url": "https://api.worldbank.org/v2/indicator/DT.DOD.DSTC.IR.ZS?format=json",
+      "file": "52442bf1476baf9776e0.json",
+      "sha256": "52442bf1476baf9776e0092fe977ce2819e9d68a94ef316a95afccb14457f9c3",
+      "fetchedAt": "2026-11-25T22:19:37.806Z",
+      "name": "Short-term debt (% of total reserves)",
+      "sourceNote": "Short-term debt includes all debt having an original maturity of one year or less and interest in arrears on long-term debt. Total reserves includes gold.",
+      "sourceOrganization": "World Development Indicators, World Bank (WB);\nInternational Monetary Fund (IMF), type: Balance of Payments Statistics Yearbook and data files;\nWorld Bank (WB), type: GDP estimates;\nOrganisation for Economic Co-operation and Development (OECD), type: GDP estimates"
+    },
+    {
+      "id": "BN.CAB.XOKA.GD.ZS",
+      "url": "https://api.worldbank.org/v2/indicator/BN.CAB.XOKA.GD.ZS?format=json",
+      "file": "0c9f6a6e82c0fb828a7d.json",
+      "sha256": "0c9f6a6e82c0fb828a7d41a14766f8810a57109b219db5d768d5bd53fdfedfb5",
+      "fetchedAt": "2026-11-25T22:19:37.874Z",
+      "name": "Current account balance (% of GDP)",
+      "sourceNote": "Balance of current transactions (transactions in goods and services, earned income and transfer income) between residents and non-residents. The term current account balance is used in the external accounts and is expressed from the perspective of resident units. The term current external balance is used in the national accounts and is expressed from the perspective of the non-resident units, and therefore with the opposite sign. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "sourceOrganization": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF);\nWorld Development Indicators Database, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD)"
+    }
+  ]
+}

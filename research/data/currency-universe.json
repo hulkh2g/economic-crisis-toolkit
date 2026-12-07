@@ -1,0 +1,1340 @@
+{
+  "manifest": {
+    "id": "lv2020-country-universe-1.0",
+    "sourceFile": "lv2020-crises.xlsx",
+    "sha256": "24545e4d95e459dd83264fd92531dc9f02fcb13831b9170f77c7d0c4ef0814aa",
+    "sheet": "Crisis Years",
+    "coverageStart": 1970,
+    "coverageEnd": 2017,
+    "rows": 165,
+    "mappedRows": 164,
+    "definition": "只从原始附表国家行建立研究母体；空货币单元格仅表示该目录没有起始标签，不代表没有经济危机。",
+    "limits": [
+      "南斯拉夫不自动并入塞尔维亚或其他继承国。",
+      "当前ISO2匹配不是国家边界和货币制度的历史重建。",
+      "新喀里多尼亚ISO2已匹配，但现有BIS面板没有NC序列，后续仍须排除。"
+    ]
+  },
+  "countries": [
+    {
+      "code": "AL",
+      "country": "Albania",
+      "sourceCountry": "Albania",
+      "sourceRow": 3,
+      "sourceCurrencyCell": 1997,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DZ",
+      "country": "Algeria",
+      "sourceCountry": "Algeria",
+      "sourceRow": 4,
+      "sourceCurrencyCell": "1988, 1994",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AO",
+      "country": "Angola",
+      "sourceCountry": "Angola",
+      "sourceRow": 5,
+      "sourceCurrencyCell": "1991, 1996, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AR",
+      "country": "Argentina",
+      "sourceCountry": "Argentina",
+      "sourceRow": 6,
+      "sourceCurrencyCell": "1975, 1981, 1987, 2002, 2013",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AM",
+      "country": "Armenia",
+      "sourceCountry": "Armenia",
+      "sourceRow": 7,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "sourceCountry": "Australia",
+      "sourceRow": 8,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AT",
+      "country": "Austria",
+      "sourceCountry": "Austria",
+      "sourceRow": 9,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "AZ",
+      "country": "Azerbaijan",
+      "sourceCountry": "Azerbaijan",
+      "sourceRow": 10,
+      "sourceCurrencyCell": 2015,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BD",
+      "country": "Bangladesh",
+      "sourceCountry": "Bangladesh",
+      "sourceRow": 11,
+      "sourceCurrencyCell": 1976,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BB",
+      "country": "Barbados",
+      "sourceCountry": "Barbados",
+      "sourceRow": 12,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BY",
+      "country": "Belarus",
+      "sourceCountry": "Belarus",
+      "sourceRow": 13,
+      "sourceCurrencyCell": "1997, 2009, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BE",
+      "country": "Belgium",
+      "sourceCountry": "Belgium",
+      "sourceRow": 14,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BZ",
+      "country": "Belize",
+      "sourceCountry": "Belize",
+      "sourceRow": 15,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BJ",
+      "country": "Benin",
+      "sourceCountry": "Benin",
+      "sourceRow": 16,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BT",
+      "country": "Bhutan",
+      "sourceCountry": "Bhutan",
+      "sourceRow": 17,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BO",
+      "country": "Bolivia",
+      "sourceCountry": "Bolivia",
+      "sourceRow": 18,
+      "sourceCurrencyCell": "1973, 1981",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BA",
+      "country": "Bosnia and Herzegovina",
+      "sourceCountry": "Bosnia and Herzegovina",
+      "sourceRow": 19,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BW",
+      "country": "Botswana",
+      "sourceCountry": "Botswana",
+      "sourceRow": 20,
+      "sourceCurrencyCell": 1984,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
+      "sourceCountry": "Brazil",
+      "sourceRow": 21,
+      "sourceCurrencyCell": "1976, 1982, 1987, 1992, 1999, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BN",
+      "country": "Brunei",
+      "sourceCountry": "Brunei",
+      "sourceRow": 22,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BG",
+      "country": "Bulgaria",
+      "sourceCountry": "Bulgaria",
+      "sourceRow": 23,
+      "sourceCurrencyCell": 1996,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BF",
+      "country": "Burkina Faso",
+      "sourceCountry": "Burkina Faso",
+      "sourceRow": 24,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "BI",
+      "country": "Burundi",
+      "sourceCountry": "Burundi",
+      "sourceRow": 25,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KH",
+      "country": "Cambodia",
+      "sourceCountry": "Cambodia",
+      "sourceRow": 26,
+      "sourceCurrencyCell": "1971, 1992",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CM",
+      "country": "Cameroon",
+      "sourceCountry": "Cameroon",
+      "sourceRow": 27,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "sourceCountry": "Canada",
+      "sourceRow": 28,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CV",
+      "country": "Cape Verde",
+      "sourceCountry": "Cape Verde",
+      "sourceRow": 29,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CF",
+      "country": "Central African Republic",
+      "sourceCountry": "Central African Rep.",
+      "sourceRow": 30,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TD",
+      "country": "Chad",
+      "sourceCountry": "Chad",
+      "sourceRow": 31,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CL",
+      "country": "Chile",
+      "sourceCountry": "Chile",
+      "sourceRow": 32,
+      "sourceCurrencyCell": "1972, 1982",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CN",
+      "country": "China, P.R.",
+      "sourceCountry": "China, P.R.",
+      "sourceRow": 33,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CO",
+      "country": "Colombia",
+      "sourceCountry": "Colombia",
+      "sourceRow": 34,
+      "sourceCurrencyCell": 1985,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KM",
+      "country": "Comoros",
+      "sourceCountry": "Comoros",
+      "sourceRow": 35,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CD",
+      "country": "Democratic Republic of Congo",
+      "sourceCountry": "Congo, Dem. Rep. of",
+      "sourceRow": 36,
+      "sourceCurrencyCell": "1976, 1983, 1989, 1994, 1999, 2009, 2016",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CG",
+      "country": "Republic of Congo",
+      "sourceCountry": "Congo, Rep. of",
+      "sourceRow": 37,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CR",
+      "country": "Costa Rica",
+      "sourceCountry": "Costa Rica",
+      "sourceRow": 38,
+      "sourceCurrencyCell": "1981, 1991",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CI",
+      "country": "Cote d'Ivoire",
+      "sourceCountry": "Côte d’Ivoire",
+      "sourceRow": 39,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "HR",
+      "country": "Croatia",
+      "sourceCountry": "Croatia",
+      "sourceRow": 40,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CZ",
+      "country": "Czech Republic",
+      "sourceCountry": "Czech Republic",
+      "sourceRow": 41,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CY",
+      "country": "Cyprus",
+      "sourceCountry": "Cyprus",
+      "sourceRow": 42,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DK",
+      "country": "Denmark",
+      "sourceCountry": "Denmark",
+      "sourceRow": 43,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DJ",
+      "country": "Djibouti",
+      "sourceCountry": "Djibouti",
+      "sourceRow": 44,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DM",
+      "country": "Dominica",
+      "sourceCountry": "Dominica",
+      "sourceRow": 45,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DO",
+      "country": "Dominican Republic",
+      "sourceCountry": "Dominican Republic",
+      "sourceRow": 46,
+      "sourceCurrencyCell": "1985, 1990, 2003",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "EC",
+      "country": "Ecuador",
+      "sourceCountry": "Ecuador",
+      "sourceRow": 47,
+      "sourceCurrencyCell": "1982, 1999",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "EG",
+      "country": "Egypt",
+      "sourceCountry": "Egypt",
+      "sourceRow": 48,
+      "sourceCurrencyCell": "1979, 1990, 2016",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SV",
+      "country": "El Salvador",
+      "sourceCountry": "El Salvador",
+      "sourceRow": 49,
+      "sourceCurrencyCell": 1986,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GQ",
+      "country": "Equatorial Guinea",
+      "sourceCountry": "Equatorial Guinea",
+      "sourceRow": 50,
+      "sourceCurrencyCell": "1980, 1994",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ER",
+      "country": "Eritrea",
+      "sourceCountry": "Eritrea",
+      "sourceRow": 51,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "EE",
+      "country": "Estonia",
+      "sourceCountry": "Estonia",
+      "sourceRow": 52,
+      "sourceCurrencyCell": 1992,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ET",
+      "country": "Ethiopia",
+      "sourceCountry": "Ethiopia",
+      "sourceRow": 53,
+      "sourceCurrencyCell": 1993,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "FJ",
+      "country": "Fiji",
+      "sourceCountry": "Fiji",
+      "sourceRow": 54,
+      "sourceCurrencyCell": 1998,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "FI",
+      "country": "Finland",
+      "sourceCountry": "Finland",
+      "sourceRow": 55,
+      "sourceCurrencyCell": 1993,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "FR",
+      "country": "France",
+      "sourceCountry": "France",
+      "sourceRow": 56,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GA",
+      "country": "Gabon",
+      "sourceCountry": "Gabon",
+      "sourceRow": 57,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GM",
+      "country": "Gambia",
+      "sourceCountry": "Gambia, The",
+      "sourceRow": 58,
+      "sourceCurrencyCell": "1985, 2003",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GE",
+      "country": "Georgia",
+      "sourceCountry": "Georgia",
+      "sourceRow": 59,
+      "sourceCurrencyCell": "1992, 1999",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "sourceCountry": "Germany",
+      "sourceRow": 60,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GH",
+      "country": "Ghana",
+      "sourceCountry": "Ghana",
+      "sourceRow": 61,
+      "sourceCurrencyCell": "1978, 1983, 1993, 2000, 2009, 2014",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GR",
+      "country": "Greece",
+      "sourceCountry": "Greece",
+      "sourceRow": 62,
+      "sourceCurrencyCell": 1983,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GD",
+      "country": "Grenada",
+      "sourceCountry": "Grenada",
+      "sourceRow": 63,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GT",
+      "country": "Guatemala",
+      "sourceCountry": "Guatemala",
+      "sourceRow": 64,
+      "sourceCurrencyCell": 1986,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GN",
+      "country": "Guinea",
+      "sourceCountry": "Guinea",
+      "sourceRow": 65,
+      "sourceCurrencyCell": "1982, 2005",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GW",
+      "country": "Guinea-Bissau",
+      "sourceCountry": "Guinea-Bissau",
+      "sourceRow": 66,
+      "sourceCurrencyCell": "1980, 1994",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GY",
+      "country": "Guyana",
+      "sourceCountry": "Guyana",
+      "sourceRow": 67,
+      "sourceCurrencyCell": 1987,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "HT",
+      "country": "Haiti",
+      "sourceCountry": "Haiti",
+      "sourceRow": 68,
+      "sourceCurrencyCell": "1992, 2003",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "HN",
+      "country": "Honduras",
+      "sourceCountry": "Honduras",
+      "sourceRow": 69,
+      "sourceCurrencyCell": 1990,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "HK",
+      "country": "China, P.R.: Hong Kong",
+      "sourceCountry": "China, P.R.: Hong Kong",
+      "sourceRow": 70,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "HU",
+      "country": "Hungary",
+      "sourceCountry": "Hungary",
+      "sourceRow": 71,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IS",
+      "country": "Iceland",
+      "sourceCountry": "Iceland",
+      "sourceRow": 72,
+      "sourceCurrencyCell": "1975, 1981, 1989, 2008",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "sourceCountry": "India",
+      "sourceRow": 73,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ID",
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "sourceRow": 74,
+      "sourceCurrencyCell": "1979, 1998",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IR",
+      "country": "Iran",
+      "sourceCountry": "Iran, I.R. of",
+      "sourceRow": 75,
+      "sourceCurrencyCell": "1985, 1993, 2000, 2013",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IE",
+      "country": "Ireland",
+      "sourceCountry": "Ireland",
+      "sourceRow": 76,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IL",
+      "country": "Israel",
+      "sourceCountry": "Israel",
+      "sourceRow": 77,
+      "sourceCurrencyCell": "1975, 1980, 1985",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "IT",
+      "country": "Italy",
+      "sourceCountry": "Italy",
+      "sourceRow": 78,
+      "sourceCurrencyCell": 1981,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "JM",
+      "country": "Jamaica",
+      "sourceCountry": "Jamaica",
+      "sourceRow": 79,
+      "sourceCurrencyCell": "1978, 1983, 1991",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "JP",
+      "country": "Japan",
+      "sourceCountry": "Japan",
+      "sourceRow": 80,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "JO",
+      "country": "Jordan",
+      "sourceCountry": "Jordan",
+      "sourceRow": 81,
+      "sourceCurrencyCell": 1989,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KZ",
+      "country": "Kazakhstan",
+      "sourceCountry": "Kazakhstan",
+      "sourceRow": 82,
+      "sourceCurrencyCell": "1999, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KE",
+      "country": "Kenya",
+      "sourceCountry": "Kenya",
+      "sourceRow": 83,
+      "sourceCurrencyCell": 1993,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KR",
+      "country": "Korea",
+      "sourceCountry": "Korea",
+      "sourceRow": 84,
+      "sourceCurrencyCell": 1998,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KW",
+      "country": "Kuwait",
+      "sourceCountry": "Kuwait",
+      "sourceRow": 85,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KG",
+      "country": "Kyrgyz Republic",
+      "sourceCountry": "Kyrgyz Republic",
+      "sourceRow": 86,
+      "sourceCurrencyCell": 1997,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LA",
+      "country": "Laos",
+      "sourceCountry": "Lao People’s Dem. Rep.",
+      "sourceRow": 87,
+      "sourceCurrencyCell": "1972, 1978, 1986, 1997",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LV",
+      "country": "Latvia",
+      "sourceCountry": "Latvia",
+      "sourceRow": 88,
+      "sourceCurrencyCell": 1992,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LB",
+      "country": "Lebanon",
+      "sourceCountry": "Lebanon",
+      "sourceRow": 89,
+      "sourceCurrencyCell": "1984, 1990",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LS",
+      "country": "Lesotho",
+      "sourceCountry": "Lesotho",
+      "sourceRow": 90,
+      "sourceCurrencyCell": "1985, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LR",
+      "country": "Liberia",
+      "sourceCountry": "Liberia",
+      "sourceRow": 91,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LY",
+      "country": "Libya",
+      "sourceCountry": "Libya",
+      "sourceRow": 92,
+      "sourceCurrencyCell": 2002,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LT",
+      "country": "Lithuania",
+      "sourceCountry": "Lithuania",
+      "sourceRow": 93,
+      "sourceCurrencyCell": 1992,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LU",
+      "country": "Luxembourg",
+      "sourceCountry": "Luxembourg",
+      "sourceRow": 94,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MK",
+      "country": "Macedonia",
+      "sourceCountry": "Macedonia",
+      "sourceRow": 95,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MG",
+      "country": "Madagascar",
+      "sourceCountry": "Madagascar",
+      "sourceRow": 96,
+      "sourceCurrencyCell": "1984, 1994, 2004",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MW",
+      "country": "Malawi",
+      "sourceCountry": "Malawi",
+      "sourceRow": 97,
+      "sourceCurrencyCell": "1994, 2012",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MY",
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "sourceRow": 98,
+      "sourceCurrencyCell": 1998,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MV",
+      "country": "Maldives",
+      "sourceCountry": "Maldives",
+      "sourceRow": 99,
+      "sourceCurrencyCell": 1975,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ML",
+      "country": "Mali",
+      "sourceCountry": "Mali",
+      "sourceRow": 100,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MR",
+      "country": "Mauritania",
+      "sourceCountry": "Mauritania",
+      "sourceRow": 101,
+      "sourceCurrencyCell": 1993,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MU",
+      "country": "Mauritius",
+      "sourceCountry": "Mauritius",
+      "sourceRow": 102,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MX",
+      "country": "Mexico",
+      "sourceCountry": "Mexico",
+      "sourceRow": 103,
+      "sourceCurrencyCell": "1977, 1982, 1995",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MD",
+      "country": "Moldova",
+      "sourceCountry": "Moldova",
+      "sourceRow": 104,
+      "sourceCurrencyCell": 1999,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MN",
+      "country": "Mongolia",
+      "sourceCountry": "Mongolia",
+      "sourceRow": 105,
+      "sourceCurrencyCell": "1990, 1997",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MA",
+      "country": "Morocco",
+      "sourceCountry": "Morocco",
+      "sourceRow": 106,
+      "sourceCurrencyCell": 1981,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MZ",
+      "country": "Mozambique",
+      "sourceCountry": "Mozambique",
+      "sourceRow": 107,
+      "sourceCurrencyCell": "1987, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "MM",
+      "country": "Myanmar",
+      "sourceCountry": "Myanmar",
+      "sourceRow": 108,
+      "sourceCurrencyCell": "1975, 1990, 1996, 2001,2007, 2012",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NA",
+      "country": "Namibia",
+      "sourceCountry": "Namibia",
+      "sourceRow": 109,
+      "sourceCurrencyCell": "1984, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NP",
+      "country": "Nepal",
+      "sourceCountry": "Nepal",
+      "sourceRow": 110,
+      "sourceCurrencyCell": "1984, 1992",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
+      "sourceCountry": "Netherlands",
+      "sourceRow": 111,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NC",
+      "country": "New Caledonia",
+      "sourceCountry": "New Caledonia",
+      "sourceRow": 112,
+      "sourceCurrencyCell": 1981,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NZ",
+      "country": "New Zealand",
+      "sourceCountry": "New Zealand",
+      "sourceRow": 113,
+      "sourceCurrencyCell": 1984,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NI",
+      "country": "Nicaragua",
+      "sourceCountry": "Nicaragua",
+      "sourceRow": 114,
+      "sourceCurrencyCell": "1979, 1985, 1990",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NE",
+      "country": "Niger",
+      "sourceCountry": "Niger",
+      "sourceRow": 115,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NG",
+      "country": "Nigeria",
+      "sourceCountry": "Nigeria",
+      "sourceRow": 116,
+      "sourceCurrencyCell": "1983, 1989, 1997, 2016",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "NO",
+      "country": "Norway",
+      "sourceCountry": "Norway",
+      "sourceRow": 117,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PK",
+      "country": "Pakistan",
+      "sourceCountry": "Pakistan",
+      "sourceRow": 118,
+      "sourceCurrencyCell": 1972,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PA",
+      "country": "Panama",
+      "sourceCountry": "Panama",
+      "sourceRow": 119,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PG",
+      "country": "Papua New Guinea",
+      "sourceCountry": "Papua New Guinea",
+      "sourceRow": 120,
+      "sourceCurrencyCell": 1995,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PY",
+      "country": "Paraguay",
+      "sourceCountry": "Paraguay",
+      "sourceRow": 121,
+      "sourceCurrencyCell": "1984, 1989, 2002",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PE",
+      "country": "Peru",
+      "sourceCountry": "Peru",
+      "sourceRow": 122,
+      "sourceCurrencyCell": "1976, 1981, 1988",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PH",
+      "country": "Philippines",
+      "sourceCountry": "Philippines",
+      "sourceRow": 123,
+      "sourceCurrencyCell": "1983, 1998",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PL",
+      "country": "Poland",
+      "sourceCountry": "Poland",
+      "sourceRow": 124,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "PT",
+      "country": "Portugal",
+      "sourceCountry": "Portugal",
+      "sourceRow": 125,
+      "sourceCurrencyCell": 1983,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "RO",
+      "country": "Romania",
+      "sourceCountry": "Romania",
+      "sourceRow": 126,
+      "sourceCurrencyCell": 1996,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "RU",
+      "country": "Russia",
+      "sourceCountry": "Russia",
+      "sourceRow": 127,
+      "sourceCurrencyCell": "1998, 2014",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "RW",
+      "country": "Rwanda",
+      "sourceCountry": "Rwanda",
+      "sourceRow": 128,
+      "sourceCurrencyCell": 1991,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "KN",
+      "country": "St. Kitts and Nevis",
+      "sourceCountry": "St. Kitts and Nevis",
+      "sourceRow": 129,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ST",
+      "country": "São Tomé and Príncipe",
+      "sourceCountry": "São Tomé and Principe",
+      "sourceRow": 130,
+      "sourceCurrencyCell": "1987, 1992, 1997",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SN",
+      "country": "Senegal",
+      "sourceCountry": "Senegal",
+      "sourceRow": 131,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "RS",
+      "country": "Serbia",
+      "sourceCountry": "Serbia, Republic of",
+      "sourceRow": 132,
+      "sourceCurrencyCell": 2000,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SC",
+      "country": "Seychelles",
+      "sourceCountry": "Seychelles",
+      "sourceRow": 133,
+      "sourceCurrencyCell": 2008,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SL",
+      "country": "Sierra Leone",
+      "sourceCountry": "Sierra Leone",
+      "sourceRow": 134,
+      "sourceCurrencyCell": "1983, 1989, 1998",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SG",
+      "country": "Singapore",
+      "sourceCountry": "Singapore",
+      "sourceRow": 135,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SK",
+      "country": "Slovak Republic",
+      "sourceCountry": "Slovak Republic",
+      "sourceRow": 136,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SI",
+      "country": "Slovenia",
+      "sourceCountry": "Slovenia",
+      "sourceRow": 137,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ZA",
+      "country": "South Africa",
+      "sourceCountry": "South Africa",
+      "sourceRow": 138,
+      "sourceCurrencyCell": "1984, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SS",
+      "country": "South Sudan",
+      "sourceCountry": "South Sudan",
+      "sourceRow": 139,
+      "sourceCurrencyCell": 2015,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ES",
+      "country": "Spain",
+      "sourceCountry": "Spain",
+      "sourceRow": 140,
+      "sourceCurrencyCell": 1983,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "LK",
+      "country": "Sri Lanka",
+      "sourceCountry": "Sri Lanka",
+      "sourceRow": 141,
+      "sourceCurrencyCell": "1978, 2012",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SD",
+      "country": "Sudan",
+      "sourceCountry": "Sudan",
+      "sourceRow": 142,
+      "sourceCurrencyCell": "1981, 1988, 1993, 2012",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SR",
+      "country": "Suriname",
+      "sourceCountry": "Suriname",
+      "sourceRow": 143,
+      "sourceCurrencyCell": "1990, 1995, 2001, 2016",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SZ",
+      "country": "Eswatini",
+      "sourceCountry": "Swaziland",
+      "sourceRow": 144,
+      "sourceCurrencyCell": "1985, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SE",
+      "country": "Sweden",
+      "sourceCountry": "Sweden",
+      "sourceRow": 145,
+      "sourceCurrencyCell": 1993,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "SY",
+      "country": "Syrian Arab Republic",
+      "sourceCountry": "Syrian Arab Republic",
+      "sourceRow": 146,
+      "sourceCurrencyCell": 1988,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "CH",
+      "country": "Switzerland",
+      "sourceCountry": "Switzerland",
+      "sourceRow": 147,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TJ",
+      "country": "Tajikistan",
+      "sourceCountry": "Tajikistan",
+      "sourceRow": 148,
+      "sourceCurrencyCell": "1999, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TZ",
+      "country": "Tanzania",
+      "sourceCountry": "Tanzania",
+      "sourceRow": 149,
+      "sourceCurrencyCell": "1985, 1990",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TH",
+      "country": "Thailand",
+      "sourceCountry": "Thailand",
+      "sourceRow": 150,
+      "sourceCurrencyCell": 1998,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TG",
+      "country": "Togo",
+      "sourceCountry": "Togo",
+      "sourceRow": 151,
+      "sourceCurrencyCell": 1994,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TT",
+      "country": "Trinidad and Tobago",
+      "sourceCountry": "Trinidad and Tobago",
+      "sourceRow": 152,
+      "sourceCurrencyCell": 1986,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TN",
+      "country": "Tunisia",
+      "sourceCountry": "Tunisia",
+      "sourceRow": 153,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TR",
+      "country": "Turkey",
+      "sourceCountry": "Turkey",
+      "sourceRow": 154,
+      "sourceCurrencyCell": "1978, 1984, 1991, 1996, 2001",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "TM",
+      "country": "Turkmenistan",
+      "sourceCountry": "Turkmenistan",
+      "sourceRow": 155,
+      "sourceCurrencyCell": 2008,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "UG",
+      "country": "Uganda",
+      "sourceCountry": "Uganda",
+      "sourceRow": 156,
+      "sourceCurrencyCell": "1980, 1988",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "UA",
+      "country": "Ukraine",
+      "sourceCountry": "Ukraine",
+      "sourceRow": 157,
+      "sourceCurrencyCell": "1998, 2009, 2014",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "GB",
+      "country": "United Kingdom",
+      "sourceCountry": "United Kingdom",
+      "sourceRow": 158,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "US",
+      "country": "United States",
+      "sourceCountry": "United States",
+      "sourceRow": 159,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "UY",
+      "country": "Uruguay",
+      "sourceCountry": "Uruguay",
+      "sourceRow": 160,
+      "sourceCurrencyCell": "1972, 1983, 1990, 2002",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "UZ",
+      "country": "Uzbekistan",
+      "sourceCountry": "Uzbekistan",
+      "sourceRow": 161,
+      "sourceCurrencyCell": 2000,
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "VE",
+      "country": "Venezuela",
+      "sourceCountry": "Venezuela",
+      "sourceRow": 162,
+      "sourceCurrencyCell": "1984, 1989, 1994, 2002, 2010",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "VN",
+      "country": "Vietnam",
+      "sourceCountry": "Vietnam",
+      "sourceRow": 163,
+      "sourceCurrencyCell": "1972, 1981, 1987",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "YE",
+      "country": "Yemen",
+      "sourceCountry": "Yemen",
+      "sourceRow": 164,
+      "sourceCurrencyCell": "1985, 1995",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": null,
+      "country": "Yugoslavia, SFR",
+      "sourceCountry": "Yugoslavia, SFR",
+      "sourceRow": 165,
+      "sourceCurrencyCell": null,
+      "mappingStatus": "unmatched_historical_entity"
+    },
+    {
+      "code": "ZM",
+      "country": "Zambia",
+      "sourceCountry": "Zambia",
+      "sourceRow": 166,
+      "sourceCurrencyCell": "1983, 1989, 1996, 2009, 2015",
+      "mappingStatus": "explicit_iso2"
+    },
+    {
+      "code": "ZW",
+      "country": "Zimbabwe",
+      "sourceCountry": "Zimbabwe",
+      "sourceRow": 167,
+      "sourceCurrencyCell": "1983, 1991, 1998, 2003",
+      "mappingStatus": "explicit_iso2"
+    }
+  ]
+}

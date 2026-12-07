@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-11-26T08:37:45.264Z",
+  "passed": true,
+  "textReviewCompleted": true,
+  "visualReviewCompleted": true,
+  "documents": [
+    {
+      "url": "https://www.centralbank.ie/docs/default-source/publications/quarterly-bulletins/qb-archive/2009/2009-no--2-economic-commentary.pdf",
+      "file": "3d788dd6ac0c773c34f1.pdf",
+      "sha256": "14bb2135b5da05a978c46fd08641425e5f32833d5e78edd234db7c0c5e991d1d",
+      "format": "pdf",
+      "textAnchorsMatched": true,
+      "pages": [
+        {
+          "page": 1,
+          "printedPage": 7,
+          "anchors": [
+            "construction-driven",
+            "unemployment"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "99cc17b56f365694c658defab026c18359f3d3a3e229dc8e7133d91db09f886f"
+        },
+        {
+          "page": 29,
+          "printedPage": 35,
+          "anchors": [
+            "15 January",
+            "21 January"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "6126fcb862f34d25d3366ef63929e372cab59a29e6db7df72283e37041350ef9"
+        }
+      ],
+      "htmlAnchors": [],
+      "contextOnly": false
+    },
+    {
+      "url": "https://data.oireachtas.ie/ie/oireachtas/act/2009/1/eng/enacted/a0109.pdf",
+      "file": "0cd8e1d9d91567fec2ad.pdf",
+      "sha256": "540bf4b58edf90e0cb7651ecc056f76b29ae954b98c0fa3aadb0f41e452f85fd",
+      "format": "pdf",
+      "textAnchorsMatched": true,
+      "pages": [
+        {
+          "page": 5,
+          "anchors": [
+            "21st January, 2009"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "c5d0c211586e00ba2aaba5b17b65077c36a76cfd1883c495e623c64cab006073"
+        },
+        {
+          "page": 8,
+          "anchors": [
+            "all the shares",
+            "transferred to the Minister"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "7b2a6b9afbc512b4f3c4e689d6925378a810e795877a6697289fd54d948c0ebb"
+        }
+      ],
+      "htmlAnchors": [],
+      "contextOnly": false
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2010/html/pr101121.en.html",
+      "file": "cdeabb0fdf86c36c868a.html",
+      "sha256": "3eb90685316e512042452c298b0531fdd1e21a3affc415da7f867f065524f319",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "21 November 2010",
+        "request"
+      ],
+      "contextOnly": false
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2010/html/pr101128.en.html",
+      "file": "71e71a7109eaaa0ec057.html",
+      "sha256": "7a1bfe4871f78fc2d791eb3d794098974982b25e1d0a73f62cc0067cf1fe2641",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "28 November 2010",
+        "negotiations"
+      ],
+      "contextOnly": false
+    },
+    {
+      "url": "https://www.centralbank.ie/news/article/remarks-by-governor-honohan-at-the-publication-of-capital-and-liquidity-results-for-banking-sector",
+      "file": "9fb498d2b32ac0eb84c3.html",
+      "sha256": "b75869d34a636e75dcf3717faddb63584a8da35aef3fdbf528933bd4315f4bcb",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "31 March 2011",
+        "capital",
+        "deleveraging"
+      ],
+      "contextOnly": false
+    },
+    {
+      "url": "https://www.cso.ie/en/csolatestnews/pressreleases/2026pressreleases/pressstatementquarterlynationalaccountsandinternationalaccountsq22026/",
+      "file": "6c88717e1f6bc65eb096.html",
+      "sha256": "7a43bec69de0feb178dcaa5902f2f584ae6f89805ca88c6d68770a68c8c9e43a",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "04 September 2026",
+        "Modified Domestic Demand",
+        "multinational"
+      ],
+      "contextOnly": true
+    }
+  ],
+  "remoteOnlySources": [
+    {
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr10496",
+      "textVerified": true,
+      "localDownloadStatus": 403,
+      "originalArchived": false
+    }
+  ],
+  "oldDocumentsNotReplaced": true,
+  "publicationDatesNotInvented": true,
+  "causalEffectsNotIdentified": true,
+  "independentTextRecheck": true
+}

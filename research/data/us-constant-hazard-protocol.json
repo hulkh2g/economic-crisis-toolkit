@@ -1,0 +1,55 @@
+{
+  "id": "us-constant-hazard-protocol-1.0",
+  "fixedAt": "2026-11-26T15:45:20.770Z",
+  "modelId": "us-constant-hazard-research-1.0",
+  "scope": "US expansion-conditional new recession onset in next 6/12/24 calendar months",
+  "knownBeforeDesign": [
+    "The existing models show substantial 2022+ false alerts and poor supplementary Brier scores.",
+    "This is a retrospective specification comparison, not a new untouched test set or external preregistration."
+  ],
+  "inputs": [
+    "US_TERM_SPREAD"
+  ],
+  "restriction": "One logistic monthly onset hazard with intercept and spread only. No future-month trend or interaction. Weighted spread slope constrained <=0; a positive unconstrained optimum uses the intercept-only boundary optimum. No probability cap.",
+  "hazard": "q=logit_inverse(a+b*z), P(h)=1-(1-q)^h, h=6/12/24",
+  "ridge": 2,
+  "training": "Exactly the original US baseline 1.2 expansion origins and person-month samples, weights 1/24; 24-month complete training window plus 24-month label delay and original announcement rules.",
+  "refit": "Same annual January fits, with the original baseline current-information-month extra fit.",
+  "controls": [
+    "Original time-varying hazard baseline 1.2 on exactly the same frozen inputs and training origins",
+    "Original training constant-hazard frequency baseline on the same origins"
+  ],
+  "threshold": 0.3,
+  "primaryEvaluation": "Original buffered outcome scoring with separate horizons; preserve original complete sample including pandemic.",
+  "supplementaryEvaluation": "Completed windows from the same saved labels, plus fixed 2022+ focus; newest labels provisional. Unscored windows stay null.",
+  "fixedPeriodSlices": [
+    [
+      "1985-01-01",
+      "1994-12-31"
+    ],
+    [
+      "1995-01-01",
+      "2006-12-31"
+    ],
+    [
+      "2007-01-01",
+      "2019-12-31"
+    ],
+    [
+      "2020-01-01",
+      "2021-12-31"
+    ],
+    [
+      "2022-01-01",
+      null
+    ]
+  ],
+  "reportAllResults": true,
+  "automaticPromotion": false,
+  "officialProbabilityRelease": false,
+  "sources": [
+    "https://www.federalreserve.gov/econresdata/notes/feds-notes/2016/recession-risk-and-the-excess-bond-premium-20160408.html",
+    "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/ycfaq.pdf"
+  ],
+  "sourceInterpretation": "Sources motivate term-spread prediction and cautious comparison. The equal-future-month-hazard restriction and sign constraint are this tool's own candidate assumptions, not a claimed reproduction of either source."
+}

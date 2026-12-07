@@ -1,0 +1,227 @@
+{
+  "checkedAt": "2026-11-26T04:27:13.387Z",
+  "passed": true,
+  "textReviewCompleted": true,
+  "visualReviewCompleted": true,
+  "documents": [
+    {
+      "url": "https://www.imf.org/external/pubs/ft/scr/2012/cr1291.pdf",
+      "file": "83b9087fb8ef74c4a3ba.pdf",
+      "sha256": "211272815e5404c8a52b17f949e847b450b11baf54070bf0418b79271b082eb5",
+      "localOriginalAvailable": true,
+      "visualReviewCompleted": true,
+      "pages": [
+        {
+          "pdfPage": 3,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "EXECUTIVE SUMMARY"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-3.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 4,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "sudden stop"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-4.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 5,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "current account deficit"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-5.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 6,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "wholesale financing"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-6.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 7,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "international reserves"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-7.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 28,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "net international reserves"
+          ],
+          "renderedPage": "83b9087fb8ef74c4a3ba-28.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "totalPdfPages": 33,
+      "visuallyReviewedPages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        28
+      ]
+    },
+    {
+      "url": "https://cb.is/media/frettir/frett_07.10_2008.pdf",
+      "file": "8b1f2863bc0ba5be5d10.pdf",
+      "sha256": "72f28cc6d79910ed8e3363605a99fa37df7940b04aa9997618e458faf4832fe9",
+      "localOriginalAvailable": true,
+      "visualReviewCompleted": true,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "Landsbanki",
+            "liquidity"
+          ],
+          "renderedPage": "8b1f2863bc0ba5be5d10-1.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 2,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "7 October 2008",
+            "effective immediately"
+          ],
+          "renderedPage": "8b1f2863bc0ba5be5d10-2.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "totalPdfPages": 3,
+      "visuallyReviewedPages": [
+        1,
+        2
+      ]
+    },
+    {
+      "url": "https://cb.is/library/?itemid=aebf5e8f-6b05-11e7-90f6-005056bc3d8f&type=pdf",
+      "file": "ae60aac93b08c0499bd0.pdf",
+      "sha256": "105fd2db9a73b49f248cb545c6e0eb1a2ce4ecaa7eef2ebe9928409b5bf49146",
+      "localOriginalAvailable": true,
+      "visualReviewCompleted": true,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "No. 1082",
+            "November 28, 2008"
+          ],
+          "renderedPage": "ae60aac93b08c0499bd0-1.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 2,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "Article 8"
+          ],
+          "renderedPage": "ae60aac93b08c0499bd0-2.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 3,
+          "textAnchorsMatched": true,
+          "anchors": [
+            "Article 14",
+            "upon publication"
+          ],
+          "renderedPage": "ae60aac93b08c0499bd0-3.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "totalPdfPages": 3,
+      "visuallyReviewedPages": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "remoteOnly": [
+    {
+      "url": "https://cb.is/news-and-publications/article/2008-09-29-The-Government-of-Iceland-provides-Glitnir-with-new-equity",
+      "localOriginalAvailable": false,
+      "httpStatus": 200,
+      "returnedBodyHash": "417b714008719fdcc5be9080c1fa4747425a65bc6e12c0fc24819d2aecef8a82",
+      "reason": "HTTP 200: application shell does not contain the reviewed article text",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-09-29"
+    },
+    {
+      "url": "https://cb.is/news-and-publications/article/1402",
+      "localOriginalAvailable": false,
+      "httpStatus": 200,
+      "returnedBodyHash": "24e34219a7bc92c6edfd2a693bd9593171cb9747673f251375ecac8c6e97986d",
+      "reason": "HTTP 200: application shell does not contain the reviewed article text",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-10-08"
+    },
+    {
+      "url": "https://cb.is/news-and-publications/article/1401",
+      "localOriginalAvailable": false,
+      "httpStatus": 200,
+      "returnedBodyHash": "5570718116d400583d826e0ce13957c089814b903130ba2cc08c16d79951070e",
+      "reason": "HTTP 200: application shell does not contain the reviewed article text",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-10-09"
+    },
+    {
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr08256",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "returnedBodyHash": "a3f943bd45fcb48d81bf8571ab774ea37374898c197938a551a33010fd0b1f7c",
+      "reason": "Source HTTP 403",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-10-24"
+    },
+    {
+      "url": "https://www.imf.org/external/np/sec/pr/2008/pr08296.htm",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "returnedBodyHash": "ce61ee558c345fb7f4661036f431d8d4622c07b058ff21f989b10f9ccc73ef9d",
+      "reason": "Source HTTP 403",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-11-19"
+    },
+    {
+      "url": "https://cb.is/news-and-publications/article/2008-11-28-New-foreign-exchange-regulation-",
+      "localOriginalAvailable": false,
+      "httpStatus": 200,
+      "returnedBodyHash": "01cf9b2505a7a107c93beb58a2312e0ba09fc3ea863012892e3cd253ed09d9af",
+      "reason": "HTTP 200: application shell does not contain the reviewed article text",
+      "method": "official article full text reviewed through research browsing; raw response was not accepted as an original article",
+      "sourcePublished": "2008-11-28"
+    }
+  ],
+  "decisionLinkMismatch": {
+    "observed": true,
+    "pressUrls": [
+      "https://cb.is/news-and-publications/article/1404",
+      "https://cb.is/news-and-publications/article/1402",
+      "https://cb.is/news-and-publications/article/1401"
+    ],
+    "returnedPdf": "https://cb.is/media/frettir/frett_07.10_2008.pdf",
+    "contentCountryBank": "Landsbanki",
+    "notUsedAsGlitnirOrKaupthingDecision": true
+  },
+  "publicationRule": "2008 press dates come from article content, not migrated URL paths. PDF document dates and cover month are not exact first-publication dates.",
+  "crisisLabelsExtended": false
+}

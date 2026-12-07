@@ -1,0 +1,64 @@
+{
+  "builtAt": "2026-11-26T14:12:23.996Z",
+  "documents": [
+    {
+      "file": "guide.pdf",
+      "url": "https://www.ecb.europa.eu/stats/pdf/bls_user_guide_202604.en.pdf",
+      "sha256": "8af214e4777290b2457cc58f46fe4c1cd56727038a3318835ae70605b1fb85e9",
+      "bytes": 164725,
+      "savedAt": "2026-11-26T14:07:33.831Z"
+    },
+    {
+      "file": "oct2008.pdf",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/pdf/ecb.blssurvey2008q3.en.pdf",
+      "sha256": "7f4fabba71e897fff4b006f3adbc6779d3f1edc757e25b3368bbf7b4993fb52e",
+      "bytes": 234068,
+      "savedAt": "2026-11-26T14:07:33.832Z"
+    },
+    {
+      "file": "oct2011.pdf",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/pdf/ecb.blssurvey2011q3.en.pdf",
+      "sha256": "df9d4ff52163a83526b45ef95c35150283112ae2f8c49d12ee533cd710e7194e",
+      "bytes": 289797,
+      "savedAt": "2026-11-26T14:09:53.268Z"
+    },
+    {
+      "file": "oct2026.html",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html",
+      "sha256": "b53c85f487728ad9c67122d9c1cc004cfb5b981d2114e29f8a7666d8e170d18f",
+      "bytes": 315433,
+      "savedAt": "2026-11-26T14:09:43.467Z"
+    },
+    {
+      "file": "index.html",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/index.en.html",
+      "sha256": "f3b733d88afd14648d45fcce18a28561584630dd0806230d97e92e591c75aa8f",
+      "bytes": 118759,
+      "savedAt": "2026-11-26T14:09:51.250Z"
+    }
+  ],
+  "series": {
+    "EA_BLS_STANDARDS": {
+      "file": "standards.csv",
+      "url": "https://data-api.ecb.europa.eu/service/data/BLS/Q.U2.ALL.O.E.Z.B3.ST.S.WFNET?format=csvdata",
+      "sha256": "b445794e2bfad6cf5a55853649599a8c04cfbe75f0a60c0e93d26eaef20702a5",
+      "bytes": 45954,
+      "fetchedAt": "2026-11-26T13:58:57.130Z",
+      "positions": 96,
+      "nonNull": 96,
+      "first": "2003-01-01",
+      "last": "2026-10-01"
+    },
+    "EA_BLS_DEMAND": {
+      "file": "demand.csv",
+      "url": "https://data-api.ecb.europa.eu/service/data/BLS/Q.U2.ALL.O.E.Z.B3.ZZ.D.WFNET?format=csvdata",
+      "sha256": "954fb40d318025bf949b96f397ccd7028cfab5bd70cc759c80059c24ccdad357",
+      "bytes": 42696,
+      "fetchedAt": "2026-11-26T14:00:22.853Z",
+      "positions": 96,
+      "nonNull": 96,
+      "first": "2003-01-01",
+      "last": "2026-10-01"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "checkedAt": "2026-11-26T03:09:43.795382+00:00",
+  "textChecksPassed": true,
+  "documents": [
+    {
+      "url": "https://www.imf.org/external/np/ieo/2004/arg/eng/pdf/report.pdf",
+      "file": "1774a27b459c33c9caca.pdf",
+      "sha256": "441341a2d96aeadf5c48a488fce04168bcf404b550f7bb374d3426111cb24089",
+      "pages": [
+        {
+          "pdfPage": 21,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "1774a27b459c33c9caca-21.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 63,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "1774a27b459c33c9caca-63.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 64,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "1774a27b459c33c9caca-64.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 107,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "1774a27b459c33c9caca-107.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        21,
+        63,
+        64,
+        107
+      ]
+    },
+    {
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/4e54e67b-88e4-4d2a-b23d-7530762577c2/2001AR.pdf?MOD=AJPERES",
+      "file": "5d308bb927621121cf89.pdf",
+      "sha256": "f1781b3912bb8e242f596601e53fa319577b39ad4895b13285eebb552a01094f",
+      "pages": [
+        {
+          "pdfPage": 30,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "5d308bb927621121cf89-30.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 105,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "5d308bb927621121cf89-105.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 119,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "5d308bb927621121cf89-119.png",
+          "visuallyReviewed": true
+        },
+        {
+          "pdfPage": 124,
+          "textAnchorsMatched": true,
+          "textLayerAbsent": false,
+          "method": "text anchors plus rendered page",
+          "renderedPage": "5d308bb927621121cf89-124.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        30,
+        105,
+        119,
+        124
+      ]
+    },
+    {
+      "url": "https://www.imf.org/external/pubs/ft/scr/2001/cr0189.pdf",
+      "file": "48d12286dee01afb7862.pdf",
+      "sha256": "7d678b653f52cf71f21fefc5f8a1c42e0dd08cf444006bb551969acabd7474ff",
+      "pages": [
+        {
+          "pdfPage": 109,
+          "textAnchorsMatched": false,
+          "textLayerAbsent": true,
+          "method": "scanned page; manual image review required",
+          "renderedPage": "48d12286dee01afb7862-109.png",
+          "visuallyReviewed": true
+        }
+      ],
+      "visuallyReviewedPages": [
+        109
+      ]
+    }
+  ],
+  "html": [
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1570-2001-70355/texto",
+      "file": "10b9bdd441c70b6a49d9.html",
+      "sha256": "0cbeac2114fb5bcfce4fdf4ecf560ef0e562e2db3030ac4fbc55735477a8225f",
+      "anchorsMatched": true
+    },
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25561-71477/texto",
+      "file": "ea2d3bdf116bbc727a07.html",
+      "sha256": "8a5f6cf4907758ad2cf05b94d2544332c0db99aa09e13f204bfa66a0e0eeef6d",
+      "anchorsMatched": true
+    },
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-50-2002-71529/texto",
+      "file": "a1c9be25f366e550112e.html",
+      "sha256": "609205f7cc8935e15a3d3fdc5c8a944b2fd2ff337d49e254c2eb5968a66c23bc",
+      "anchorsMatched": true
+    },
+    {
+      "url": "https://www.imf.org/external/np/ieo/2004/pr/eng/pr0402.htm",
+      "file": "22992378a0d9f126cf45.html",
+      "sha256": "600ad0a3397ba3814e874eb5b548a5f02c01bad9d11b5f0076d602b20bd76e5e",
+      "anchorsMatched": true
+    },
+    {
+      "url": "https://www3.tcmb.gov.tr/yillikrapor/2016/en/m-0-2.php",
+      "file": "737111fd515ab7f2adc2.html",
+      "sha256": "55909caee657ac723043ccfe24bd1dd26f73fca8e873d3f713d01d0efcfa884e",
+      "anchorsMatched": true
+    }
+  ],
+  "scannedPressReleasePage": 109,
+  "visualReviewCompleted": true,
+  "passed": true,
+  "reviewedAt": "2026-11-26T03:11:07.865Z",
+  "reviewNotes": [
+    "IEO PDF pages 21,63,64,107: causes and dated sequence checked in original page images",
+    "CBRT PDF pages 30,105,119,124: FX pressure, sales, liquidity and float checked in original images",
+    "IMF 01/89 PDF page 109 is scanned: no text-layer verification claimed; press release date, SDR totals and immediately drawable amount visually checked",
+    "Five original HTML files checked against date, scope and unit anchors; actual source bytes retained"
+  ]
+}

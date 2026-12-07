@@ -1,0 +1,26 @@
+[
+  {
+    "file": "index.html",
+    "url": "https://www.federalreserve.gov/data/sloos.htm",
+    "finalUrl": "https://www.federalreserve.gov/data/sloos.htm",
+    "bytes": 106046,
+    "sha256": "107a964ac2ae44b6e153cdcf09d8a1e6a90d05604ae6a1964ed32a20025ffca0",
+    "retrievedAt": "2026-11-26T11:09:26.099Z"
+  },
+  {
+    "file": "oct2008.html",
+    "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/default.htm",
+    "finalUrl": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/default.htm",
+    "bytes": 20440,
+    "sha256": "8d4a717b74b485ffa28698d3617d1c3528e6a48a41bf53670a9c48b71331c239",
+    "retrievedAt": "2026-11-26T11:09:26.100Z"
+  },
+  {
+    "file": "oct2026.html",
+    "url": "https://www.federalreserve.gov/data/sloos/sloos-202610.htm",
+    "finalUrl": "https://www.federalreserve.gov/data/sloos/sloos-202610.htm",
+    "bytes": 91567,
+    "sha256": "89ba8f3f23e943f4d29afd1cdd8b936518d45842d7db464ae39a25103e5bdb9f",
+    "retrievedAt": "2026-11-26T11:09:26.095Z"
+  }
+]

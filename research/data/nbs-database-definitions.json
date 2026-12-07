@@ -1,0 +1,1066 @@
+{
+  "version": "nbs-public-database-1.0",
+  "preparedAt": "2026-11-26T17:34:47.184Z",
+  "base": "https://data.stats.gov.cn/dg/website",
+  "roots": {
+    "M": "fc982599aa684be7969d7b90b1bd0e84",
+    "Q": "a94b8b7365a94874968cabbe392cf679"
+  },
+  "from": "1995-01-01",
+  "identity": "当前数据库版本；未重建每期首次发布日期；来源分段、单位与口径变化分别保留",
+  "series": [
+    {
+      "id": "CN_DB_CPI_YOY",
+      "label": "居民消费价格同比（长期数据库）",
+      "group": "rates_prices",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "index_minus_100",
+      "references": [
+        {
+          "catalogId": "5c7452825c7c4dcba391db5ca7f335c5",
+          "catalogName": "全国居民消费价格分类指数 (上年同月=100) (2026-)",
+          "indicatorId": "53180dfb9c14411ba4b762307c85920c",
+          "name": "居民消费价格指数 (上年同月=100) ",
+          "unit": "%",
+          "ek": "6021702000021|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2026-01-01",
+          "to": null
+        },
+        {
+          "catalogId": "809d2522b0fe4be89142650341b19083",
+          "catalogName": "全国居民消费价格分类指数 (上年同月=100) (2021-2025)",
+          "indicatorId": "4ae9047687934a6390984c21d6ddab96",
+          "name": "居民消费价格指数 (上年同月=100) ",
+          "unit": "%",
+          "ek": "6021702000021|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2021-01-01",
+          "to": "2025-12-01"
+        },
+        {
+          "catalogId": "9d4eec43537742a7ab5d63db97fa2f51",
+          "catalogName": "全国居民消费价格分类指数 (上年同月=100) (2016-2020) ",
+          "indicatorId": "e5c318ffdbbc4d38898e52b52267eb25",
+          "name": "居民消费价格指数 (上年同月=100) ",
+          "unit": "%",
+          "ek": "6021702000021|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2016-01-01",
+          "to": "2020-12-01"
+        },
+        {
+          "catalogId": "954cfd7597e34b919ec71caf6aeead51",
+          "catalogName": "全国居民消费价格分类指数 (上年同月=100) (-2015) ",
+          "indicatorId": "4c1065dd4e984b25a21190c843551697",
+          "name": "居民消费价格指数 (上年同月=100) ",
+          "unit": "无",
+          "ek": "6021702000021|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "居民消费价格八大类在2000年及以前不含服务项目，2000年及以前服务项目为单列大类。",
+          "from": "1995-01-01",
+          "to": "2015-12-01"
+        }
+      ],
+      "breaks": [
+        {
+          "period": "2001-01-01",
+          "note": "CPI分类与服务项目范围变化，见来源注记。"
+        },
+        {
+          "period": "2016-01-01",
+          "note": "CPI目录切换至2016—2020分类口径。"
+        },
+        {
+          "period": "2021-01-01",
+          "note": "CPI目录切换至2021—2025分类口径。"
+        },
+        {
+          "period": "2026-01-01",
+          "note": "CPI目录切换至2026年起的新基期与分类口径。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_CPI_MOM",
+      "label": "居民消费价格环比（长期数据库）",
+      "group": "rates_prices",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "index_minus_100",
+      "references": [
+        {
+          "catalogId": "b4fad2cf9e0e4af7815b7e9e2e95c5c7",
+          "catalogName": "全国居民消费价格分类指数 (上月=100) (2026-)",
+          "indicatorId": "f3904a1f5a384d54a3944ec6e2df3d1c",
+          "name": "居民消费价格指数 (上月=100) ",
+          "unit": "无",
+          "ek": "6021702000023|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2026-01-01",
+          "to": null
+        },
+        {
+          "catalogId": "e6664817f0cd427783cd397770695634",
+          "catalogName": "全国居民消费价格分类指数 (上月=100) (2021-2025)",
+          "indicatorId": "e437d965279d41ceb9ace591b62f6ffc",
+          "name": "居民消费价格指数 (上月=100) ",
+          "unit": "无",
+          "ek": "6021702000023|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2021-01-01",
+          "to": "2025-12-01"
+        },
+        {
+          "catalogId": "42132fae9f2244818f0480b4c422615c",
+          "catalogName": "全国居民消费价格分类指数 (上月=100) (2016-2020) ",
+          "indicatorId": "0dc091b5194c46afaf10369d5c55676a",
+          "name": "居民消费价格指数 (上月=100) ",
+          "unit": "无",
+          "ek": "6021702000023|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "",
+          "from": "2016-01-01",
+          "to": "2020-12-01"
+        },
+        {
+          "catalogId": "bc985d1741a94451880c606022a8fe00",
+          "catalogName": "全国居民消费价格分类指数 (上月=100) (-2015) ",
+          "indicatorId": "384ddbda2edc47969caa98263f16231b",
+          "name": "居民消费价格指数 (上月=100) ",
+          "unit": "无",
+          "ek": "6021702000023|b50457fdeade41b0ac011456f7ab5e44",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "居民消费价格八大类在2000年及以前不含服务项目，2000年及以前服务项目为单列大类。",
+          "from": "1995-01-01",
+          "to": "2015-12-01"
+        }
+      ],
+      "breaks": [
+        {
+          "period": "2001-01-01",
+          "note": "CPI分类与服务项目范围变化，见来源注记。"
+        },
+        {
+          "period": "2016-01-01",
+          "note": "CPI目录切换至2016—2020分类口径。"
+        },
+        {
+          "period": "2021-01-01",
+          "note": "CPI目录切换至2021—2025分类口径。"
+        },
+        {
+          "period": "2026-01-01",
+          "note": "CPI目录切换至2026年起的新基期与分类口径。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_PPI_YOY",
+      "label": "工业生产者出厂价格同比",
+      "group": "rates_prices",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "index_minus_100",
+      "references": [
+        {
+          "catalogId": "60e8b361f11c4a878c652a6487a25561",
+          "catalogName": "工业生产者出厂价格指数 (上年同月=100) ",
+          "indicatorId": "150633e52b9a470a9a9fd1b296dd6c5b",
+          "name": "工业生产者出厂价格指数 (上年同月=100) ",
+          "unit": "无",
+          "ek": "6021702000021|ab3a1ae25fdf45c1a15a30351a869800",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "国家统计局从2011年1月开始实施新的工业生产者价格统计调查制度方法。\"工业品价格统计\"改称为\"工业生产者价格统计\"，将\"工业品出厂价格指数\"改称为\"工业生产者出厂价格指数\"。"
+        }
+      ],
+      "breaks": [
+        {
+          "period": "2011-01-01",
+          "note": "2011年实施新的工业生产者价格统计调查制度，见来源说明。"
+        },
+        {
+          "period": "2026-01-01",
+          "note": "2026年价格统计基期及权数调整，见当期发布附注。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_PPI_MOM",
+      "label": "工业生产者出厂价格环比",
+      "group": "rates_prices",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "index_minus_100",
+      "references": [
+        {
+          "catalogId": "677cfbb4f06941af8c1761c4804e58cf",
+          "catalogName": "工业生产者出厂价格指数 (上月=100) ",
+          "indicatorId": "e64079bae9064aebad1c4c5fe0c8a6ef",
+          "name": "工业生产者出厂价格指数 (上月=100) ",
+          "unit": "无",
+          "ek": "6021702000023|ab3a1ae25fdf45c1a15a30351a869800",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "国家统计局从2011年1月开始实施新的工业生产者价格统计调查制度方法。\"工业品价格统计\"改称为\"工业生产者价格统计\"，将\"工业品出厂价格指数\"改称为\"工业生产者出厂价格指数\"。"
+        }
+      ],
+      "breaks": [
+        {
+          "period": "2011-01-01",
+          "note": "2011年实施新的工业生产者价格统计调查制度，见来源说明。"
+        },
+        {
+          "period": "2026-01-01",
+          "note": "2026年价格统计基期及权数调整，见当期发布附注。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_INDPRO_YOY",
+      "label": "规模以上工业增加值当月同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "3f2e14f0542348ed9fe02476eca3450b",
+          "catalogName": "规上工业增加值增长速度",
+          "indicatorId": "ef1b1765960d45a29b4d7c4ca91be916",
+          "name": "规上工业增加值同比增长 (%) ",
+          "unit": "%",
+          "ek": "2518cdacedbd41e790b455113dff9b27",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "从2011年起，规模以上工业企业起点标准由原来的年主营业务收入500万元提高到年主营业务收入2000万元。\n2012年至2017年，国家统计局执行国民经济行业分类标准（GB/T 4754-2011）；2018年起，执行国民经济行业分类标准（GB/T 4754-2017），具体请参见https://www.stats.gov.cn/sj/tjbz/gjtjbz/index_1.html。为便于用户使用，对于工业分大类行业增加值增速以及出口交货值数据，数据库分别提供了2003-2011年、2012-2017年以及2018年-至今三个数据库。\n为了消除春节日期不固定因素带来的影响，增强数据的可比性，按照国家统计制度，自2013年起，1-2月份工业数据一起调查，一起发布，不再单独发布2月份当月数据。"
+        }
+      ],
+      "breaks": [
+        {
+          "period": "2011-01-01",
+          "note": "规模以上工业企业门槛由年主营收入500万元提高至2000万元。"
+        },
+        {
+          "period": "2018-01-01",
+          "note": "行业分类标准切换，见原始指标说明。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_SERVICE_YOY",
+      "label": "服务业生产指数同比（含1—2月合并期）",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "2eb7c0ebd79a4225887d5ea68c7aed4c",
+          "catalogName": "服务业生产指数",
+          "indicatorId": "3fc5439f03ec46a5a76e8032036e8c17",
+          "name": "服务业生产指数当月同比增速 (%) ",
+          "unit": "%",
+          "ek": "9364a7ba784c4fb0bbe6092217c0d80f",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "服务业生产指数指剔除价格因素后,服务业报告期相对于基期的产出变化。以基期为100,如果指数大于100,表明服务业总体产出增长;小于100,表明服务业总体产出下降。中国服务业生产指数以上年为基期,仅涵盖服务业中的市场性活动,从2017年开始对外发布。\n服务业生产指数同比（含1—2月合并期）增速指以上年同月为100,当月服务业生产指数相对于上年同月的同比增速。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_RETAIL_YOY",
+      "label": "社会消费品零售总额当月同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "d0cb882c7f27443ab6b3ef9421901961",
+          "catalogName": "社会消费品零售总额",
+          "indicatorId": "aaac57d54d2e465d91bc9f3ea1a8618e",
+          "name": "社会消费品零售总额同比增长 (%) ",
+          "unit": "%",
+          "ek": "0a31c6ae3efc489299149069ea71749a",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "根据第五次全国经济普查结果及有关制度规定,对社会消费品零售总额数据进行修订,2025年月度增速按照可比口径计算。\n由于限额以上批发和零售业、住宿和餐饮业企业(单位、个体户)范围每年发生变化,为保证本年数据与上年可比,计算限额以上单位消费品零售额等各项指标同比增长速度所采用的同期数与本期的企业(单位、个体户)统计范围相一致,和上年公布的数据存在口径差异。主要原因是每年都有部分企业(单位、个体户)达到限额标准纳入调查范围,同时也有部分企业(单位、个体户)因规模变小达不到限额标准退出调查范围,还有新开业、破产、注(吊)销企业(单位、个体户)的影响。"
+        }
+      ],
+      "note": "现价名义增长，不是扣除物价后的实际消费增速；春节及合并发布月份按来源保留。"
+    },
+    {
+      "id": "CN_DB_FAI_YTD",
+      "label": "固定资产投资累计同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "5129067b149d4ddfbec1ffc478d35bfb",
+          "catalogName": "固定资产投资概况",
+          "indicatorId": "7e570cf8071c4734a7d78d9f0a70fbe1",
+          "name": "固定资产投资额累计增长 (%) ",
+          "unit": "%",
+          "ek": "445b5fab2a964165aef4e4ba41b0c018",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true
+    },
+    {
+      "id": "CN_DB_PRIVATE_FAI_YTD",
+      "label": "民间固定资产投资累计同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "5129067b149d4ddfbec1ffc478d35bfb",
+          "catalogName": "固定资产投资概况",
+          "indicatorId": "287f55a9520d43a9b3e045860a49fedd",
+          "name": "民间固定资产投资累计增长 (%) ",
+          "unit": "%",
+          "ek": "6022501006616|445b5fab2a964165aef4e4ba41b0c018",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true
+    },
+    {
+      "id": "CN_DB_UNEMP",
+      "label": "全国城镇调查失业率",
+      "group": "employment",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "ee3b7046b390415b9b7745e3d16f6052",
+          "catalogName": "城镇调查失业率",
+          "indicatorId": "3888eac6062945a79c8a27e5f13d4953",
+          "name": "全国城镇调查失业率 (%) ",
+          "unit": "%",
+          "ek": "410fdcb2740546ffa0818936ca2efb73",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "2023年12月起，失业率年龄分组进行了调整，往月数据包含在校生。"
+        }
+      ],
+      "note": "城镇调查口径，与城镇登记失业率不同；无历史月份不补值。"
+    },
+    {
+      "id": "CN_DB_WORK_HOURS",
+      "label": "企业就业人员周平均工作时间",
+      "group": "employment",
+      "frequency": "M",
+      "unit": "小时",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "ee3b7046b390415b9b7745e3d16f6052",
+          "catalogName": "城镇调查失业率",
+          "indicatorId": "40ab91b1ef4948e89633c5c7f55b9713",
+          "name": "企业就业人员周平均工作时间 (小时) ",
+          "unit": "小时",
+          "ek": "817f1001ff6742898084cf59ec55d9ef",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "2023年12月起，失业率年龄分组进行了调整，往月数据包含在校生。"
+        }
+      ],
+      "note": "月度调查所得周平均工时，不是整月累计工时。"
+    },
+    {
+      "id": "CN_DB_YOUTH_UNEMP_OLD",
+      "label": "16—24岁调查失业率（旧口径）",
+      "group": "employment",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "ee3b7046b390415b9b7745e3d16f6052",
+          "catalogName": "城镇调查失业率",
+          "indicatorId": "bd6da1abb26046c2acb38aa701d90e86",
+          "name": "全国城镇16—24岁劳动力失业率(%)",
+          "unit": "%",
+          "ek": "106320100002|a1beedc77f2f408090f2670e8dd291cb",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "2023年12月起，失业率年龄分组进行了调整，往月数据包含在校生。"
+        }
+      ],
+      "to": "2023-06-01",
+      "note": "旧口径包含在校生，单独保留到2023年6月；不与后来不含在校生的新口径连接。"
+    },
+    {
+      "id": "CN_DB_YOUTH_UNEMP",
+      "label": "16—24岁调查失业率（不含在校生）",
+      "group": "employment",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "ee3b7046b390415b9b7745e3d16f6052",
+          "catalogName": "城镇调查失业率",
+          "indicatorId": "bd6da1abb26046c2acb38aa701d90e86",
+          "name": "全国城镇16—24岁劳动力失业率(%)",
+          "unit": "%",
+          "ek": "106320100002|a1beedc77f2f408090f2670e8dd291cb",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "2023年12月起，失业率年龄分组进行了调整，往月数据包含在校生。"
+        }
+      ],
+      "from": "2023-12-01",
+      "note": "2023年12月起的新年龄分组及不含在校生口径，旧期另列；停发月份不补值。"
+    },
+    {
+      "id": "CN_DB_PMI",
+      "label": "制造业PMI",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "93ffbb1aa85740d3aa2618371508b606",
+          "catalogName": "制造业采购经理指数",
+          "indicatorId": "a09aa989bdcf4cffa2021795722eb916",
+          "name": "制造业采购经理指数 (%) ",
+          "unit": "%",
+          "ek": "793a9f10f0494c20acf046aaecf76d2b",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "扩散指数，50为相对上月的扩张/收缩分界；不是同比增长率、产出水平或危机概率。总指数与分项存在组成重叠。"
+    },
+    {
+      "id": "CN_DB_PMI_PRODUCTION",
+      "label": "制造业PMI生产指数",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "93ffbb1aa85740d3aa2618371508b606",
+          "catalogName": "制造业采购经理指数",
+          "indicatorId": "6729aa00f9ed46d8b30c5d2312214b89",
+          "name": "生产指数 (%) ",
+          "unit": "%",
+          "ek": "600250200001|793a9f10f0494c20acf046aaecf76d2b",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "扩散指数，50为相对上月的扩张/收缩分界；不是同比增长率、产出水平或危机概率。总指数与分项存在组成重叠。"
+    },
+    {
+      "id": "CN_DB_PMI_NEW_ORDERS",
+      "label": "制造业PMI新订单",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "93ffbb1aa85740d3aa2618371508b606",
+          "catalogName": "制造业采购经理指数",
+          "indicatorId": "4151df33b53f4d02ae9f51fe402f1a50",
+          "name": "新订单指数 (%) ",
+          "unit": "%",
+          "ek": "600250200002|793a9f10f0494c20acf046aaecf76d2b",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "扩散指数，50为相对上月的扩张/收缩分界；不是同比增长率、产出水平或危机概率。总指数与分项存在组成重叠。"
+    },
+    {
+      "id": "CN_DB_PMI_NEW_EXPORT",
+      "label": "制造业PMI新出口订单",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "93ffbb1aa85740d3aa2618371508b606",
+          "catalogName": "制造业采购经理指数",
+          "indicatorId": "fb245388740743d0974af1b00cfd27bb",
+          "name": "新出口订单指数 (%) ",
+          "unit": "%",
+          "ek": "600250200011|793a9f10f0494c20acf046aaecf76d2b",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "扩散指数，50为相对上月的扩张/收缩分界；不是同比增长率、产出水平或危机概率。总指数与分项存在组成重叠。"
+    },
+    {
+      "id": "CN_DB_PMI_EMPLOYMENT",
+      "label": "制造业PMI从业人员",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "93ffbb1aa85740d3aa2618371508b606",
+          "catalogName": "制造业采购经理指数",
+          "indicatorId": "24454731f2fd46f1850da13fe6f39263",
+          "name": "从业人员指数 (%) ",
+          "unit": "%",
+          "ek": "600250200004|793a9f10f0494c20acf046aaecf76d2b",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "扩散指数，50为相对上月的扩张/收缩分界；不是同比增长率、产出水平或危机概率。总指数与分项存在组成重叠。"
+    },
+    {
+      "id": "CN_DB_NONMAN_ACTIVITY",
+      "label": "非制造业商务活动指数",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "7a64a6e25aec4a8e9dde044ecd9e2cce",
+          "catalogName": "非制造业采购经理指数",
+          "indicatorId": "88a150208f6e4a1db8babe41ae700f66",
+          "name": "非制造业商务活动指数 (%) ",
+          "unit": "%",
+          "ek": "2d2066e864324b2399b2e2edadc46bd0",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "发布数据均为季节调整后数据。"
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "非制造业商务活动/用工扩散指数，不是制造业PMI，也不是经济危机概率。"
+    },
+    {
+      "id": "CN_DB_NONMAN_EMPLOYMENT",
+      "label": "非制造业从业人员指数",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "7a64a6e25aec4a8e9dde044ecd9e2cce",
+          "catalogName": "非制造业采购经理指数",
+          "indicatorId": "bbe0067c5fbb49eda66f8fd8d60811cf",
+          "name": "从业人员指数 (%) ",
+          "unit": "%",
+          "ek": "600250200004|2d2066e864324b2399b2e2edadc46bd0",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "发布数据均为季节调整后数据。"
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "非制造业商务活动/用工扩散指数，不是制造业PMI，也不是经济危机概率。"
+    },
+    {
+      "id": "CN_DB_COMPOSITE_PMI",
+      "label": "综合PMI产出指数",
+      "group": "orders",
+      "frequency": "M",
+      "unit": "指数点",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "455378e1c3264a32875768a35ba5de76",
+          "catalogName": "综合PMI产出指数",
+          "indicatorId": "55cdc89fa122446aa263912bdf14a540",
+          "name": "综合PMI产出指数 (%) ",
+          "unit": "%",
+          "ek": "6948f5b4f0524d6a927683e2c129685f",
+          "dp": "1",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "indexBounds": true,
+      "seasonal": "季节调整",
+      "note": "制造业与非制造业产出调查的综合扩散指数；与其组成不能重复视作独立证据。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_INVEST_YTD",
+      "label": "房地产开发投资累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "9206137ccf03460daa74b7799e0f3c31",
+          "catalogName": "房地产开发投资情况",
+          "indicatorId": "205e08cba8c2409980db58c98da91b6f",
+          "name": "房地产投资_累计增长 (%) ",
+          "unit": "%",
+          "ek": "82de016aff0545fdb4fd21e592050504",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_FUNDS_YTD",
+      "label": "房地产开发到位资金累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "4c5a2c305155451f99abf94e42305ba2",
+          "catalogName": "房地产开发投资实际到位资金",
+          "indicatorId": "e3c3d04b40fc41348a82eb8b6fdcb28b",
+          "name": "房地产投资本年资金来源小计累计增长 (%) ",
+          "unit": "%",
+          "ek": "108950100011-124020100032|7c43bd869cc84707ac988a635198bbd1",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_STARTS_YTD",
+      "label": "房屋新开工面积累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "cac0766314e045ea82f69886aabd31b0",
+          "catalogName": "房地产施工、竣工面积",
+          "indicatorId": "d0bfd7e4b56a4bb98cea7cfd141475d9",
+          "name": "房地产新开工施工面积累计增长 (%) ",
+          "unit": "%",
+          "ek": "124020100032|2cd070e6df6e4e8cb48a50354d3d9998",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_COMPLETIONS_YTD",
+      "label": "房屋竣工面积累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "cac0766314e045ea82f69886aabd31b0",
+          "catalogName": "房地产施工、竣工面积",
+          "indicatorId": "526de94de84b4b08a898d94a212d18b8",
+          "name": "房地产竣工面积累计增长 (%) ",
+          "unit": "%",
+          "ek": "5ef5dd3db0234f2d94f3d972933d7d0b",
+          "dp": "12",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_SALES_AREA_YTD",
+      "label": "新建商品房销售面积累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "0ae633cdb85f4a8397650831b2b27e50",
+          "catalogName": "新建商品房销售面积",
+          "indicatorId": "50a37fbef1d04be68f15d82b711783bf",
+          "name": "新建商品房销售面积累计增长 (%)",
+          "unit": "%",
+          "ek": "37e87d9551fc46adaffc93a5563e623c",
+          "dp": "12",
+          "precision": 1,
+          "annotation": "2005年8月份以前的商品房销售面积和销售额为实际销售统计口径；2005年8月份以后的销售面积和销售额包括期房和现房。"
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_PROPERTY_SALES_VALUE_YTD",
+      "label": "新建商品房销售额累计同比",
+      "group": "property",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "5530aa75038249fab2e5e10a9997c18b",
+          "catalogName": "新建商品房销售额",
+          "indicatorId": "4617f4bb61234af9ab075b3695a1f0bf",
+          "name": "新建商品房销售额累计增长 (%)",
+          "unit": "%",
+          "ek": "0c67e22fa070440791225520e10d19dd",
+          "dp": "12",
+          "precision": 1,
+          "annotation": "2005年8月份以前的商品房销售面积和销售额为实际销售统计口径；2005年8月份以后的销售面积和销售额包括期房和现房。"
+        }
+      ],
+      "cumulative": true,
+      "note": "国家统计局长期数据库中的累计同比；不是单月同比。不用累计同比相减推算单月值，历次发布档案另行保留。"
+    },
+    {
+      "id": "CN_DB_INDUSTRIAL_PROFIT_YTD",
+      "label": "规模以上工业利润累计同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "d760d189206642ce8afad57640408e09",
+          "catalogName": "工业企业主要经济指标",
+          "indicatorId": "7f30595d047445e0a3880ab928795892",
+          "name": "利润总额累计增长 (%) ",
+          "unit": "%",
+          "ek": "124870100002|afa823dff8b7460e8508c126c6fa1f5f",
+          "dp": "12",
+          "precision": 1,
+          "annotation": "从2011年起，规模以上工业企业起点标准由原来的年主营业务收入500万元提高到年主营业务收入2000万元。"
+        }
+      ],
+      "cumulative": true,
+      "breaks": [
+        {
+          "period": "2011-01-01",
+          "note": "规上工业企业统计起点标准调整。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_FINISHED_GOODS_YOY",
+      "label": "工业产成品存货同比",
+      "group": "activity",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "d760d189206642ce8afad57640408e09",
+          "catalogName": "工业企业主要经济指标",
+          "indicatorId": "e00c23ba6ffc45ae86757ce81f1c1997",
+          "name": "产成品存货增减 (%) ",
+          "unit": "%",
+          "ek": "124870100002|3071657f626d41ffa9f40722ce1077e8",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "从2011年起，规模以上工业企业起点标准由原来的年主营业务收入500万元提高到年主营业务收入2000万元。"
+        }
+      ],
+      "note": "月末存货余额的同比，不是当月新增库存。",
+      "periodConvention": "月末存量同比"
+    },
+    {
+      "id": "CN_DB_EXPORT_YOY",
+      "label": "货物出口额同比（美元口径）",
+      "group": "foreign_funding",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "7e11b47c828d4e4e925f1c5a98305558",
+          "catalogName": "货物进出口总额",
+          "indicatorId": "788f44b0f310403fbd308b77d6f83890",
+          "name": "出口总值同比增长 (%) ",
+          "unit": "%",
+          "ek": "b92700c6d4ba4eb4a173ec34f6dfde62",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "进出口数据来源于海关总署。1978年为外贸业务统计数,1980年起为海关进出口统计数。"
+        }
+      ],
+      "note": "海关货物贸易美元口径名义增速，与人民币口径不同；不把汇率变化当成实际贸易量变化。"
+    },
+    {
+      "id": "CN_DB_IMPORT_YOY",
+      "label": "货物进口额同比（美元口径）",
+      "group": "foreign_funding",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "7e11b47c828d4e4e925f1c5a98305558",
+          "catalogName": "货物进出口总额",
+          "indicatorId": "cc1ac699bc4f4cd7aa5c2b7a1e643259",
+          "name": "进口总值同比增长 (%) ",
+          "unit": "%",
+          "ek": "9a217af735814896a45325facca87f24",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "进出口数据来源于海关总署。1978年为外贸业务统计数,1980年起为海关进出口统计数。"
+        }
+      ],
+      "note": "海关货物贸易美元口径名义增速，与人民币口径不同；不把汇率变化当成实际贸易量变化。"
+    },
+    {
+      "id": "CN_DB_FISCAL_REVENUE_YTD",
+      "label": "财政收入累计同比",
+      "group": "sovereign",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "0083b57bb6b44d4d964b87a89192344e",
+          "catalogName": "国家财政预算收入",
+          "indicatorId": "03e60611a6be446099bef411599bceb0",
+          "name": "国家财政收入累计增长 (%) ",
+          "unit": "%",
+          "ek": "895b04cc5a8b4c6d9f771c7de995f8af",
+          "dp": "12",
+          "precision": 1,
+          "annotation": "数据来源中华人民共和国财政部。 \n财政收入中不包括国内外债务收入。"
+        }
+      ],
+      "cumulative": true,
+      "note": "统计局转发财政数据，统计范围与口径以来源注记为准；不等同政府总融资额或债务偿还。"
+    },
+    {
+      "id": "CN_DB_FISCAL_SPENDING_YTD",
+      "label": "财政支出累计同比（不含还本）",
+      "group": "sovereign",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "37564a0046c14c059382e3ad26a0d94f",
+          "catalogName": "国家财政预算支出",
+          "indicatorId": "8dc84fd764df46a294e54a7662b1a38a",
+          "name": "国家财政支出 (不含债务还本) 累计增长 (%) ",
+          "unit": "%",
+          "ek": "81e3e9710c06441999390e78dfc5e84a",
+          "dp": "12",
+          "precision": 1,
+          "annotation": "数据来源中华人民共和国财政部。"
+        }
+      ],
+      "cumulative": true,
+      "note": "统计局转发财政数据，统计范围与口径以来源注记为准；不等同政府总融资额或债务偿还。"
+    },
+    {
+      "id": "CN_DB_M2_LEVEL",
+      "label": "M2月末余额",
+      "group": "credit",
+      "frequency": "M",
+      "unit": "亿元",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "82130c6621a745cda3d64b090e733383",
+          "catalogName": "货币供应量",
+          "indicatorId": "f3c0ae453a54424489af41de315ec592",
+          "name": "货币和准货币 (M2) 供应量_期末值 (亿元) ",
+          "unit": "亿元",
+          "ek": "37bea7cb68064788b91d4c1aa46bf97a",
+          "dp": "1",
+          "precision": 2,
+          "annotation": "货币供应量已包含住房公积金中心存款和非存款类金融机构在存款类金融机构的存款。2001年6月起,将证券公司客户保证金计入货币供应量(M2),含在其他存款项内。"
+        }
+      ],
+      "periodConvention": "月末存量",
+      "note": "人民银行货币统计，经统计局数据库取得。广义货币余额/增速不是新增贷款或社会融资规模。",
+      "breaks": []
+    },
+    {
+      "id": "CN_DB_M2_YOY",
+      "label": "M2同比增速",
+      "group": "credit",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "82130c6621a745cda3d64b090e733383",
+          "catalogName": "货币供应量",
+          "indicatorId": "e03f2232631f41cd9d754a7d7feb4a81",
+          "name": "货币和准货币 (M2) 供应量_同比增长 (%) ",
+          "unit": "%",
+          "ek": "37bea7cb68064788b91d4c1aa46bf97a",
+          "dp": "11",
+          "precision": 1,
+          "annotation": "货币供应量已包含住房公积金中心存款和非存款类金融机构在存款类金融机构的存款。2001年6月起,将证券公司客户保证金计入货币供应量(M2),含在其他存款项内。"
+        }
+      ],
+      "periodConvention": "月末存量同比",
+      "note": "人民银行货币统计，经统计局数据库取得。广义货币余额/增速不是新增贷款或社会融资规模。",
+      "breaks": []
+    },
+    {
+      "id": "CN_DB_M1_LEVEL",
+      "label": "M1月末余额",
+      "group": "credit",
+      "frequency": "M",
+      "unit": "亿元",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "82130c6621a745cda3d64b090e733383",
+          "catalogName": "货币供应量",
+          "indicatorId": "add08d4a1ca049158166f126e169edde",
+          "name": "货币 (M1) 供应量_期末值 (亿元) ",
+          "unit": "亿元",
+          "ek": "559aa34beb3743f6b0b1b9b75c6dc3da",
+          "dp": "1",
+          "precision": 2,
+          "annotation": ""
+        }
+      ],
+      "periodConvention": "月末存量",
+      "note": "人民银行货币统计，经统计局数据库取得。2025年起M1统计口径调整，旧期与新期可比性需结合回溯范围阅读。",
+      "breaks": [
+        {
+          "period": "2025-01-01",
+          "note": "M1统计口径调整；不同历史版本的回溯范围须分别核实。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_M1_YOY",
+      "label": "M1同比增速",
+      "group": "credit",
+      "frequency": "M",
+      "unit": "%",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "82130c6621a745cda3d64b090e733383",
+          "catalogName": "货币供应量",
+          "indicatorId": "640401d3351b4b868dea28f89f410a54",
+          "name": "货币 (M1) 供应量_同比增长 (%) ",
+          "unit": "%",
+          "ek": "559aa34beb3743f6b0b1b9b75c6dc3da",
+          "dp": "11",
+          "precision": 1,
+          "annotation": ""
+        }
+      ],
+      "periodConvention": "月末存量同比",
+      "note": "人民银行货币统计，经统计局数据库取得。2025年起M1统计口径调整，旧期与新期可比性需结合回溯范围阅读。",
+      "breaks": [
+        {
+          "period": "2025-01-01",
+          "note": "M1统计口径调整；不同历史版本的回溯范围须分别核实。"
+        }
+      ]
+    },
+    {
+      "id": "CN_DB_GDP_YOY",
+      "label": "实际GDP当季同比（长期数据库）",
+      "group": "activity",
+      "unit": "%",
+      "frequency": "Q",
+      "transform": "index_minus_100",
+      "references": [
+        {
+          "catalogId": "f9b694c9b79e4ce5958bc88c6410fa67",
+          "catalogName": "国内生产总值指数",
+          "indicatorId": "170e7f00f8c24ede863c0526b42ae81f",
+          "name": "国内生产总值指数 (上年同期=100) 当季值",
+          "unit": "无",
+          "ek": "6021702000022|1c626fdae0684a22b00d80eaad07bfa6",
+          "dp": "1",
+          "precision": 1,
+          "annotation": "本表按不变价格计算。\n三次产业分类依据国家统计局2018年修订的《三次产业划分规定》。第一产业是指农、林、牧、渔业（不含农、林、牧、渔专业及辅助性活动）；第二产业是指采矿业（不含开采专业及辅助性活动），制造业（不含金属制品、机械和设备修理业），电力、热力、燃气及水生产和供应业，建筑业；第三产业即服务业，是指除第一产业、第二产业以外的其他行业。\n行业分类采用《国民经济行业分类（GB/T 4754－2017）》。\n2015年之前各季度，其他行业包含信息传输、软件和信息技术服务业，租赁和商务服务业，科学研究和技术服务业，水利、环境和公共设施管理业，居民服务、修理和其他服务业，教育，卫生和社会工作，文化、体育和娱乐业，公共管理、社会保障和社会组织共9个门类行业；2015年及之后各季度，其他行业包含科学研究和技术服务业，水利、环境和公共设施管理业，居民服务、修理和其他服务业，教育，卫生和社会工作，文化、体育和娱乐业，公共管理、社会保障和社会组织共7个门类行业。"
+        }
+      ],
+      "seasonal": "不季调",
+      "note": "数据库当前版本；与原2015/2017/2022单次发布表分别保留，不拼成当时可见序列。当季相对上年同季，不是年初累计GDP同比。"
+    },
+    {
+      "id": "CN_DB_GDP_QOQ",
+      "label": "实际GDP季调环比（长期数据库）",
+      "group": "activity",
+      "unit": "%",
+      "frequency": "Q",
+      "transform": "identity",
+      "references": [
+        {
+          "catalogId": "2b0aa179980e41b8b636037ebae01d91",
+          "catalogName": "国内生产总值环比增长速度",
+          "indicatorId": "88bcaf76058e49b08a45b14a204b2d3d",
+          "name": "国内生产总值环比增长速度 (%) ",
+          "unit": "%",
+          "ek": "db8e5a86c08246e79b1b11251927e740",
+          "dp": "13",
+          "precision": 1,
+          "annotation": "环比增长速度为经季节调整后与上一季度对比的增长速度。"
+        }
+      ],
+      "seasonal": "季节调整",
+      "note": "数据库当前版本；与原2015/2017/2022单次发布表分别保留，不拼成当时可见序列。季度环比，非年化。"
+    }
+  ]
+}

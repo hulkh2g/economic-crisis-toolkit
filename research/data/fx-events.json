@@ -1,0 +1,54 @@
+{
+  "scope": "有限政策节点及原因线索；不构成完整货币危机目录或因果识别。",
+  "events": [
+    {
+      "id": "ar-imf-sba-2018",
+      "area": "AR",
+      "date": "2018-06-20",
+      "precision": "day",
+      "kind": "policy_response",
+      "title": "IMF批准阿根廷500亿美元备用安排",
+      "fact": "IMF执行董事会批准为期三年的500亿美元备用安排。6月7日的工作人员协议与6月20日的董事会批准是不同阶段。",
+      "relationship": "这是对融资和国际收支压力的政策应对，不能倒过来解释此前4月已出现的比索压力，也不等于当天储备实际增加500亿美元。",
+      "background": "IMF在6月20日文件中回顾了4月的压力，提到干旱削弱农业产出与出口收入、能源价格上涨及全球融资条件收紧。这是来源报告的背景解释，未量化各因素对每个月汇率变化的贡献。",
+      "backgroundPeriod": "2018-04",
+      "sourcePublished": "2018-06-20",
+      "sourceUrl": "https://www.imf.org/en/news/articles/2018/06/20/pr18245-argentina-imf-executive-board-approves-us50-billion-stand-by-arrangement",
+      "sourceCheck": "Stand-By Arrangement",
+      "verification": "primary_text_read",
+      "verifiedAt": "2026-11-26"
+    },
+    {
+      "id": "tr-policy-rate-2018",
+      "area": "TR",
+      "date": "2018-09-13",
+      "precision": "day",
+      "kind": "policy_response",
+      "title": "土耳其央行将政策利率提高至24%",
+      "fact": "央行2018-38号利率公告将一周回购政策利率从17.75%提高到24%。",
+      "relationship": "这是政策决定节点，不是货币危机的认定日。已核对央行原文并保存本机档案；不据此宣称已解释全年贬值或估计政策效果。",
+      "background": null,
+      "sourcePublished": "2018-09-13",
+      "sourceUrl": "https://tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/announcements/press%2Breleases/2018/ano2018-38",
+      "sourceCheck": "17.75",
+      "verification": "primary_text_read",
+      "verifiedAt": "2026-11-26"
+    },
+    {
+      "id": "lk-fx-flexibility-2022",
+      "area": "LK",
+      "date": "2022-03-07",
+      "precision": "day",
+      "kind": "policy_response",
+      "title": "斯里兰卡央行宣布允许汇率更大弹性",
+      "fact": "央行3月7日的政策公告宣布允许市场汇率更大弹性。",
+      "relationship": "这是汇率政策调整节点，不是最初外汇短缺的原因认定。月末汇率可能反映整个月的变化，不能当作3月7日当天数值；年度储备也不是该日已知状态。",
+      "background": "已核对央行原始公告的官方索引片段；原文下载目前受限，原因资料仍待补充。",
+      "sourcePublished": "2022-03-07",
+      "sourceUrl": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/press/pr/press_20220307_policy_package_to_support_greater_macroeconomic_stability_e.pdf",
+      "sourceCheck": "%PDF",
+      "verification": "primary_excerpt_verified",
+      "verifiedAt": "2026-11-26"
+    }
+  ]
+}

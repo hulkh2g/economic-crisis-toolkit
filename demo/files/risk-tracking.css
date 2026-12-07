@@ -1,0 +1,19 @@
+.risk-curve-controls{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;padding:6px 16px;border-bottom:1px solid #253346;min-width:0;font-size:10px;color:#9bb0c8;grid-column:1/-1}
+.risk-mode-buttons{display:flex;gap:2px}
+.risk-curve-controls button,.risk-curve-controls select,.risk-curve-controls input{min-height:29px;font-size:10px;border:1px solid #304057;background:#111c29;color:#cad9eb;border-radius:3px;padding:3px 8px}
+.risk-curve-controls button{cursor:pointer;transition:background .12s,border-color .12s}
+.risk-curve-controls button:hover:not(:disabled){background:#1b3047;border-color:#6b9ac9}
+.risk-curve-controls button:active:not(:disabled){background:#244362}
+.risk-curve-controls button.selected{background:#1b3450;border-color:#538bc0;color:#f0f7ff}
+.risk-curve-controls button:disabled,.risk-curve-controls select:disabled{opacity:.45;cursor:default}
+.risk-curve-controls label{display:flex;align-items:center;gap:6px;margin:0}
+.risk-curve-controls [hidden]{display:none!important}
+.risk-curve-controls input{width:137px;color-scheme:dark}
+.risk-curve-controls select{width:117px}
+.risk-curve-controls :focus-visible{outline:2px solid #80bfff;outline-offset:2px}
+.risk-curve-note{font-size:10px;color:#f4bd77;flex-basis:100%}
+.risk-episode{border-top:1px solid #29394d;margin-top:9px;padding-top:8px;font-size:12px}
+.risk-episode summary{cursor:pointer;color:#c6d9ef}
+.risk-episode ol{line-height:1.9;margin:9px 0;padding-left:23px}
+@media(max-width:559px){.risk-curve-controls{gap:6px 8px;padding:5px 11px;grid-row:1}.controls .indicator-choices{grid-row:2}.controls .view-modes,.controls .presets,.controls .secondary-controls{grid-row:3}.controls .service-controls{grid-row:4}.risk-curve-controls button,.risk-curve-controls select,.risk-curve-controls input{min-height:36px;padding:4px 7px}.risk-mode-buttons{gap:4px}.risk-curve-controls select{width:105px}.risk-curve-controls input{width:132px}.risk-curve-controls label{gap:4px}}
+@media(prefers-reduced-motion:reduce){.risk-curve-controls button{transition:none}}

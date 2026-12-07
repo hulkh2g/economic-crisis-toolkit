@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "https://www.imf.org/en/news/articles/2018/06/20/pr18245-argentina-imf-executive-board-approves-us50-billion-stand-by-arrangement": {
+      "id": "fa1ec5ad1ddba6f8c0f3",
+      "url": "https://www.imf.org/en/news/articles/2018/06/20/pr18245-argentina-imf-executive-board-approves-us50-billion-stand-by-arrangement",
+      "available": false,
+      "retrievedAt": "2026-11-25T21:09:21.372Z",
+      "error": "Source HTTP 403"
+    },
+    "https://tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/announcements/press%2Breleases/2018/ano2018-38": {
+      "id": "dfa4aae5ac81fac32c89",
+      "url": "https://tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/announcements/press%2Breleases/2018/ano2018-38",
+      "file": "dfa4aae5ac81fac32c89.html",
+      "available": false,
+      "sha256": "2d87de0d9a424181e01b35a3db9427f463a0b596db733c1009dd8bb5754215be",
+      "retrievedAt": "2026-11-25T21:09:22.013Z",
+      "bytes": 31712,
+      "contentType": "text/html",
+      "licenseDistributionNote": "原始附件未包含在开源源码仓库，请使用来源链接访问原文。"
+    },
+    "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/press/pr/press_20220307_policy_package_to_support_greater_macroeconomic_stability_e.pdf": {
+      "id": "9e887289f59ecea39ec4",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/press/pr/press_20220307_policy_package_to_support_greater_macroeconomic_stability_e.pdf",
+      "available": false,
+      "retrievedAt": "2026-11-25T21:09:32.600Z",
+      "error": "Source HTTP 403"
+    }
+  },
+  "generatedAt": "2026-11-25T21:09:32.600Z"
+}

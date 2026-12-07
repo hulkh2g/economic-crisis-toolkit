@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-11-26T06:16:28.165Z",
+  "passed": true,
+  "textReviewCompleted": true,
+  "visualReviewCompleted": true,
+  "documents": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dec/2015/455/oj/eng",
+      "file": "109f12ad2be777e90c9d.html",
+      "sha256": "f5aa501c2df78261b3722a507d4002457d96f3578513efd60768520f266d2fb1",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "9 March 2012"
+      ]
+    },
+    {
+      "url": "https://www.bankofgreece.gr/Publications/Report_on_the_recapitalisation_and_restructuring.pdf",
+      "file": "fa28567c7722575e977f.pdf",
+      "sha256": "1483c4cd7d9e6b118d0e8faa7e610a2d672e76557f7ab304824e2b4952771dfa",
+      "format": "pdf",
+      "textAnchorsMatched": true,
+      "pages": [
+        {
+          "page": 5,
+          "anchors": [
+            "deposit outflows",
+            "liquidity"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "page": 12,
+          "anchors": [
+            "25 April",
+            "53.5%",
+            "96.9%"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "page": 13,
+          "anchors": [
+            "37.7",
+            "capital needs"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.bankofgreece.gr/Publications/Inter_NomPol2012_en.pdf",
+      "file": "5303c4582e8efea63648.pdf",
+      "sha256": "145dec3f3755b3cf844911b5aa1c23b11744f424fd7c79bf0c6d490d2b587059",
+      "format": "pdf",
+      "textAnchorsMatched": true,
+      "pages": [
+        {
+          "page": 203,
+          "anchors": [
+            "12 March 2012",
+            "19.06"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true
+        }
+      ]
+    },
+    {
+      "url": "https://economy-finance.ec.europa.eu/eu-financial-assistance/euro-area-countries/financial-assistance-greece_en",
+      "file": "1eec65258c34abb2cb41.html",
+      "sha256": "fedad5bdb84dc7f1271c6026130fc31d1d6e9887623000348fbd50276d654aef",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "pages": [],
+      "htmlAnchors": [
+        "19 August 2015"
+      ]
+    }
+  ],
+  "remoteOnly": [
+    {
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr10176",
+      "error": "Source HTTP 403",
+      "officialTextReviewedOnline": true
+    },
+    {
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr15310",
+      "error": "Source HTTP 403",
+      "officialTextReviewedOnline": true
+    },
+    {
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr15344",
+      "error": "Source HTTP 403",
+      "officialTextReviewedOnline": true
+    }
+  ],
+  "pdfPagesReviewed": 4,
+  "oldSourceEntriesPreserved": true,
+  "oldReportMarch2012Percent": 19.06,
+  "currentEcbMarch2012Percent": 19.07,
+  "historicalVersionsNotMerged": true
+}

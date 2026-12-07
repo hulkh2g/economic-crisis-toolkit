@@ -1,0 +1,488 @@
+{
+  "id": "jst-annual-archive-1.0",
+  "consultedAt": "2026-11-26",
+  "sourcePage": "https://www.macrohistory.net/database/",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "citation": "Òscar Jordà, Moritz Schularick, and Alan M. Taylor (2017), Macrofinancial History and the New Business Cycle Facts, NBER Macroeconomics Annual 2016, volume 31.",
+  "identity": "JST R6最新修订年度原值与事后银行危机首年；独立历史来源，非实时概率。",
+  "sources": [
+    {
+      "name": "chronology.pdf",
+      "url": "https://www.macrohistory.net/app/download/9844625569/JSTcrisis_chronology.pdf?t=1616702593",
+      "finalUrl": "https://sfff5b3ac9317c4be.jimcontent.com/download/version/1616702593/module/9844625569/name/JSTcrisis_chronology.pdf",
+      "bytes": 279853,
+      "type": "application/pdf",
+      "sha256": "2b1a36a933883f253acef98ee3cf83f5eb9e51eb98e2becab084702bbf7a8468"
+    },
+    {
+      "name": "documentation.pdf",
+      "url": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+      "finalUrl": "https://sfff5b3ac9317c4be.jimcontent.com/download/version/1676279836/module/9834516169/name/JST_documentationR6.pdf",
+      "bytes": 2181397,
+      "type": "application/pdf",
+      "sha256": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2"
+    },
+    {
+      "name": "release6.pdf",
+      "url": "https://www.macrohistory.net/app/download/9918957869/JST_RORE_Documentation_R6.pdf?t=1658254098",
+      "finalUrl": "https://sfff5b3ac9317c4be.jimcontent.com/download/version/1658254098/module/9918957869/name/JST_RORE_Documentation_R6.pdf",
+      "bytes": 306478,
+      "type": "application/pdf",
+      "sha256": "5fa4ec8e4986f6359ea27811bbb9772fa46a4fc644e081025276a720644908d0"
+    },
+    {
+      "name": "source.html",
+      "url": "https://www.macrohistory.net/database/",
+      "finalUrl": "https://www.macrohistory.net/database/",
+      "bytes": 105555,
+      "type": "text/html; charset=UTF-8",
+      "sha256": "b5f7e1813f5bbc55ec882b6bab265d17d20ba844743e1c5e996bda5a96d32d5e"
+    }
+  ],
+  "countries": [
+    {
+      "code": "AU",
+      "iso3": "AUS",
+      "label": "澳大利亚",
+      "imfCountry": "Australia",
+      "nominalUnit": "百万澳元",
+      "gdpPdfPage": 21,
+      "creditPdfPage": 26
+    },
+    {
+      "code": "BE",
+      "iso3": "BEL",
+      "label": "比利时",
+      "imfCountry": "Belgium",
+      "nominalUnit": "换算百万比利时法郎",
+      "gdpPdfPage": 32,
+      "creditPdfPage": 38
+    },
+    {
+      "code": "CA",
+      "iso3": "CAN",
+      "label": "加拿大",
+      "imfCountry": "Canada",
+      "nominalUnit": "十亿加元",
+      "gdpPdfPage": 42,
+      "creditPdfPage": 48
+    },
+    {
+      "code": "CH",
+      "iso3": "CHE",
+      "label": "瑞士",
+      "imfCountry": "Switzerland",
+      "nominalUnit": "百万瑞士法郎",
+      "gdpPdfPage": 173,
+      "creditPdfPage": 178
+    },
+    {
+      "code": "DE",
+      "iso3": "DEU",
+      "label": "德国",
+      "imfCountry": "Germany",
+      "nominalUnit": "换算十亿德国马克",
+      "gdpPdfPage": 85,
+      "creditPdfPage": 92
+    },
+    {
+      "code": "DK",
+      "iso3": "DNK",
+      "label": "丹麦",
+      "imfCountry": "Denmark",
+      "nominalUnit": "十亿丹麦克朗",
+      "gdpPdfPage": 53,
+      "creditPdfPage": 58
+    },
+    {
+      "code": "ES",
+      "iso3": "ESP",
+      "label": "西班牙",
+      "imfCountry": "Spain",
+      "nominalUnit": "换算百万西班牙比塞塔",
+      "gdpPdfPage": 155,
+      "creditPdfPage": 160
+    },
+    {
+      "code": "FI",
+      "iso3": "FIN",
+      "label": "芬兰",
+      "imfCountry": "Finland",
+      "nominalUnit": "换算百万新芬兰马克",
+      "gdpPdfPage": 62,
+      "creditPdfPage": 67
+    },
+    {
+      "code": "FR",
+      "iso3": "FRA",
+      "label": "法国",
+      "imfCountry": "France",
+      "nominalUnit": "换算十亿新法郎",
+      "gdpPdfPage": 71,
+      "creditPdfPage": 77
+    },
+    {
+      "code": "GB",
+      "iso3": "GBR",
+      "label": "英国",
+      "imfCountry": "United Kingdom",
+      "nominalUnit": "十亿英镑",
+      "gdpPdfPage": 182,
+      "creditPdfPage": 186
+    },
+    {
+      "code": "IE",
+      "iso3": "IRL",
+      "label": "爱尔兰",
+      "imfCountry": "Ireland",
+      "nominalUnit": "换算百万爱尔兰镑",
+      "gdpPdfPage": 98,
+      "creditPdfPage": 102
+    },
+    {
+      "code": "IT",
+      "iso3": "ITA",
+      "label": "意大利",
+      "imfCountry": "Italy",
+      "nominalUnit": "换算十亿意大利里拉",
+      "gdpPdfPage": 104,
+      "creditPdfPage": 109
+    },
+    {
+      "code": "JP",
+      "iso3": "JPN",
+      "label": "日本",
+      "imfCountry": "Japan",
+      "nominalUnit": "万亿日元",
+      "gdpPdfPage": 113,
+      "creditPdfPage": 119
+    },
+    {
+      "code": "NL",
+      "iso3": "NLD",
+      "label": "荷兰",
+      "imfCountry": "Netherlands",
+      "nominalUnit": "换算百万荷兰盾",
+      "gdpPdfPage": 125,
+      "creditPdfPage": 131
+    },
+    {
+      "code": "NO",
+      "iso3": "NOR",
+      "label": "挪威",
+      "imfCountry": "Norway",
+      "nominalUnit": "百万挪威克朗",
+      "gdpPdfPage": 135,
+      "creditPdfPage": 140
+    },
+    {
+      "code": "PT",
+      "iso3": "PRT",
+      "label": "葡萄牙",
+      "imfCountry": "Portugal",
+      "nominalUnit": "换算百万葡萄牙埃斯库多",
+      "gdpPdfPage": 144,
+      "creditPdfPage": 150
+    },
+    {
+      "code": "SE",
+      "iso3": "SWE",
+      "label": "瑞典",
+      "imfCountry": "Sweden",
+      "nominalUnit": "百万瑞典克朗",
+      "gdpPdfPage": 164,
+      "creditPdfPage": 169
+    },
+    {
+      "code": "US",
+      "iso3": "USA",
+      "label": "美国",
+      "imfCountry": "United States",
+      "nominalUnit": "十亿美元",
+      "gdpPdfPage": 192,
+      "creditPdfPage": 197
+    }
+  ],
+  "narrativePages": {
+    "AUS-1893": [
+      4
+    ],
+    "AUS-1989": [
+      5
+    ],
+    "BEL-1870": [
+      5
+    ],
+    "BEL-1876": [
+      5
+    ],
+    "BEL-1885": [
+      5
+    ],
+    "BEL-1925": [
+      6
+    ],
+    "BEL-1931": [
+      6
+    ],
+    "BEL-1934": [
+      6
+    ],
+    "BEL-1939": [
+      6
+    ],
+    "BEL-2008": [
+      6
+    ],
+    "CAN-1907": [
+      7
+    ],
+    "CHE-1870": [
+      7
+    ],
+    "CHE-1910": [
+      7
+    ],
+    "CHE-1931": [
+      7
+    ],
+    "CHE-1991": [
+      8
+    ],
+    "CHE-2008": [
+      8
+    ],
+    "DEU-1873": [
+      8
+    ],
+    "DEU-1891": [
+      9
+    ],
+    "DEU-1901": [
+      9
+    ],
+    "DEU-1931": [
+      9
+    ],
+    "DEU-2008": [
+      9
+    ],
+    "DNK-1877": [
+      10
+    ],
+    "DNK-1885": [
+      10
+    ],
+    "DNK-1908": [
+      10
+    ],
+    "DNK-1921": [
+      10
+    ],
+    "DNK-1987": [
+      10
+    ],
+    "DNK-2008": [
+      11
+    ],
+    "ESP-1883": [
+      11
+    ],
+    "ESP-1890": [
+      11
+    ],
+    "ESP-1913": [
+      12
+    ],
+    "ESP-1920": [
+      12
+    ],
+    "ESP-1924": [
+      12
+    ],
+    "ESP-1931": [
+      12
+    ],
+    "ESP-1977": [
+      12
+    ],
+    "ESP-2008": [
+      13
+    ],
+    "FIN-1877": [
+      13
+    ],
+    "FIN-1900": [
+      13
+    ],
+    "FIN-1921": [
+      13
+    ],
+    "FIN-1931": [
+      14
+    ],
+    "FIN-1991": [
+      14
+    ],
+    "FRA-1882": [
+      14
+    ],
+    "FRA-1889": [
+      15
+    ],
+    "FRA-1930": [
+      15
+    ],
+    "FRA-2008": [
+      15
+    ],
+    "GBR-1890": [
+      15
+    ],
+    "GBR-1974": [
+      16
+    ],
+    "GBR-1991": [
+      16
+    ],
+    "GBR-2007": [
+      16
+    ],
+    "IRL-2008": [
+      17
+    ],
+    "ITA-1873": [
+      17
+    ],
+    "ITA-1887": [
+      17
+    ],
+    "ITA-1893": [
+      18
+    ],
+    "ITA-1907": [
+      18
+    ],
+    "ITA-1921": [
+      18
+    ],
+    "ITA-1930": [
+      18
+    ],
+    "ITA-1935": [
+      18
+    ],
+    "ITA-1990": [
+      19
+    ],
+    "ITA-2008": [
+      19
+    ],
+    "JPN-1871": [
+      19
+    ],
+    "JPN-1890": [
+      19
+    ],
+    "JPN-1901": [
+      20
+    ],
+    "JPN-1907": [
+      20
+    ],
+    "JPN-1920": [
+      20
+    ],
+    "JPN-1927": [
+      20
+    ],
+    "JPN-1997": [
+      21
+    ],
+    "NLD-1921": [
+      21
+    ],
+    "NLD-2008": [
+      21
+    ],
+    "NOR-1899": [
+      22
+    ],
+    "NOR-1922": [
+      22
+    ],
+    "NOR-1931": [
+      22
+    ],
+    "NOR-1988": [
+      22
+    ],
+    "PRT-1890": [
+      23
+    ],
+    "PRT-1920": [
+      23
+    ],
+    "PRT-1923": [
+      23
+    ],
+    "PRT-1931": [
+      23
+    ],
+    "PRT-2008": [
+      24
+    ],
+    "SWE-1878": [
+      24
+    ],
+    "SWE-1907": [
+      24
+    ],
+    "SWE-1922": [
+      24
+    ],
+    "SWE-1931": [
+      25
+    ],
+    "SWE-1991": [
+      25
+    ],
+    "SWE-2008": [
+      25
+    ],
+    "USA-1873": [
+      26
+    ],
+    "USA-1893": [
+      26
+    ],
+    "USA-1907": [
+      26
+    ],
+    "USA-1930": [
+      26
+    ],
+    "USA-1984": [
+      27
+    ],
+    "USA-2007": [
+      27
+    ]
+  },
+  "formulae": {
+    "creditGdp": "100 × tloans / gdp（GDP>0，贷款>=0）",
+    "realHousePrice": "100 × hpnom / cpi（两指数>0；保留源基期，未另行重定基）"
+  },
+  "notes": [
+    "年度横坐标只有年份；年值不代表某一天，也不构成当年可得数据。",
+    "crisisJST=1仅为系统性银行危机首年，不是危机持续期；0只表示该年未标首年，不能表示平安或无压力。",
+    "JST旧版标签、现有IMF2026标签分别保留；只按同一国家和同一年逐项对照，不把相近年份自动合并。",
+    "IMF共同可比区间从1970年起；源带注记的非严格案例不擅自归为0。JST止于2020，不补后续负例。",
+    "GDP和贷款逐国按主文档核对为同一货币量级后计算比率；不是BIS信贷缺口，也不混接现有WDI年度信贷。",
+    "房价和CPI均为源1990基期指数，实际房价由两者相除；不是BIS季度住宅指数，葡萄牙等源1990值不一定恰好100。",
+    "历史序列存在城市/全国覆盖、口径、国界和币制变化及拼接；本版没有完整编码断点，不能据此直接发布概率。",
+    "中国不在这份18经济体资料中，欧元区合计也未提供；不得借用邻国或成员国平均补齐。",
+    "原文危机叙述页提供查阅入口，尚未逐个译为核实的中文因果链；年份标签不是原因事件。"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-26T03:36:23.452Z",
+  "method": {
+    "url": "https://www.imf.org/-/media/files/publications/wp/2018/wp18206.pdf",
+    "pdfPage": 10,
+    "footnotes": [
+      10,
+      11
+    ],
+    "textReviewed": true,
+    "localOriginalAvailable": false,
+    "reviewMethod": "official PDF extracted text; no local PDF image review claimed",
+    "confirmedItems": [
+      "WEO end-of-period official nominal bilateral exchange rates",
+      "30 percent and 10 percentage point thresholds",
+      "five-year separation and early transition exclusions"
+    ]
+  },
+  "newerDataset": {
+    "paper": "https://www.imf.org/en/publications/wp/issues/2025/10/27/currency-crises-in-the-post-bretton-woods-era-a-new-dataset-of-large-depreciations-571065",
+    "authorUrl": "https://culiuc.com/LargeDepreciations/",
+    "authorFetchedAt": "2026-11-26T03:25:07.271Z",
+    "authorPage": {
+      "file": "author-page.html",
+      "sha256": "73c3459d101c4d87a685d663dda849b2db153bef8288195c75687761c0d35d06",
+      "status": 200
+    },
+    "downloadPage": "https://sites.google.com/view/largedepreciations/",
+    "status": "download_page_unreachable",
+    "error": "UND_ERR_CONNECT_TIMEOUT",
+    "datasetImported": false,
+    "paperCoverage": "1971-2024",
+    "definitionDifferentFromLV": true,
+    "note": "Non-www author homepage passes TLS and points to Google Sites; data download page timed out. No data file or crisis labels were obtained; certificate validation was not disabled."
+  }
+}

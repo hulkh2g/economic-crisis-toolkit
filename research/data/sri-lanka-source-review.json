@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-26T04:11:13.370Z",
+  "passed": true,
+  "textReviewCompleted": true,
+  "localPdfAvailable": false,
+  "localPdfVisualReviewCompleted": false,
+  "crisisLabelsExtended": false,
+  "sourceDateRule": "Staff report completion 2023-03-06 is not publication; IMF publication page and press release show 2023-03-20. Treasury FAQ first publication remains unknown.",
+  "publicationEvidenceUrl": "https://www.imf.org/en/Publications/CR/Issues/2023/03/20/Sri-Lanka-Request-for-an-Extended-Arrangement-Under-the-Extended-Fund-Facility-Press-531191",
+  "review": [
+    {
+      "url": "https://www.cbsl.gov.lk/en/cbsl-policy-package",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "method": "official indexed excerpt read; direct page and PDF inaccessible",
+      "visualReviewCompleted": false,
+      "sourcePublished": "2022-03-07"
+    },
+    {
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1lkaea2023001.pdf",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "method": "official full text read via research browsing; no local original obtained",
+      "pdfPagesTextReviewed": [
+        2,
+        9
+      ],
+      "visualReviewCompleted": false,
+      "sourcePublished": "2023-03-20"
+    },
+    {
+      "url": "https://www.treasury.gov.lk/web/frequently-asked-questions/section/interim%20policy%20regarding%20the%20servicing%20of%20sri%20lanka%20external%20public%20debt",
+      "localOriginalAvailable": true,
+      "file": "e50bfb91c87c86e6a39b.html",
+      "sha256": "cf55272180c6300f1b2e46b3933a7ff4c8c21c6fe8a581bf52766b002e213ec8",
+      "method": "local official HTML text read; questions 1-3, 6 and 12",
+      "textAnchors": [
+        "Affected Debts",
+        "5.00 pm",
+        "April 12, 2022",
+        "multilateral"
+      ],
+      "sourcePublished": null
+    },
+    {
+      "url": "https://www.imf.org/en/news/articles/2022/09/01/pr22295-imf-reaches-staff-level-agreement-on-an-extended-fund-facility-arrangement-with-sri-lanka",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "method": "official full text read via research browsing; no local original obtained",
+      "visualReviewCompleted": false,
+      "sourcePublished": "2022-09-01"
+    },
+    {
+      "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka",
+      "localOriginalAvailable": false,
+      "httpStatus": 403,
+      "method": "official full text read via research browsing; no local original obtained",
+      "visualReviewCompleted": false,
+      "sourcePublished": "2023-03-20"
+    }
+  ]
+}

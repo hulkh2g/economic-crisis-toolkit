@@ -1,0 +1,1187 @@
+{
+  "capturedAt": "2026-11-26T06:09:07.309Z",
+  "eventHashes": {
+    "bear": "229ea183e4c8b1ba2330ad021cf8bca44bc163539d69dba2afb218d243c2381b",
+    "lehman": "5bb8d3b13eeeeaf04ec9688053732cd182dd0447393be3a40ae55639b467721d",
+    "aig": "6db7366dbf8644886d074180feb7a55922add6161148adabcd8e5547db35372d",
+    "cut": "2507e427c83f095b78d1b4c2e97e8b1e1fcc7938f307ccdbf751248cd126aa58",
+    "nber": "03fe08a8142543fe74003a4809692740dae4eccfcefb88683458806139becf8a",
+    "zero": "df90066bb01792ee81ecedfb971efb860670da5af908d1f354c5efd5cf58d257",
+    "qe": "ddcef25b741fb81de5db4e365ef2a14cfcb52a1b5ff026f5939ce35c0b04227a",
+    "covidrate": "65bc56ade3492a411256728b9c76a7974da25c74f50146f746d95fd65275bbd3",
+    "stayhome": "107c702ce0f19779250a192d1b1f2c4850e9baa3023d2a66e28a61d48ce2a1aa",
+    "jobs2020": "73033c126ba7501712a485d56bf6cc8f373f74d48c7bd48b1c033df114bd77ef",
+    "svb": "bbd9272e22a343c6d517e6a5da34cca49cc4d4eebf1fff63f1c09fee8c5abfee",
+    "btfp": "ad1785deb3d1216f0863f93e4a7877ed3edacb3770c1d106144980a9334fefe8",
+    "cn-stimulus-2008": "137de51aff72064bed161711d902e4ee25cac64cf0dc239f603fe3d67939f4ee",
+    "cn-fx-2015": "30dc3ba3f06b567dd180a949f08852abf5d440120421a35047422df21415259d",
+    "cn-wuhan-2020": "0ad6c3ea3fdd40b08ed6de53b0bde4f73b7200adc7f8f7e8ba0f23ab8ba84f22",
+    "ea-greece-2010": "7833d179c8e6ff933ec284961cfa53307dfe1e05761792449b45b01e4e42551d",
+    "ea-draghi-2012": "e32f7b1b2045d1f255b5d0b710d154286842befd4754aee8a692276e38d8b7fa",
+    "ea-omt-2012": "01b7fb3984f48fff6903cea100b7de1734328b8db4a22c43e6591e4a754b0517",
+    "ea-pepp-2020": "f2e588a86591fb0641076a5f3743d118683408b3629e40be3ff4ccdd990b2758",
+    "ea-rate-decision-2022": "f4cf01c2438aaa371abb62ad0de9b0d757f92eb76c23e7a9fad5ae88ff09fce7",
+    "ea-rate-effective-2022": "850985343bdf52359832f6530b201a9fb4487434023fa15dca39674ced1760f2",
+    "th-baht-1997": "04d126d577c7cfb9e3c4fbfd7a12651e2e34ee32e95cc1fd3b9cd4704402199d",
+    "ru-debt-1998": "e355482852974bdc121eeab7c5692a9a6fadae1fea4885cb0076f0af9eefb574",
+    "ltcm-recapitalisation-1998": "3203d40b066948189fe45e0dc09d0fbb68395c1b3318801f9f478802f0b24157",
+    "us-fed-cut-2001": "a4ad5dc136586b777ef1eea0d655b474efeed9823ba6bd1b51baa4c0814b7468",
+    "us-september-11-2001": "9e6a024fbd11c8e42bb187852e415006a26e9fccfa1f10d450c1b5e103fb1ef7",
+    "us-fannie-appointed-2008": "af657c9452fd99b65fdb8c9a1603967b81944b5b6a632c9953f780b38150241b",
+    "us-gse-announced-2008": "d48d274c9d0769eb68f3ecda9bb1e1f9c92514456c0c6d7b6970f9e4fd225a2b",
+    "us-wamu-2008": "39642bf951a54b7bd0a291074bcee7739a0447c6b99f7b0d987c321741451e64",
+    "cn-bank-capital-notice-1998": "eb097cb3e8765845c0ab0f0e7883479818ba2e21e9b362352901edeaef0b75a7",
+    "cn-bank-capital-issue-1998": "9bfca35c895a487d44a33e4ec263274a6db5422d2b35f06fd1b801c27f23bcf6",
+    "cn-shanghai-notice-2022": "a82cb658f96db6e09bb4c864b5f26de76b428d88ba3f5595b9c0b6051097dd82",
+    "cn-shanghai-start-2022": "3188a43765cde116636f18eefc963211145dfdeb51701af976c56edee880b2c7",
+    "cn-gdp-release-2022q2": "141173d6b66fd4782be0e01b16d1ebd92c5b6336ec763babfa7105064ec52e65",
+    "cn-policy-rate-effective-2024": "9a88cd2b8163cfed394cb355f5d940afc108beb25a46ce26cff3ed92daef031f",
+    "ea-ukraine-war-2022": "56e4ab3e581c6e0816e66a5f7c9461cf2ec72c7441c565634000d50b96d548a7",
+    "ch-credit-suisse-2023": "5b9539d3cc9caf5c8ba90042d447490acdbd2ad14326cb0950b27c4ce555c3ca",
+    "fr-bnp-funds-2007": "7ee181cc2980748913ad4b054515eec4675cff6cb09c46a943e7c13d73e61eb7",
+    "ea-liquidity-2007": "446bb31202da3a988f68ba5ac8580cd9b5c75b6216e29195dc83c300ad6874ca",
+    "us-fed-cut-2007": "02b8f18fa518aaf7b24de3b79dae334a7acbc0d91389aee0bbb17f33dd675d25",
+    "us-reserve-primary-2008": "4d7bd69ea201a16bfd993e0367af477be32ebdafdd5e6204fc2ec154c6d751ea",
+    "ie-guarantee-2008": "c2f625c07bf149b838f365438f9d1b93b674684984e65375729801f176467cf0",
+    "ea-smp-2010": "fb4e617f6e1f3407b1a79a7b5c00d2bd47e113e55acb1e10a85e4db065468d7d",
+    "ea-ltro-notice-2011": "ed12efad89872a8e0627ee48132501ff59b70b0ba1bec44e6d356d422ff8764e",
+    "ea-ltro-allotment-2011": "632daddc3d4138cc57fb499f7e659c9e3a3216c4ecf27ef862590d134d8030fc",
+    "es-bank-backstop-2012": "a0ec3728c3d862df58fe8bca4435013dfca5be403a5af6aff6fdb11685f3b7e2",
+    "gr-ela-ceiling-2015": "1e1bb94c1945b226bf4f147f5ac54cc49c067ee6d9d419d61add25a20e9b26c4",
+    "cn-baoshang-takeover-2019": "d00b6f25a8aa00dbcbbd6a82afece7dd33a00f13cac62eee9b5521fb83f2ed5a",
+    "cn-evergrande-disclosure-2021": "8b50924e58f2c68844076c53fec9151abb53894c8bf0c45aa36e698c7e703320",
+    "kr-seoul-bank-funding-1997": "d2a5eaeb3e94ff060ca6ecc0b8c7ba4a0b63f614f6dc025bba77c2ba2a4dcc34",
+    "kr-imf-request-1997": "45189e671daca13417d769b587fdf363823d72cc8fc48f8e42a4fb84224a73fe",
+    "kr-imf-approval-1997": "f4681ef11113a3eb84f3a298e69cad8cfe2de808b9523255a67b99cf31263115",
+    "kr-won-float-1997": "fa4e5e3429c86e13ea32f6cd2218e296559171480b2c4f5a364b513125fb3cbf",
+    "kr-short-debt-agreement-1998": "c34dd2ed00deb645afa2297f943d00d4c41bc67158e763ec79f2578a9c45f201",
+    "id-rupiah-float-1997": "01d32cf21b80d85d2f7139b7bbd253fb21a5d0272305a6cb980f6c2594127b04",
+    "id-bank-closures-1997": "9ca25bef646ee3882b3bb06980bb8ea96f1588a610b9344a90abe1faa4cccc3e",
+    "id-imf-approval-1997": "2b10670c56c1ecd61d4faff801c805393afd614ae3d78366d74a66cd4f574438",
+    "id-bank-guarantee-notice-1998": "2f54dc1d5c22090a14ac4d848214f086bad93f2b4320d00fb786960266a6f7f8",
+    "my-controls-1998": "f42e69599c726213a46c3e097734e8c9ebb75865580ee0ee38de44def3e6ad05",
+    "my-ringgit-peg-1998": "fc6388d2d4ede4aa3491c81634831a2001809b5fa38fcd90ad146eb553f90aa7",
+    "ph-peso-float-1997": "9bb2834d2175264e7005857198be1f91275414a17e365e6eb2940c94ff2344df",
+    "ph-eff-augmentation-1997": "8d9e2fc4f2695e7e9af6e9c8a20e65ba4b60f13eeb4343229b4d230047377a36",
+    "th-imf-approval-1997": "1b3e769bc7e5cda31766d7a27bd5178a5cb388642f371b25e2120c0c83823068",
+    "lb-eurobond-withhold-2020": "5e3fcad511cafc9288a206609a98042f20a1ddb156fb58e8a85e6bd0b9fdc800",
+    "lb-eurobond-discontinue-2020": "cc436ea080329556b215065487f1ec4769d959c9c617b461fa89cdcff5437eda",
+    "lb-beirut-explosion-2020": "f43580b14f4d26f9b12b0438182ea5c719104d3c73f2015de35e32c05900386e",
+    "lb-imf-staff-agreement-2022": "b3ec6a526ef03afdb814cf64d199aee2470a9a92c8bead5e5eebf4583a43ad34",
+    "ar-corralito-decree-2001": "2c31f30f0b11a9ee82b1d3ad9afba39b82bd88f15305365ad2bdf9e5c5eb9006",
+    "ar-imf-review-not-completed-2001": "aa6b436030f51f1dd9a5015a92f2e0bda4751ac7c7aae6db5199642a0692a2e5",
+    "ar-partial-default-announcement-2001": "37d12a6767f2233cd9093449bebe3192ed1f3361e75ee65c7677416c3cd6397c",
+    "ar-convertibility-law-end-2002": "fb02dfc639378a6b8e5ed62a07e2a80bba9d9ae60fc9c05c73c61154ab6a30b0",
+    "ar-unified-fx-market-2002": "89dbcb2c014b1aa2203f9ca461b2ee50cab53a0f0b556dd7913785c8ab6d22cb",
+    "tr-fx-demand-2001": "0e572da34f10f7db8444a5b37287b4ee396f89394b4e4ec5f6fd126f6d19fc83",
+    "tr-fx-sale-2001": "243857a7ff045d2033ff49c6d11c248dc682b09229ee013f4c8e07b3e1545cea",
+    "tr-lira-float-2001": "a5369f92019bf67d20eccc357c1897f60ff02bc7b734e206a30d0efbd4a6684a",
+    "tr-imf-augmentation-2001": "cb9bb92d2925b90f3f885d3d21b3daf1b9781dc6c74fdd70ad39d95234dcbcfe",
+    "lk-fx-flexibility-2022": "7e26bc90b4218852f5a7473ba7792a9195e09b9afef0185ccff74420ebd50809",
+    "lk-external-debt-standstill-2022": "6102fe710c06f1507689395c42d703b73444ad67bd8b061c5d59e32a5af00243",
+    "lk-isb-default-2022": "9f140d602e4727afff57a6d45d598c7d9244f97d43ff1f7d21995c0f289bde1d",
+    "lk-imf-staff-agreement-2022": "eeaf8726d6cae2f6a0401ee70cebb14e08d5841fc38427bcdd543b8bd42c7c02",
+    "lk-imf-board-approval-2023": "8a78703bfca7354b3baed42032f491c7da3445ea63e53aed575dbea5933b3c57",
+    "is-glitnir-equity-plan-2008": "83ecbd1b5ed8abf53fc35e07f260af288fa7fab372d077cc4829fee6cbdb90fd",
+    "is-landsbanki-control-2008": "a9e5bdeac54a703bc5ceb0e084d368047a60e8db72c4129c7b01f3585ae4eb78",
+    "is-glitnir-control-2008": "5afc2349a7bbd0b81e1450d6f196ed658c0d997f8ef364d873cf0f1889e5b4b7",
+    "is-kaupthing-control-2008": "c892a56d0a6b270c51e45bb4151618f8f0b75c2f6a27e39b827e522420bda9ea",
+    "is-imf-staff-agreement-2008": "97dc48612e18e9c9af7981879887bd7555d947df09faf31d2afb88349a2728a7",
+    "is-imf-board-approval-2008": "aa55a4a7e270697052fd8a8b6c8303d6620d6fbd671932f1ff1569879fb58074",
+    "is-capital-controls-announcement-2008": "7139a17021226c2d36801e7547df70376d2e1ca63522f5ceb83bd0c34a39921e"
+  },
+  "manifestSources": {
+    "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9712": {
+      "id": "ae837cfe549ec1b844c4",
+      "url": "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9712",
+      "available": false,
+      "retrievedAt": "2026-11-25T18:28:32.951Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "th-baht-1997"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9830": {
+      "id": "9b5cbffd9219f82aeeae",
+      "url": "https://www.imf.org/en/news/articles/2015/09/29/18/03/nb9830",
+      "available": false,
+      "retrievedAt": "2026-11-25T18:28:33.825Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "ru-debt-1998"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.federalreserve.gov/boarddocs/hh/1999/february/ReportSection2.htm": {
+      "id": "abf9656cb161403855f1",
+      "url": "https://www.federalreserve.gov/boarddocs/hh/1999/february/ReportSection2.htm",
+      "finalUrl": "https://www.federalreserve.gov/boarddocs/hh/1999/february/ReportSection2.htm",
+      "file": "abf9656cb161403855f1.html",
+      "available": true,
+      "sha256": "07916e283c8307af8d7588e1ca3e1dd4c01d6f62383f088258c037025558455f",
+      "bytes": 117445,
+      "retrievedAt": "2026-11-25T18:28:34.666Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ru-debt-1998"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "check": "On August 17, Russia announced"
+    },
+    "https://www.federalreserve.gov/boarddocs/testimony/1998/19981001.htm": {
+      "id": "571a17c3d2b2dcb82935",
+      "url": "https://www.federalreserve.gov/boarddocs/testimony/1998/19981001.htm",
+      "finalUrl": "https://www.federalreserve.gov/boarddocs/testimony/1998/19981001.htm",
+      "file": "571a17c3d2b2dcb82935.html",
+      "available": true,
+      "sha256": "2069832575b83dd619106064b154e689ca3f8820275cf2bf7c7c238fc7c7053e",
+      "bytes": 28156,
+      "retrievedAt": "2026-11-25T18:28:35.398Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ltcm-recapitalisation-1998"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "On September 23"
+    },
+    "https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/": {
+      "id": "6a872bbb987290613e50",
+      "url": "https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/",
+      "finalUrl": "https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/",
+      "file": "6a872bbb987290613e50.html",
+      "available": true,
+      "sha256": "922c4960c5181418d986e2db850d6e7793d958e5a6dbfe9533ab6e4d45783d87",
+      "bytes": 5855,
+      "retrievedAt": "2026-11-25T18:28:35.961Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "us-fed-cut-2001"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "lower its target for the federal funds rate"
+    },
+    "https://www.federalreservehistory.org/essays/september-11": {
+      "id": "7c39b7316fb6390bfe73",
+      "url": "https://www.federalreservehistory.org/essays/september-11",
+      "finalUrl": "https://www.federalreservehistory.org/essays/september-11",
+      "file": "7c39b7316fb6390bfe73.html",
+      "available": true,
+      "sha256": "6bc64df5a83349227429a0d82d120752a51d0c5d00f9ddcb36d1ed76d8086d10",
+      "bytes": 49761,
+      "retrievedAt": "2026-11-25T18:28:36.522Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "us-september-11-2001"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "September 11, 2001"
+    },
+    "https://www.fhfa.gov/document/notice-regarding-determination-and-appointment-of-conservator-0": {
+      "id": "33b6f2275fe1b1df202f",
+      "url": "https://www.fhfa.gov/document/notice-regarding-determination-and-appointment-of-conservator-0",
+      "finalUrl": "https://www.fhfa.gov/document/notice-regarding-determination-and-appointment-of-conservator-0",
+      "file": "33b6f2275fe1b1df202f.pdf",
+      "available": true,
+      "sha256": "330f206dcf770e24128089c6d61baf3e149db5fc3c1287527dd26846a462be32",
+      "bytes": 32771,
+      "retrievedAt": "2026-11-25T18:28:37.892Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "us-fannie-appointed-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.fhfa.gov/news/fact-sheet/conservatorship-of-fannie-mae-and-freddie-mac": {
+      "id": "ae4f10f5e2798837f864",
+      "url": "https://www.fhfa.gov/news/fact-sheet/conservatorship-of-fannie-mae-and-freddie-mac",
+      "finalUrl": "https://www.fhfa.gov/news/fact-sheet/conservatorship-of-fannie-mae-and-freddie-mac",
+      "file": "ae4f10f5e2798837f864.html",
+      "available": true,
+      "sha256": "b39f8df3ef5fb9861172c4ef5114d71fbf0d369605210c369b35d8e6d0967942",
+      "bytes": 86310,
+      "retrievedAt": "2026-11-25T18:28:39.016Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "us-gse-announced-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "Conservatorship of Fannie Mae and Freddie Mac"
+    },
+    "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf": {
+      "id": "03cfc6190a21b8cff732",
+      "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf",
+      "finalUrl": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf",
+      "file": "03cfc6190a21b8cff732.pdf",
+      "available": true,
+      "sha256": "d401c9da72dabef7a56fcbc428052b5eeabf3a8ea9d7fcdf4eca7ad034dae2db",
+      "bytes": 273058,
+      "retrievedAt": "2026-11-25T18:28:39.454Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "us-wamu-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://czj.sh.gov.cn/zys_8908/zcfg_8983/zcfb_8985/gkgl_8991/gjzw/20030325/0017-155608.html": {
+      "id": "a259802f8b699ea6abd5",
+      "url": "https://czj.sh.gov.cn/zys_8908/zcfg_8983/zcfb_8985/gkgl_8991/gjzw/20030325/0017-155608.html",
+      "finalUrl": "https://czj.sh.gov.cn/zys_8908/zcfg_8983/zcfb_8985/gkgl_8991/gjzw/20030325/0017-155608.html",
+      "file": "a259802f8b699ea6abd5.html",
+      "available": true,
+      "sha256": "9ba14f23ba91488136c1f837f58a77aa8fed2eb87b5f73b7d864cb34b170a52d",
+      "bytes": 15309,
+      "retrievedAt": "2026-11-25T18:28:42.210Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "cn-bank-capital-notice-1998",
+        "cn-bank-capital-issue-1998"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "特别国债"
+    },
+    "https://www.shanghai.gov.cn/nw12344/20220327/632dcce0c3804f33a39b0236a792dea8.html": {
+      "id": "d1963d11b4a449033296",
+      "url": "https://www.shanghai.gov.cn/nw12344/20220327/632dcce0c3804f33a39b0236a792dea8.html",
+      "finalUrl": "https://www.shanghai.gov.cn/nw12344/20220327/632dcce0c3804f33a39b0236a792dea8.html",
+      "file": "d1963d11b4a449033296.html",
+      "available": true,
+      "sha256": "3ac4c2bb155d3a9483ac1ce29f10b14fcd985e41ef2b0acf4954b430bf909b1f",
+      "bytes": 11630,
+      "retrievedAt": "2026-11-25T18:28:43.040Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "cn-shanghai-notice-2022",
+        "cn-shanghai-start-2022"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "3月28日5时起"
+    },
+    "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202207/t20220715_1886444.html": {
+      "id": "da1710ebc7c4ec722bd2",
+      "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202207/t20220715_1886444.html",
+      "finalUrl": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202207/t20220715_1886444.html",
+      "file": "da1710ebc7c4ec722bd2.html",
+      "available": true,
+      "sha256": "e16c47e156de87615c83073b2da97580b9c117775e45627b686165f78cb057f2",
+      "bytes": 882381,
+      "retrievedAt": "2026-11-25T18:28:43.676Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "cn-gdp-release-2022q2"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "2.6"
+    },
+    "https://app.www.gov.cn/govdata/gov/202409/27/519932/article.html": {
+      "id": "1cd7f4c1eace9775abbd",
+      "url": "https://app.www.gov.cn/govdata/gov/202409/27/519932/article.html",
+      "finalUrl": "https://app.www.gov.cn/govdata/gov/202409/27/519932/article.html",
+      "file": "1cd7f4c1eace9775abbd.html",
+      "available": true,
+      "sha256": "0cdf688c3c1f9c1bbf52aa40e85382868454f2101af2db945e0af09644479ea8",
+      "bytes": 7089,
+      "retrievedAt": "2026-11-25T18:28:44.378Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "cn-policy-rate-effective-2024"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "1.50%"
+    },
+    "https://www.consilium.europa.eu/en/press/press-releases/2022/02/24/european-council-conclusions-24-february-2022/": {
+      "id": "ad10be3ff744df8b9155",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/02/24/european-council-conclusions-24-february-2022/",
+      "available": false,
+      "retrievedAt": "2026-11-25T18:28:44.769Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "ea-ukraine-war-2022"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2022/html/ecb.is220310~1bc8c1b1ca.en.html": {
+      "id": "c91b255702e727449f2e",
+      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2022/html/ecb.is220310~1bc8c1b1ca.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2022/html/ecb.is220310~1bc8c1b1ca.en.html",
+      "file": "c91b255702e727449f2e.html",
+      "available": true,
+      "sha256": "afb5497d5c51ed02ece18af41a8c529173aee34b601d809e1ebdcad28f736441",
+      "bytes": 141557,
+      "retrievedAt": "2026-11-25T18:28:45.694Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ea-ukraine-war-2022"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "check": "disruption of international commerce"
+    },
+    "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2023/pre_20230319_1/publications0_en/pre_20230319.en.pdf": {
+      "id": "152ad1307f83dd87b8c3",
+      "url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2023/pre_20230319_1/publications0_en/pre_20230319.en.pdf",
+      "finalUrl": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2023/pre_20230319_1/publications0_en/pre_20230319.en.pdf",
+      "file": "152ad1307f83dd87b8c3.pdf",
+      "available": true,
+      "sha256": "9cc0ad3d58c2c575f03b6d71d8a85ad8e74801870db571b8515601eb69f93683",
+      "bytes": 155152,
+      "retrievedAt": "2026-11-25T18:28:46.945Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "ch-credit-suisse-2023"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.snb.ch/public/asset/en/www-snb-ch/publications/financial-stability-report/2009/stabrep_2009/publications0_en/stabrep_2009.en.pdf": {
+      "id": "82666487f79e13b71267",
+      "url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/financial-stability-report/2009/stabrep_2009/publications0_en/stabrep_2009.en.pdf",
+      "finalUrl": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/financial-stability-report/2009/stabrep_2009/publications0_en/stabrep_2009.en.pdf",
+      "file": "82666487f79e13b71267.pdf",
+      "available": true,
+      "sha256": "9f6154d675c62f1ef371e6e687e6bd9abcd09d0eb88c64c73c8933866065864f",
+      "bytes": 425979,
+      "retrievedAt": "2026-11-25T23:07:26.016Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "fr-bnp-funds-2007"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.ecb.europa.eu/press/key/date/2007/html/sp071115.en.html": {
+      "id": "ce0694af5829ba3f2bad",
+      "url": "https://www.ecb.europa.eu/press/key/date/2007/html/sp071115.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/key/date/2007/html/sp071115.en.html",
+      "file": "ce0694af5829ba3f2bad.html",
+      "available": true,
+      "sha256": "99207eaa9050955610b5d1529ccf3fb7590c1624612d1bc36514d9d4d5385cbd",
+      "bytes": 140903,
+      "retrievedAt": "2026-11-25T23:07:28.876Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ea-liquidity-2007"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "EUR 94.8 billion"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20070918a.htm": {
+      "id": "c758664c6f77caeec5f3",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20070918a.htm",
+      "finalUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20070918a.htm",
+      "file": "c758664c6f77caeec5f3.html",
+      "available": true,
+      "sha256": "b778f3e5282abbda65b52634de9e90a6786887281b1ec23750ff2735f79c0632",
+      "bytes": 83366,
+      "retrievedAt": "2026-11-25T23:07:29.966Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "us-fed-cut-2007"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "4-3/4 percent"
+    },
+    "https://www.sec.gov/files/rules/final/2010/ic-29132.pdf": {
+      "id": "def2f557308c55d4cf0e",
+      "url": "https://www.sec.gov/files/rules/final/2010/ic-29132.pdf",
+      "finalUrl": "https://www.sec.gov/files/rules/final/2010/ic-29132.pdf",
+      "file": "def2f557308c55d4cf0e.pdf",
+      "available": true,
+      "sha256": "bcc9e4f6442cdaf21de20674c523c7596553c3b3c7fb0faac376c3719efe3ea3",
+      "bytes": 1980469,
+      "retrievedAt": "2026-11-25T23:07:30.654Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "us-reserve-primary-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://inquiries.oireachtas.ie/banking/volume-1-report/chapter-7/": {
+      "id": "dded2c754ff283fad9bd",
+      "url": "https://inquiries.oireachtas.ie/banking/volume-1-report/chapter-7/",
+      "finalUrl": "https://inquiries.oireachtas.ie/banking/volume-1-report/chapter-7/",
+      "file": "dded2c754ff283fad9bd.html",
+      "available": true,
+      "sha256": "c55bf154188b1deeee95b685bae2269594e576b240f45a92ef4597a13ed4c70d",
+      "bytes": 252583,
+      "retrievedAt": "2026-11-25T23:07:32.321Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ie-guarantee-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "30 September: Government announce Bank Guarantee"
+    },
+    "https://www.ecb.europa.eu/press/pr/date/2010/html/pr100510.en.html": {
+      "id": "484cb90f7499dea0f6b2",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2010/html/pr100510.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/pr/date/2010/html/pr100510.en.html",
+      "file": "484cb90f7499dea0f6b2.html",
+      "available": true,
+      "sha256": "0e3614ffbafb735b33f8fe3d62669db52c08af79b0942b399921aa19e96acbc4",
+      "bytes": 102259,
+      "retrievedAt": "2026-11-25T23:07:34.706Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ea-smp-2010"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "Securities Markets Programme"
+    },
+    "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111208_1.en.html": {
+      "id": "11a5d34deb24ff6fd59e",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111208_1.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111208_1.en.html",
+      "file": "11a5d34deb24ff6fd59e.html",
+      "available": true,
+      "sha256": "4c819ff36c7116a2b112b0632b491540d08201400bb1275dd56e19cc8836c9ad",
+      "bytes": 106764,
+      "retrievedAt": "2026-11-25T23:07:35.786Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ea-ltro-notice-2011",
+        "ea-ltro-allotment-2011"
+      ],
+      "roles": [
+        "fact",
+        "mechanism"
+      ],
+      "check": "21 December 2011"
+    },
+    "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/ecofin/130778.pdf": {
+      "id": "8009304176c0412a759e",
+      "url": "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/ecofin/130778.pdf",
+      "available": false,
+      "retrievedAt": "2026-11-25T23:07:36.301Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "es-bank-backstop-2012"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150628.en.html": {
+      "id": "0a55fc12f3485da0a9aa",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150628.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150628.en.html",
+      "file": "0a55fc12f3485da0a9aa.html",
+      "available": true,
+      "sha256": "96f309afd8e49db7c30cddbc02c639d9dc9551a5e7e4645a2a0e681ea28481cc",
+      "bytes": 102761,
+      "retrievedAt": "2026-11-25T23:07:37.172Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "gr-ela-ceiling-2015"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "maintain the ceiling"
+    },
+    "https://www.ccb.com/cn/investor/notice/20190524_1558707861/20190524222323065027.pdf": {
+      "id": "7d39fd2d4a812e2e1063",
+      "url": "https://www.ccb.com/cn/investor/notice/20190524_1558707861/20190524222323065027.pdf",
+      "finalUrl": "https://www.ccb.com/cn/investor/notice/20190524_1558707861/20190524222323065027.pdf",
+      "file": "7d39fd2d4a812e2e1063.pdf",
+      "available": true,
+      "sha256": "b70092f75ebcb29178c142fa0ab58910fc1389311e615abe75c8ad5e2c80d8b2",
+      "bytes": 79110,
+      "retrievedAt": "2026-11-25T23:07:37.624Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "cn-baoshang-takeover-2019"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.rba.gov.au/publications/smp/2019/aug/box-a-small-banks-in-china.html": {
+      "id": "a339bc3b4df5b047298d",
+      "url": "https://www.rba.gov.au/publications/smp/2019/aug/box-a-small-banks-in-china.html",
+      "finalUrl": "https://www.rba.gov.au/publications/smp/2019/aug/box-a-small-banks-in-china.html",
+      "file": "a339bc3b4df5b047298d.html",
+      "available": true,
+      "sha256": "2c3e0ab25f2e213a9f3ac8b3ffea9a9ddad06f78a8220444113883c7a2d77d32",
+      "bytes": 47330,
+      "retrievedAt": "2026-11-25T23:07:38.076Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "cn-baoshang-takeover-2019"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "check": "The Baoshang takeover prompted investors"
+    },
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120302119.pdf": {
+      "id": "a64b1a21c61b02045b9b",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120302119.pdf",
+      "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120302119.pdf",
+      "file": "a64b1a21c61b02045b9b.pdf",
+      "available": true,
+      "sha256": "8637120c213ff9b717c4085ee14c790f3b6546b2c11bd84b8c39b268562b7d3e",
+      "bytes": 56552,
+      "retrievedAt": "2026-11-25T23:07:39.173Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "cn-evergrande-disclosure-2021"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.ecb.europa.eu/pub/pdf/annrep/ar2011en.pdf": {
+      "id": "4bc2f0e7da1a3941d3cd",
+      "url": "https://www.ecb.europa.eu/pub/pdf/annrep/ar2011en.pdf",
+      "finalUrl": "https://www.ecb.europa.eu/pub/pdf/annrep/ar2011en.pdf",
+      "file": "4bc2f0e7da1a3941d3cd.pdf",
+      "available": true,
+      "sha256": "919147bf6fee196d906691940c23f091cb491d8b6eea632abd99a2cb9daaa26a",
+      "bytes": 9244228,
+      "retrievedAt": "2026-11-25T23:09:45.665Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "ea-ltro-allotment-2011"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.imf.org/external/np/ieo/2003/cac/pdf/Ind.pdf": {
+      "id": "1f7b1c366548c99b91ec",
+      "url": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Ind.pdf",
+      "finalUrl": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Ind.pdf",
+      "file": "1f7b1c366548c99b91ec.pdf",
+      "available": true,
+      "sha256": "fa8fc80379f936728175107698bbcc12bddd1a915f55a58762a59c8abe6129fd",
+      "bytes": 215659,
+      "retrievedAt": "2026-11-26T00:30:00.171Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "id-rupiah-float-1997",
+        "id-bank-closures-1997",
+        "id-imf-approval-1997",
+        "id-bank-guarantee-notice-1998"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.imf.org/external/np/ieo/2003/cac/pdf/Kor.pdf": {
+      "id": "6bfe98b4cf5aa8a90948",
+      "url": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Kor.pdf",
+      "finalUrl": "https://www.imf.org/external/np/ieo/2003/cac/pdf/Kor.pdf",
+      "file": "6bfe98b4cf5aa8a90948.pdf",
+      "available": true,
+      "sha256": "ac5cac9afafd01e54c484243f049ec968e88a9adc9b538e98021f3db4cb8836a",
+      "bytes": 226568,
+      "retrievedAt": "2026-11-26T00:30:00.146Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "kr-seoul-bank-funding-1997",
+        "kr-imf-request-1997",
+        "kr-imf-approval-1997",
+        "kr-won-float-1997",
+        "kr-short-debt-agreement-1998"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.bnm.gov.my/-/governor-tan-sri-ali-abul-hassan-s-speech-at-the-1998-annual-report-press-conference": {
+      "id": "87ce4b2c1048062908fc",
+      "url": "https://www.bnm.gov.my/-/governor-tan-sri-ali-abul-hassan-s-speech-at-the-1998-annual-report-press-conference",
+      "finalUrl": "https://www.bnm.gov.my/-/governor-tan-sri-ali-abul-hassan-s-speech-at-the-1998-annual-report-press-conference",
+      "file": "87ce4b2c1048062908fc.html",
+      "available": true,
+      "sha256": "1011ac0b985e99167740c2cf8796aa03aaa47d25a8faab4d347d59606ca71c7a",
+      "bytes": 243277,
+      "retrievedAt": "2026-11-26T00:30:01.248Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "my-controls-1998",
+        "my-ringgit-peg-1998"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "On 2 September"
+    },
+    "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9733": {
+      "id": "63d5fac49a95c867c2f1",
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9733",
+      "available": false,
+      "retrievedAt": "2026-11-26T00:39:27.433Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "ph-peso-float-1997",
+        "ph-eff-augmentation-1997"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.imf.org/external/np/sec/pr/1997/pr9737.htm": {
+      "id": "ad88ac3b2361e554ea1b",
+      "url": "https://www.imf.org/external/np/sec/pr/1997/pr9737.htm",
+      "available": false,
+      "retrievedAt": "2026-11-26T00:39:28.237Z",
+      "error": "Source HTTP 403",
+      "eventIds": [
+        "th-imf-approval-1997"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.finance.gov.lb/en-us/Finance/PublicDebt/Info%20for%20Creditors/Lebanon%20will%20discontinue%20payments%20on%20all%20its%20foreign%20currency%20denominated%20Eurobonds.pdf": {
+      "id": "acd05a9a0842f33da300",
+      "url": "https://www.finance.gov.lb/en-us/Finance/PublicDebt/Info%20for%20Creditors/Lebanon%20will%20discontinue%20payments%20on%20all%20its%20foreign%20currency%20denominated%20Eurobonds.pdf",
+      "eventIds": [
+        "lb-eurobond-withhold-2020",
+        "lb-eurobond-discontinue-2020"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "retrievedAt": "2026-11-26T01:44:16.540Z",
+      "available": false,
+      "error": "Official PDF text verified through web retrieval on 2026-11-26; direct HTTPS connection failed on this machine; no local original archived"
+    },
+    "https://www.worldbank.org/en/news/statement/2020/08/05/world-bank-group-statement-on-beirut-explosion": {
+      "id": "655354f919164ffebea2",
+      "url": "https://www.worldbank.org/en/news/statement/2020/08/05/world-bank-group-statement-on-beirut-explosion",
+      "eventIds": [
+        "lb-beirut-explosion-2020"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "retrievedAt": "2026-11-26T01:44:16.540Z",
+      "available": true,
+      "finalUrl": "https://www.worldbank.org/en/news/statement/2020/08/05/world-bank-group-statement-on-beirut-explosion",
+      "file": "655354f919164ffebea2.html",
+      "sha256": "83ba01025a9eb4ef8b4e148e4a8169a68ed23f3075c023bc42fe40d40f4aa2ff",
+      "bytes": 17570,
+      "contentType": "text/html",
+      "check": "yesterday afternoon",
+      "transport": "Public HTTPS download; downloaded bytes independently reviewed before import"
+    },
+    "https://www.imf.org/en/news/articles/2022/04/07/pr22108-imf-reaches-agreement-on-economic-policies-with-lebanon-for-a-four-year-fund-facility": {
+      "id": "c7859181517fd72a5aa1",
+      "url": "https://www.imf.org/en/news/articles/2022/04/07/pr22108-imf-reaches-agreement-on-economic-policies-with-lebanon-for-a-four-year-fund-facility",
+      "eventIds": [
+        "lb-imf-staff-agreement-2022"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "retrievedAt": "2026-11-26T01:44:16.541Z",
+      "available": true,
+      "finalUrl": "https://www.imf.org/en/news/articles/2022/04/07/pr22108-imf-reaches-agreement-on-economic-policies-with-lebanon-for-a-four-year-fund-facility",
+      "file": "c7859181517fd72a5aa1.html",
+      "sha256": "c7d90ea9c22f4e4c34f020a5d337621fa43e69794ab617936e63bcaafc2968dd",
+      "bytes": 14573,
+      "contentType": "text/html",
+      "check": "46-month",
+      "transport": "Public HTTPS download; downloaded bytes independently reviewed before import"
+    },
+    "https://www.imf.org/-/media/files/publications/cr/2023/english/1lbnea2023002.pdf": {
+      "id": "7180af2b3aaf3c8007f0",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1lbnea2023002.pdf",
+      "eventIds": [
+        "lb-eurobond-withhold-2020",
+        "lb-eurobond-discontinue-2020",
+        "lb-beirut-explosion-2020",
+        "lb-imf-staff-agreement-2022"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "retrievedAt": "2026-11-26T01:44:16.551Z",
+      "available": true,
+      "finalUrl": "https://www.imf.org/-/media/files/publications/cr/2023/english/1lbnea2023002.pdf",
+      "file": "7180af2b3aaf3c8007f0.pdf",
+      "sha256": "cd52f77a7bf237de3d5ad83491a51116425ddd20d47ed2e50cbd0f022a9a6383",
+      "bytes": 3051892,
+      "contentType": "application/pdf",
+      "check": "%PDF",
+      "transport": "Public HTTPS download; downloaded bytes independently reviewed before import"
+    },
+    "https://www.imf.org/external/np/ieo/2004/arg/eng/pdf/report.pdf": {
+      "id": "1774a27b459c33c9caca",
+      "url": "https://www.imf.org/external/np/ieo/2004/arg/eng/pdf/report.pdf",
+      "finalUrl": "https://www.imf.org/external/np/ieo/2004/arg/eng/pdf/report.pdf",
+      "file": "1774a27b459c33c9caca.pdf",
+      "available": true,
+      "sha256": "441341a2d96aeadf5c48a488fce04168bcf404b550f7bb374d3426111cb24089",
+      "bytes": 935457,
+      "retrievedAt": "2026-11-26T02:59:52.719Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "ar-corralito-decree-2001",
+        "ar-imf-review-not-completed-2001",
+        "ar-partial-default-announcement-2001",
+        "ar-unified-fx-market-2002"
+      ],
+      "roles": [
+        "mechanism",
+        "fact"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.tcmb.gov.tr/wps/wcm/connect/4e54e67b-88e4-4d2a-b23d-7530762577c2/2001AR.pdf?MOD=AJPERES": {
+      "id": "5d308bb927621121cf89",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/4e54e67b-88e4-4d2a-b23d-7530762577c2/2001AR.pdf?MOD=AJPERES",
+      "finalUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/4e54e67b-88e4-4d2a-b23d-7530762577c2/2001AR.pdf?MOD=AJPERES",
+      "file": "5d308bb927621121cf89.pdf",
+      "available": true,
+      "sha256": "f1781b3912bb8e242f596601e53fa319577b39ad4895b13285eebb552a01094f",
+      "bytes": 1624048,
+      "retrievedAt": "2026-11-26T03:00:10.291Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "tr-fx-demand-2001",
+        "tr-fx-sale-2001",
+        "tr-lira-float-2001"
+      ],
+      "roles": [
+        "fact",
+        "mechanism"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.imf.org/external/pubs/ft/scr/2001/cr0189.pdf": {
+      "id": "48d12286dee01afb7862",
+      "url": "https://www.imf.org/external/pubs/ft/scr/2001/cr0189.pdf",
+      "finalUrl": "https://www.imf.org/external/pubs/ft/scr/2001/cr0189.pdf",
+      "file": "48d12286dee01afb7862.pdf",
+      "available": true,
+      "sha256": "7d678b653f52cf71f21fefc5f8a1c42e0dd08cf444006bb551969acabd7474ff",
+      "bytes": 3902312,
+      "retrievedAt": "2026-11-26T03:03:45.703Z",
+      "contentType": "application/pdf",
+      "eventIds": [
+        "tr-imf-augmentation-2001"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "check": "%PDF"
+    },
+    "https://www.argentina.gob.ar/normativa/nacional/decreto-1570-2001-70355/texto": {
+      "id": "10b9bdd441c70b6a49d9",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1570-2001-70355/texto",
+      "finalUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto-1570-2001-70355/texto",
+      "file": "10b9bdd441c70b6a49d9.html",
+      "available": true,
+      "sha256": "0cbeac2114fb5bcfce4fdf4ecf560ef0e562e2db3030ac4fbc55735477a8225f",
+      "bytes": 50169,
+      "retrievedAt": "2026-11-26T03:03:06.689Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ar-corralito-decree-2001"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "1570/2001"
+    },
+    "https://www.argentina.gob.ar/normativa/nacional/ley-25561-71477/texto": {
+      "id": "ea2d3bdf116bbc727a07",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25561-71477/texto",
+      "finalUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-25561-71477/texto",
+      "file": "ea2d3bdf116bbc727a07.html",
+      "available": true,
+      "sha256": "8a5f6cf4907758ad2cf05b94d2544332c0db99aa09e13f204bfa66a0e0eeef6d",
+      "bytes": 57591,
+      "retrievedAt": "2026-11-26T03:03:08.672Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ar-convertibility-law-end-2002"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "check": "25.561"
+    },
+    "https://www.argentina.gob.ar/normativa/nacional/decreto-50-2002-71529/texto": {
+      "id": "a1c9be25f366e550112e",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-50-2002-71529/texto",
+      "finalUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto-50-2002-71529/texto",
+      "file": "a1c9be25f366e550112e.html",
+      "available": true,
+      "sha256": "609205f7cc8935e15a3d3fdc5c8a944b2fd2ff337d49e254c2eb5968a66c23bc",
+      "bytes": 37855,
+      "retrievedAt": "2026-11-26T03:03:10.397Z",
+      "contentType": "text/html",
+      "eventIds": [
+        "ar-convertibility-law-end-2002"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "check": "6 de enero de 2002"
+    },
+    "https://www.imf.org/external/np/ieo/2004/pr/eng/pr0402.htm": {
+      "id": "22992378a0d9f126cf45",
+      "url": "https://www.imf.org/external/np/ieo/2004/pr/eng/pr0402.htm",
+      "finalUrl": "https://www.imf.org/external/np/ieo/2004/pr/eng/pr0402.htm",
+      "file": "22992378a0d9f126cf45.html",
+      "available": true,
+      "sha256": "600ad0a3397ba3814e874eb5b548a5f02c01bad9d11b5f0076d602b20bd76e5e",
+      "bytes": 23277,
+      "retrievedAt": "2026-11-26T03:03:12.523Z",
+      "contentType": "text/html",
+      "eventIds": [],
+      "roles": [
+        "publication_metadata"
+      ],
+      "check": "July 29, 2004"
+    },
+    "https://www3.tcmb.gov.tr/yillikrapor/2016/en/m-0-2.php": {
+      "id": "737111fd515ab7f2adc2",
+      "url": "https://www3.tcmb.gov.tr/yillikrapor/2016/en/m-0-2.php",
+      "finalUrl": "https://www3.tcmb.gov.tr/yillikrapor/2016/en/m-0-2.php",
+      "file": "737111fd515ab7f2adc2.html",
+      "available": true,
+      "sha256": "55909caee657ac723043ccfe24bd1dd26f73fca8e873d3f713d01d0efcfa884e",
+      "bytes": 17805,
+      "retrievedAt": "2026-11-26T03:03:15.422Z",
+      "contentType": "text/html",
+      "eventIds": [],
+      "roles": [
+        "unit_definition"
+      ],
+      "check": "six zeros"
+    },
+    "https://www.imf.org/external/np/sec/pr/2001/pr0123.htm": {
+      "id": "6c7a31595209c36c0158",
+      "url": "https://www.imf.org/external/np/sec/pr/2001/pr0123.htm",
+      "available": false,
+      "retrievedAt": "2026-11-26T03:08:05.438Z",
+      "error": "Source HTTP 403; the same dated press release is preserved in the reviewed scanned report PDF page 109",
+      "eventIds": [
+        "tr-imf-augmentation-2001"
+      ],
+      "roles": [
+        "fact"
+      ]
+    },
+    "https://www.cbsl.gov.lk/en/cbsl-policy-package": {
+      "id": "05e0e2a77d72b23aa631",
+      "url": "https://www.cbsl.gov.lk/en/cbsl-policy-package",
+      "retrievedAt": "2026-11-26T04:06:35.662Z",
+      "eventIds": [
+        "lk-fx-flexibility-2022"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://www.imf.org/-/media/files/publications/cr/2023/english/1lkaea2023001.pdf": {
+      "id": "075e0acee1abfc7e2230",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1lkaea2023001.pdf",
+      "retrievedAt": "2026-11-26T04:05:35.936Z",
+      "eventIds": [
+        "lk-fx-flexibility-2022",
+        "lk-external-debt-standstill-2022",
+        "lk-isb-default-2022",
+        "lk-imf-staff-agreement-2022",
+        "lk-imf-board-approval-2023"
+      ],
+      "roles": [
+        "mechanism",
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://www.treasury.gov.lk/web/frequently-asked-questions/section/interim%20policy%20regarding%20the%20servicing%20of%20sri%20lanka%20external%20public%20debt": {
+      "id": "e50bfb91c87c86e6a39b",
+      "url": "https://www.treasury.gov.lk/web/frequently-asked-questions/section/interim%20policy%20regarding%20the%20servicing%20of%20sri%20lanka%20external%20public%20debt",
+      "retrievedAt": "2026-11-26T04:05:36.445Z",
+      "eventIds": [
+        "lk-external-debt-standstill-2022"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "finalUrl": "https://www.treasury.gov.lk/web/frequently-asked-questions/section/interim%20policy%20regarding%20the%20servicing%20of%20sri%20lanka%20external%20public%20debt",
+      "file": "e50bfb91c87c86e6a39b.html",
+      "available": true,
+      "sha256": "cf55272180c6300f1b2e46b3933a7ff4c8c21c6fe8a581bf52766b002e213ec8",
+      "bytes": 122548,
+      "contentType": "text/html; charset=utf-8",
+      "check": "April 12, 2022"
+    },
+    "https://www.imf.org/en/news/articles/2022/09/01/pr22295-imf-reaches-staff-level-agreement-on-an-extended-fund-facility-arrangement-with-sri-lanka": {
+      "id": "297916136852ddbbf45c",
+      "url": "https://www.imf.org/en/news/articles/2022/09/01/pr22295-imf-reaches-staff-level-agreement-on-an-extended-fund-facility-arrangement-with-sri-lanka",
+      "retrievedAt": "2026-11-26T04:06:35.065Z",
+      "eventIds": [
+        "lk-imf-staff-agreement-2022"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka": {
+      "id": "c65d5f3c68d8a3287e68",
+      "url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka",
+      "retrievedAt": "2026-11-26T04:05:35.982Z",
+      "eventIds": [
+        "lk-imf-board-approval-2023"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://cb.is/news-and-publications/article/2008-09-29-The-Government-of-Iceland-provides-Glitnir-with-new-equity": {
+      "id": "da857474cdd9c7317060",
+      "url": "https://cb.is/news-and-publications/article/2008-09-29-The-Government-of-Iceland-provides-Glitnir-with-new-equity",
+      "retrievedAt": "2026-11-26T04:22:09.845Z",
+      "eventIds": [
+        "is-glitnir-equity-plan-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "HTTP 200: application shell does not contain the reviewed article text"
+    },
+    "https://www.imf.org/external/pubs/ft/scr/2012/cr1291.pdf": {
+      "id": "83b9087fb8ef74c4a3ba",
+      "url": "https://www.imf.org/external/pubs/ft/scr/2012/cr1291.pdf",
+      "retrievedAt": "2026-11-26T04:22:12.300Z",
+      "eventIds": [
+        "is-glitnir-equity-plan-2008",
+        "is-landsbanki-control-2008",
+        "is-glitnir-control-2008",
+        "is-kaupthing-control-2008",
+        "is-imf-staff-agreement-2008",
+        "is-imf-board-approval-2008"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "finalUrl": "https://www.imf.org/external/pubs/ft/scr/2012/cr1291.pdf",
+      "file": "83b9087fb8ef74c4a3ba.pdf",
+      "available": true,
+      "sha256": "211272815e5404c8a52b17f949e847b450b11baf54070bf0418b79271b082eb5",
+      "bytes": 930603,
+      "contentType": "application/pdf",
+      "check": "%PDF"
+    },
+    "https://cb.is/media/frettir/frett_07.10_2008.pdf": {
+      "id": "8b1f2863bc0ba5be5d10",
+      "url": "https://cb.is/media/frettir/frett_07.10_2008.pdf",
+      "retrievedAt": "2026-11-26T04:24:17.086Z",
+      "eventIds": [
+        "is-landsbanki-control-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "finalUrl": "https://cb.is/media/frettir/frett_07.10_2008.pdf",
+      "file": "8b1f2863bc0ba5be5d10.pdf",
+      "available": true,
+      "sha256": "72f28cc6d79910ed8e3363605a99fa37df7940b04aa9997618e458faf4832fe9",
+      "bytes": 75003,
+      "contentType": "application/pdf",
+      "check": "%PDF"
+    },
+    "https://cb.is/news-and-publications/article/1402": {
+      "id": "f95f0689331435744dc2",
+      "url": "https://cb.is/news-and-publications/article/1402",
+      "retrievedAt": "2026-11-26T04:22:09.836Z",
+      "eventIds": [
+        "is-glitnir-control-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "HTTP 200: application shell does not contain the reviewed article text"
+    },
+    "https://cb.is/news-and-publications/article/1401": {
+      "id": "f4a9d01e2af3cc5474aa",
+      "url": "https://cb.is/news-and-publications/article/1401",
+      "retrievedAt": "2026-11-26T04:22:11.008Z",
+      "eventIds": [
+        "is-kaupthing-control-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "HTTP 200: application shell does not contain the reviewed article text"
+    },
+    "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr08256": {
+      "id": "3a0ba282bb40645dd57d",
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr08256",
+      "retrievedAt": "2026-11-26T04:22:10.122Z",
+      "eventIds": [
+        "is-imf-staff-agreement-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://www.imf.org/external/np/sec/pr/2008/pr08296.htm": {
+      "id": "df610aab91d04cac48f1",
+      "url": "https://www.imf.org/external/np/sec/pr/2008/pr08296.htm",
+      "retrievedAt": "2026-11-26T04:22:14.982Z",
+      "eventIds": [
+        "is-imf-board-approval-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "available": false,
+      "error": "Source HTTP 403"
+    },
+    "https://cb.is/library/?itemid=aebf5e8f-6b05-11e7-90f6-005056bc3d8f&type=pdf": {
+      "id": "ae60aac93b08c0499bd0",
+      "url": "https://cb.is/library/?itemid=aebf5e8f-6b05-11e7-90f6-005056bc3d8f&type=pdf",
+      "retrievedAt": "2026-11-26T04:24:16.360Z",
+      "eventIds": [
+        "is-capital-controls-announcement-2008"
+      ],
+      "roles": [
+        "fact"
+      ],
+      "finalUrl": "https://cb.is/library/?itemid=aebf5e8f-6b05-11e7-90f6-005056bc3d8f&type=pdf",
+      "file": "ae60aac93b08c0499bd0.pdf",
+      "available": true,
+      "sha256": "105fd2db9a73b49f248cb545c6e0eb1a2ce4ecaa7eef2ebe9928409b5bf49146",
+      "bytes": 25550,
+      "contentType": "application/pdf",
+      "check": "%PDF"
+    },
+    "https://cb.is/news-and-publications/article/2008-11-28-New-foreign-exchange-regulation-": {
+      "id": "dc9ebbe6b808444bc0a4",
+      "url": "https://cb.is/news-and-publications/article/2008-11-28-New-foreign-exchange-regulation-",
+      "retrievedAt": "2026-11-26T04:22:11.109Z",
+      "eventIds": [
+        "is-capital-controls-announcement-2008"
+      ],
+      "roles": [
+        "mechanism"
+      ],
+      "available": false,
+      "error": "HTTP 200: application shell does not contain the reviewed article text"
+    }
+  },
+  "archiveHashes": {
+    "abf9656cb161403855f1.html": "07916e283c8307af8d7588e1ca3e1dd4c01d6f62383f088258c037025558455f",
+    "571a17c3d2b2dcb82935.html": "2069832575b83dd619106064b154e689ca3f8820275cf2bf7c7c238fc7c7053e",
+    "6a872bbb987290613e50.html": "922c4960c5181418d986e2db850d6e7793d958e5a6dbfe9533ab6e4d45783d87",
+    "7c39b7316fb6390bfe73.html": "6bc64df5a83349227429a0d82d120752a51d0c5d00f9ddcb36d1ed76d8086d10",
+    "33b6f2275fe1b1df202f.pdf": "330f206dcf770e24128089c6d61baf3e149db5fc3c1287527dd26846a462be32",
+    "ae4f10f5e2798837f864.html": "b39f8df3ef5fb9861172c4ef5114d71fbf0d369605210c369b35d8e6d0967942",
+    "03cfc6190a21b8cff732.pdf": "d401c9da72dabef7a56fcbc428052b5eeabf3a8ea9d7fcdf4eca7ad034dae2db",
+    "a259802f8b699ea6abd5.html": "9ba14f23ba91488136c1f837f58a77aa8fed2eb87b5f73b7d864cb34b170a52d",
+    "d1963d11b4a449033296.html": "3ac4c2bb155d3a9483ac1ce29f10b14fcd985e41ef2b0acf4954b430bf909b1f",
+    "da1710ebc7c4ec722bd2.html": "e16c47e156de87615c83073b2da97580b9c117775e45627b686165f78cb057f2",
+    "1cd7f4c1eace9775abbd.html": "0cdf688c3c1f9c1bbf52aa40e85382868454f2101af2db945e0af09644479ea8",
+    "c91b255702e727449f2e.html": "afb5497d5c51ed02ece18af41a8c529173aee34b601d809e1ebdcad28f736441",
+    "152ad1307f83dd87b8c3.pdf": "9cc0ad3d58c2c575f03b6d71d8a85ad8e74801870db571b8515601eb69f93683",
+    "82666487f79e13b71267.pdf": "9f6154d675c62f1ef371e6e687e6bd9abcd09d0eb88c64c73c8933866065864f",
+    "ce0694af5829ba3f2bad.html": "99207eaa9050955610b5d1529ccf3fb7590c1624612d1bc36514d9d4d5385cbd",
+    "c758664c6f77caeec5f3.html": "b778f3e5282abbda65b52634de9e90a6786887281b1ec23750ff2735f79c0632",
+    "def2f557308c55d4cf0e.pdf": "bcc9e4f6442cdaf21de20674c523c7596553c3b3c7fb0faac376c3719efe3ea3",
+    "dded2c754ff283fad9bd.html": "c55bf154188b1deeee95b685bae2269594e576b240f45a92ef4597a13ed4c70d",
+    "484cb90f7499dea0f6b2.html": "0e3614ffbafb735b33f8fe3d62669db52c08af79b0942b399921aa19e96acbc4",
+    "11a5d34deb24ff6fd59e.html": "4c819ff36c7116a2b112b0632b491540d08201400bb1275dd56e19cc8836c9ad",
+    "0a55fc12f3485da0a9aa.html": "96f309afd8e49db7c30cddbc02c639d9dc9551a5e7e4645a2a0e681ea28481cc",
+    "7d39fd2d4a812e2e1063.pdf": "b70092f75ebcb29178c142fa0ab58910fc1389311e615abe75c8ad5e2c80d8b2",
+    "a339bc3b4df5b047298d.html": "2c3e0ab25f2e213a9f3ac8b3ffea9a9ddad06f78a8220444113883c7a2d77d32",
+    "a64b1a21c61b02045b9b.pdf": "8637120c213ff9b717c4085ee14c790f3b6546b2c11bd84b8c39b268562b7d3e",
+    "4bc2f0e7da1a3941d3cd.pdf": "919147bf6fee196d906691940c23f091cb491d8b6eea632abd99a2cb9daaa26a",
+    "1f7b1c366548c99b91ec.pdf": "fa8fc80379f936728175107698bbcc12bddd1a915f55a58762a59c8abe6129fd",
+    "6bfe98b4cf5aa8a90948.pdf": "ac5cac9afafd01e54c484243f049ec968e88a9adc9b538e98021f3db4cb8836a",
+    "87ce4b2c1048062908fc.html": "1011ac0b985e99167740c2cf8796aa03aaa47d25a8faab4d347d59606ca71c7a",
+    "655354f919164ffebea2.html": "83ba01025a9eb4ef8b4e148e4a8169a68ed23f3075c023bc42fe40d40f4aa2ff",
+    "c7859181517fd72a5aa1.html": "c7d90ea9c22f4e4c34f020a5d337621fa43e69794ab617936e63bcaafc2968dd",
+    "7180af2b3aaf3c8007f0.pdf": "cd52f77a7bf237de3d5ad83491a51116425ddd20d47ed2e50cbd0f022a9a6383",
+    "1774a27b459c33c9caca.pdf": "441341a2d96aeadf5c48a488fce04168bcf404b550f7bb374d3426111cb24089",
+    "5d308bb927621121cf89.pdf": "f1781b3912bb8e242f596601e53fa319577b39ad4895b13285eebb552a01094f",
+    "48d12286dee01afb7862.pdf": "7d678b653f52cf71f21fefc5f8a1c42e0dd08cf444006bb551969acabd7474ff",
+    "10b9bdd441c70b6a49d9.html": "0cbeac2114fb5bcfce4fdf4ecf560ef0e562e2db3030ac4fbc55735477a8225f",
+    "ea2d3bdf116bbc727a07.html": "8a5f6cf4907758ad2cf05b94d2544332c0db99aa09e13f204bfa66a0e0eeef6d",
+    "a1c9be25f366e550112e.html": "609205f7cc8935e15a3d3fdc5c8a944b2fd2ff337d49e254c2eb5968a66c23bc",
+    "22992378a0d9f126cf45.html": "600ad0a3397ba3814e874eb5b548a5f02c01bad9d11b5f0076d602b20bd76e5e",
+    "737111fd515ab7f2adc2.html": "55909caee657ac723043ccfe24bd1dd26f73fca8e873d3f713d01d0efcfa884e",
+    "e50bfb91c87c86e6a39b.html": "cf55272180c6300f1b2e46b3933a7ff4c8c21c6fe8a581bf52766b002e213ec8",
+    "83b9087fb8ef74c4a3ba.pdf": "211272815e5404c8a52b17f949e847b450b11baf54070bf0418b79271b082eb5",
+    "8b1f2863bc0ba5be5d10.pdf": "72f28cc6d79910ed8e3363605a99fa37df7940b04aa9997618e458faf4832fe9",
+    "ae60aac93b08c0499bd0.pdf": "105fd2db9a73b49f248cb545c6e0eb1a2ce4ecaa7eef2ebe9928409b5bf49146"
+  },
+  "directoryFileHashes": {
+    "crises": "0320862d71e5e0cf71a57f8981ee954534d99dd36f612f7e2fe450eabc39ca95",
+    "cycles": "299121acb2c9154a620ae537ee41bc8002894a4acf4d339afffef04ade403a2d",
+    "currency": "5e71c38171d17f14e80cd192b370f3eb051c1a76416a9c5c109341659f3c17d7",
+    "banking-months": "d5de0ab5618e04d93e7b8c887434895acd377adb2072774aeb5456431813c803"
+  }
+}

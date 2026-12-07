@@ -1,0 +1,15 @@
+{
+  "capturedAt": "2026-11-26T06:52:57.667Z",
+  "entries": [
+    {
+      "file": "definition.html",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/FS.AST.PRVT.GD.ZS",
+      "sha256": "d2ea130d79f1f4f2a8ddb95c5cf397f5c0504cf36c877cf1d8bc518c8fd66a64"
+    },
+    {
+      "file": "api-definition.json",
+      "url": "https://api.worldbank.org/v2/indicator/FS.AST.PRVT.GD.ZS?format=json",
+      "sha256": "5d3c92c214008fdce2095fd80bb6bb5636e254292e866a21fab92bccf5fcbd05"
+    }
+  ]
+}

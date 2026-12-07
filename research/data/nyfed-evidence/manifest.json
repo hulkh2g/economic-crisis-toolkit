@@ -1,0 +1,52 @@
+{
+  "capturedAt": "2026-11-26T05:44:16.906Z",
+  "sources": [
+    {
+      "kind": "csv",
+      "file": "yield.csv",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/yield/assets/data/yield.csv",
+      "sha256": "4dae8e76360454bc408920c12dcc508a598ddad0dd9a45ac11e124a102773107",
+      "bytes": 31516
+    },
+    {
+      "kind": "xls",
+      "file": "allmonth.xls",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/allmonth.xls",
+      "sha256": "2fe39a1698a8c58e49180fafaf4bd3fb4afaf8a1ac587408a7760d7a9ba6035f",
+      "bytes": 139264
+    },
+    {
+      "kind": "chart",
+      "file": "prob_rec.pdf",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/prob_rec.pdf",
+      "sha256": "269cd4130ce8d0b80ffe165133c0bdb6617994e3a72423aa857cd1415f322020",
+      "bytes": 38010
+    },
+    {
+      "kind": "page",
+      "file": "page.html",
+      "url": "https://www.newyorkfed.org/research/capital_markets/ycfaq",
+      "sha256": "397b0d82e391409535296bdfe44076ec4d82c437cbd5fdce22cb598a7c00bcee",
+      "bytes": 99176
+    },
+    {
+      "kind": "method",
+      "file": "ycfaq.pdf",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/ycfaq.pdf",
+      "sha256": "e9fb7ed546141c38b53e3fd0c4e0a59aa178869579de8da2903fd4472b9c55e7",
+      "bytes": 531232
+    }
+  ],
+  "reviewedReleaseDate": "2026-11-05",
+  "reviewedInfoPeriod": "2026-10",
+  "reviewedTargetPeriod": "2027-10",
+  "csvProbabilityPercent": 12.42,
+  "pdfProbabilityPercent": 12.4158,
+  "parameters": {
+    "alpha": -0.5333,
+    "beta": -0.633,
+    "estimatedFrom": "1959-01",
+    "estimatedThrough": "2009-12"
+  },
+  "note": "Archived source originals from this verification; not a continuously updated PDF/Excel archive. Live collection uses the official page CSV; the publication day is asserted only for this matching CSV snapshot."
+}

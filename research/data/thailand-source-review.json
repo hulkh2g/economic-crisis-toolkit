@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-11-26T12:32:38.132Z",
+  "passed": true,
+  "documents": [
+    {
+      "url": "https://www.bot.or.th/content/dam/bot/documents/th/research-and-publications/reports/financial-institutions/SupervisionReport2000.pdf",
+      "file": "ce5bdb2d4b19a7bcf1c9.pdf",
+      "sha256": "4dedf9bc701a0e8dd088951b1755de9fd11c1b3680802fc13497470d0e3b2a47",
+      "format": "pdf",
+      "pages": [
+        {
+          "page": 16,
+          "printedPage": 9,
+          "anchors": [
+            "June 27, 1997",
+            "August 5, 1997"
+          ],
+          "anchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "ba753b7c6f473e636c7456246d4103ae550e44f796d077ca7f4cd8d1c16056c2"
+        },
+        {
+          "page": 17,
+          "printedPage": 10,
+          "anchors": [
+            "December 8, 1997",
+            "56"
+          ],
+          "anchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "59fc5a46b7913a6b43b5db15cee22789cc0421fbebaefb81ba8669b6f6c741e2"
+        },
+        {
+          "page": 18,
+          "printedPage": 11,
+          "anchors": [
+            "August 5, 1997",
+            "local currency"
+          ],
+          "anchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "65fd3b544f9561b465fda2ac5b2acd57429b5d5d27f51405999b2fe382d67a22"
+        },
+        {
+          "page": 19,
+          "printedPage": 12,
+          "anchors": [
+            "August 14, 1998",
+            "restructuring"
+          ],
+          "anchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "8bfe28cae48d4190142819f84b3d6f4e8935865b0f654ce64c90b71b6470ffd0"
+        }
+      ],
+      "sourcePublicationDate": null,
+      "sourceTiming": "retrospective"
+    },
+    {
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/1997/11/lessons-from-thailand/",
+      "file": "2067cb4a95a372a98506.html",
+      "sha256": "9261ec353e07645bd66949f6867413124839793ea3d6d169beda8e4377e0a1c0",
+      "format": "html",
+      "sourcePublished": "1997-11-07",
+      "anchorsMatched": true,
+      "htmlAnchors": [
+        "Lessons from Thailand",
+        "November 7, 1997",
+        "forward market"
+      ]
+    }
+  ],
+  "rawBundleHash": "3d4be77553e8204e90a2db4483dfc40eab533d313c1ea1576c7ae8c004083ef0",
+  "scope": "Original source table and explicitly dated events, not complete causes or historical real-time prediction"
+}

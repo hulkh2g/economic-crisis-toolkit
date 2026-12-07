@@ -1,0 +1,21 @@
+{
+  "name": "economic-crisis-research",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "start": "node --use-system-ca src/server.mjs",
+    "refresh": "node --use-system-ca scripts/refresh.mjs"
+  },
+  "description": "经济危机研究工具：宏观指标、历史事件、危机目录与模型研究。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hulkh2g/economic-crisis-toolkit.git",
+    "directory": "research"
+  },
+  "homepage": "https://github.com/hulkh2g/economic-crisis-toolkit"
+}

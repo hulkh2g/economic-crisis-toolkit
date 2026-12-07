@@ -1,0 +1,207 @@
+{
+  "checkedAt": "2026-11-26T10:56:55.490Z",
+  "passed": true,
+  "documents": [
+    {
+      "url": "https://www.boj.or.jp/en/about/press/danwa/dan9711b.htm",
+      "file": "615eeba30819e1f5f984.html",
+      "sha256": "604e54440c35a4a8ff15177e3ffd7190e4fed56d32ab4d6783690343d627b458",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "September 12th"
+      ]
+    },
+    {
+      "url": "https://www.imes.boj.or.jp/research/papers/english/20-E-06.pdf",
+      "file": "8a173c5143549062c56f.pdf",
+      "sha256": "c1cb4d6e2d911ceb994852e94b0fb6df96b5769436ac71c162f43014fbf20064",
+      "format": "pdf",
+      "pages": [
+        {
+          "page": 70,
+          "printedPage": 64,
+          "anchors": [
+            "Sanyo",
+            "call market",
+            "Hokkaido"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "08537f8c38d773cffefa2aa0898541315cb71da5aa4edc60b12d38de8a41cd55"
+        },
+        {
+          "page": 72,
+          "printedPage": 66,
+          "anchors": [
+            "NCB",
+            "Hokkaido"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "d49937b0d7def7f6b1b801b60113909f267ad14411fb44a5770d1cc6f2fef3e1"
+        },
+        {
+          "page": 73,
+          "printedPage": 67,
+          "anchors": [
+            "November 17",
+            "liquidity"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "66f8cc0087f045867de964f34647308b4d826ee0b2fd2bbf4fceb9ce99795481"
+        },
+        {
+          "page": 74,
+          "printedPage": 68,
+          "anchors": [
+            "Tokuyo",
+            "November 26"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "1344d167eed035c021459d22190a898bb232bc8b3c5786580efd8fe99382f0e0"
+        },
+        {
+          "page": 75,
+          "printedPage": 69,
+          "anchors": [
+            "Japan premium",
+            "November 27"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "21ff3b5716fe61ec2d1e95166d4cd947f895145787056d1bf419ea20416e5cb5"
+        }
+      ],
+      "textAnchorsMatched": true,
+      "publicationPrecision": "2020年5月；确切首次公开日未核实"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/press/danwa/dan9711a.htm",
+      "file": "567a2cf785e7a271ad7c.html",
+      "sha256": "471cda3003542c8749db1b3c450c73f9311e2cbc46282accff6c5e0e9733c86a",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "November 3,1997"
+      ]
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/press/danwa/dan9711c.htm",
+      "file": "3b0914fdb4be6b3f9bd2.html",
+      "sha256": "14d7429d6af646980555a60bed1dab8ae50b9e34a6036c88b86010af625c6b34",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "November 24,1997"
+      ]
+    },
+    {
+      "url": "https://www2.boj.or.jp/archive/en/announcements/release_1998/giji97.htm",
+      "file": "cca085a4dc840fd82f08.html",
+      "sha256": "fa04aaf841845cf8944d4af7f97a8cd5c1b27288b70734ceb3ad5b9e0a4d0687",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "Tokuyo City Bank(Nov. 26, 1997)"
+      ]
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/press/danwa/dan9810a.htm",
+      "file": "0785368547fc505f2ff1.html",
+      "sha256": "63ba20a6b2b5f41318d7ec9113057c7bc512f89e5189e9028b70481f72d9bc83",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "October 23, 1998"
+      ]
+    },
+    {
+      "url": "https://www.fsa.go.jp/p_fsa/danwa/danwae/dane-001c.html",
+      "file": "a3ebda6b13746c062f93.html",
+      "sha256": "520ab308386cd2f216c7fce532f568d89664cb0d249a2ddea9ab91204bb5bb91",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "December 13, 1998"
+      ]
+    },
+    {
+      "url": "https://www.fsa.go.jp/en/regulated/npl/",
+      "file": "3b150e381daa146b555a.html",
+      "sha256": "ddcc6302ab61a8616f99689ddfa5b61c166fadc01fe66cd2e23e98eabed8fb7b",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "July 28, 2000"
+      ]
+    },
+    {
+      "url": "https://www.fsa.go.jp/p_fsa/news/newse/news-e-717.html",
+      "file": "69ef664703bcaf2cf81e.html",
+      "sha256": "790def45e5f40f1da161efe732555fb8ef45f76a03f46775d621320269fa1bb9",
+      "format": "html",
+      "pages": [],
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "new standards"
+      ]
+    },
+    {
+      "url": "https://www.fsa.go.jp/news/newse/e20040130-1/04.pdf",
+      "file": "c47cf81d8755bca0b561.pdf",
+      "sha256": "800760684bee9746fb179fe892e117312c9e3ae2ec1f18966568eeee63ddec6c",
+      "format": "pdf",
+      "pages": [
+        {
+          "page": 1,
+          "anchors": [
+            "100 million yen",
+            "Risk Management Loans"
+          ],
+          "textAnchorsMatched": true,
+          "visuallyReviewed": true,
+          "extractedTextHash": "00ce490074c39e47b208360790695696f78445fb45280d51eead2d6d2c9ac76b"
+        }
+      ],
+      "textAnchorsMatched": true
+    },
+    {
+      "url": "https://www.fsa.go.jp/news/newse/e20000728-1b.html",
+      "file": "japan-evidence/fsa-2000-original.html",
+      "sha256": "bdbbaf5813e7c05916992350579abb8a51d9492bbc8025daf9078f1b816c8f36",
+      "format": "html",
+      "textAnchorsMatched": true,
+      "htmlAnchors": [
+        "Billion Yen",
+        "FY1992",
+        "FY1999",
+        "3PDL",
+        "FY 1992 to FY 1994"
+      ],
+      "publicationVerifiedBy": "https://www.fsa.go.jp/en/regulated/npl/",
+      "published": "2000-07-28",
+      "storage": "原二进制另存银行数据档案；不是新增事件节点"
+    }
+  ],
+  "reviewReusedFromCurrentWork": true,
+  "eventsAreNotNetCausalEstimates": true,
+  "methodChangesAreNotShockEvents": true,
+  "sourcePublicationAndEventDateSeparated": true,
+  "failedDiscoveryRequests": [
+    {
+      "url": "https://www.fsa.go.jp/news/newse/e20000728.html",
+      "status": 404,
+      "usedAsEvidence": false
+    }
+  ]
+}

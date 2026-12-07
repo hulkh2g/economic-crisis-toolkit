@@ -1,0 +1,1790 @@
+{
+  "format": "safe-monthly-reserve-fixed-history-1",
+  "unit": "亿美元",
+  "sourceDirectory": "https://www.safe.gov.cn/safe/2018/0408/8730.html",
+  "note": "1999-12—2017-12固定公开工作簿导入。仅按来源表头和日期单元格的年月识别统计月；原日期单元格不是首次公布日。B列为亿美元；C列SDR不使用。2018年重叠月份另与年度HTML核对，不重复导入。",
+  "workbooks": [
+    {
+      "file": "safe-reserves-199912-201512.xlsx",
+      "url": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx",
+      "sha256": "236f669688f19e8f749201acb09a98d4af9a74b6658258cb0de37d33ce20e809"
+    },
+    {
+      "file": "safe-reserves-201601-201804.xlsx",
+      "url": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx",
+      "sha256": "60662cae3b88f7262f650863238cad1908386e3ee7f917305bb399c0b31b9b4d"
+    }
+  ],
+  "records": [
+    {
+      "date": "1999-12-01",
+      "value": 1546.75,
+      "sourceDateCell": "1999-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 6,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-01-01",
+      "value": 1561,
+      "sourceDateCell": "2000-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 7,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-02-01",
+      "value": 1565.59,
+      "sourceDateCell": "2000-02-29",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 8,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-03-01",
+      "value": 1568.2,
+      "sourceDateCell": "2000-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 9,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-04-01",
+      "value": 1568.46,
+      "sourceDateCell": "2000-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 10,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-05-01",
+      "value": 1580.19,
+      "sourceDateCell": "2000-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 11,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-06-01",
+      "value": 1585.68,
+      "sourceDateCell": "2000-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 12,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-07-01",
+      "value": 1585.96,
+      "sourceDateCell": "2000-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 13,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-08-01",
+      "value": 1592.17,
+      "sourceDateCell": "2000-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 14,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-09-01",
+      "value": 1600.92,
+      "sourceDateCell": "2000-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 15,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-10-01",
+      "value": 1613.44,
+      "sourceDateCell": "2000-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 16,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-11-01",
+      "value": 1639.11,
+      "sourceDateCell": "2000-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 17,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2000-12-01",
+      "value": 1655.74,
+      "sourceDateCell": "2000-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 18,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-01-01",
+      "value": 1686.23,
+      "sourceDateCell": "2001-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 19,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-02-01",
+      "value": 1747.73,
+      "sourceDateCell": "2001-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 20,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-03-01",
+      "value": 1758.47,
+      "sourceDateCell": "2001-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 21,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-04-01",
+      "value": 1771.78,
+      "sourceDateCell": "2001-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 22,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-05-01",
+      "value": 1790,
+      "sourceDateCell": "2001-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 23,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-06-01",
+      "value": 1808.38,
+      "sourceDateCell": "2001-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 24,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-07-01",
+      "value": 1844.92,
+      "sourceDateCell": "2001-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 25,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-08-01",
+      "value": 1900.53,
+      "sourceDateCell": "2001-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 26,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-09-01",
+      "value": 1957.64,
+      "sourceDateCell": "2001-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 27,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-10-01",
+      "value": 2030.29,
+      "sourceDateCell": "2001-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 28,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-11-01",
+      "value": 2083.15,
+      "sourceDateCell": "2001-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 29,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2001-12-01",
+      "value": 2121.65,
+      "sourceDateCell": "2001-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 30,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-01-01",
+      "value": 2174,
+      "sourceDateCell": "2002-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 31,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-02-01",
+      "value": 2235.31,
+      "sourceDateCell": "2002-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 32,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-03-01",
+      "value": 2276.05,
+      "sourceDateCell": "2002-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 33,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-04-01",
+      "value": 2338.24,
+      "sourceDateCell": "2002-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 34,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-05-01",
+      "value": 2384.73,
+      "sourceDateCell": "2002-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 35,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-06-01",
+      "value": 2427.63,
+      "sourceDateCell": "2002-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 36,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-07-01",
+      "value": 2465.34,
+      "sourceDateCell": "2002-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 37,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-08-01",
+      "value": 2530.9,
+      "sourceDateCell": "2002-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 38,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-09-01",
+      "value": 2586.3,
+      "sourceDateCell": "2002-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 39,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-10-01",
+      "value": 2655.39,
+      "sourceDateCell": "2002-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 40,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-11-01",
+      "value": 2746.25,
+      "sourceDateCell": "2002-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 41,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2002-12-01",
+      "value": 2864.07,
+      "sourceDateCell": "2002-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 42,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-01-01",
+      "value": 3044.6,
+      "sourceDateCell": "2003-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 43,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-02-01",
+      "value": 3082.5,
+      "sourceDateCell": "2003-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 44,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-03-01",
+      "value": 3160.1,
+      "sourceDateCell": "2003-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 45,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-04-01",
+      "value": 3262.91,
+      "sourceDateCell": "2003-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 46,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-05-01",
+      "value": 3400.61,
+      "sourceDateCell": "2003-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 47,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-06-01",
+      "value": 3464.76,
+      "sourceDateCell": "2003-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 48,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-07-01",
+      "value": 3564.86,
+      "sourceDateCell": "2003-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 49,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-08-01",
+      "value": 3647.34,
+      "sourceDateCell": "2003-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 50,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-09-01",
+      "value": 3838.63,
+      "sourceDateCell": "2003-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 51,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-10-01",
+      "value": 4009.92,
+      "sourceDateCell": "2003-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 52,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-11-01",
+      "value": 4203.61,
+      "sourceDateCell": "2003-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 53,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2003-12-01",
+      "value": 4032.51,
+      "sourceDateCell": "2003-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 54,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-01-01",
+      "value": 4157.2,
+      "sourceDateCell": "2004-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 55,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-02-01",
+      "value": 4266.39,
+      "sourceDateCell": "2004-02-29",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 56,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-03-01",
+      "value": 4398.22,
+      "sourceDateCell": "2004-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 57,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-04-01",
+      "value": 4490.17,
+      "sourceDateCell": "2004-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 58,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-05-01",
+      "value": 4585.6,
+      "sourceDateCell": "2004-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 59,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-06-01",
+      "value": 4706.39,
+      "sourceDateCell": "2004-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 60,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-07-01",
+      "value": 4829.82,
+      "sourceDateCell": "2004-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 61,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-08-01",
+      "value": 4961.69,
+      "sourceDateCell": "2004-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 62,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-09-01",
+      "value": 5145.38,
+      "sourceDateCell": "2004-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 63,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-10-01",
+      "value": 5424.43,
+      "sourceDateCell": "2004-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 64,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-11-01",
+      "value": 5738.82,
+      "sourceDateCell": "2004-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 65,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2004-12-01",
+      "value": 6099.32,
+      "sourceDateCell": "2004-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 66,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-01-01",
+      "value": 6236.46,
+      "sourceDateCell": "2005-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 67,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-02-01",
+      "value": 6426.1,
+      "sourceDateCell": "2005-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 68,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-03-01",
+      "value": 6591.44,
+      "sourceDateCell": "2005-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 69,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-04-01",
+      "value": 6707.74,
+      "sourceDateCell": "2005-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 70,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-05-01",
+      "value": 6910.12,
+      "sourceDateCell": "2005-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 71,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-06-01",
+      "value": 7109.73,
+      "sourceDateCell": "2005-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 72,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-07-01",
+      "value": 7327.33,
+      "sourceDateCell": "2005-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 73,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-08-01",
+      "value": 7532.09,
+      "sourceDateCell": "2005-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 74,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-09-01",
+      "value": 7690.0435,
+      "sourceDateCell": "2005-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 75,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-10-01",
+      "value": 7849.0163,
+      "sourceDateCell": "2005-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 76,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-11-01",
+      "value": 7942.2284,
+      "sourceDateCell": "2005-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 77,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2005-12-01",
+      "value": 8188.7172365999995,
+      "sourceDateCell": "2005-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 78,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-01-01",
+      "value": 8451.799896239998,
+      "sourceDateCell": "2006-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 79,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-02-01",
+      "value": 8536.7179,
+      "sourceDateCell": "2006-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 80,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-03-01",
+      "value": 8750.69523139,
+      "sourceDateCell": "2006-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 81,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-04-01",
+      "value": 8950.39711925,
+      "sourceDateCell": "2006-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 82,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-05-01",
+      "value": 9250.196409443999,
+      "sourceDateCell": "2006-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 83,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-06-01",
+      "value": 9411.147044564,
+      "sourceDateCell": "2006-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 84,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-07-01",
+      "value": 9545.499514244002,
+      "sourceDateCell": "2006-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 85,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-08-01",
+      "value": 9720.3904,
+      "sourceDateCell": "2006-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 86,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-09-01",
+      "value": 9879.2768975012,
+      "sourceDateCell": "2006-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 87,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-10-01",
+      "value": 10096.2640508811,
+      "sourceDateCell": "2006-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 88,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-11-01",
+      "value": 10387.510486505202,
+      "sourceDateCell": "2006-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 89,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2006-12-01",
+      "value": 10663.4425531,
+      "sourceDateCell": "2006-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 90,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-01-01",
+      "value": 11046.917763639598,
+      "sourceDateCell": "2007-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 91,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-02-01",
+      "value": 11573.7224191237,
+      "sourceDateCell": "2007-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 92,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-03-01",
+      "value": 12020.3103098487,
+      "sourceDateCell": "2007-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 93,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-04-01",
+      "value": 12465.655659306705,
+      "sourceDateCell": "2007-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 94,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-05-01",
+      "value": 12926.7098086051,
+      "sourceDateCell": "2007-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 95,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-06-01",
+      "value": 13326.2471324824,
+      "sourceDateCell": "2007-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 96,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-07-01",
+      "value": 13851.9980974712,
+      "sourceDateCell": "2007-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 97,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-08-01",
+      "value": 14086.4118555439,
+      "sourceDateCell": "2007-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 98,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-09-01",
+      "value": 14336.114027779202,
+      "sourceDateCell": "2007-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 99,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-10-01",
+      "value": 14548.9791588102,
+      "sourceDateCell": "2007-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 100,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-11-01",
+      "value": 14969.058296721401,
+      "sourceDateCell": "2007-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 101,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2007-12-01",
+      "value": 15282.4911297549,
+      "sourceDateCell": "2007-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 102,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-01-01",
+      "value": 15898.103981702401,
+      "sourceDateCell": "2008-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 103,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-02-01",
+      "value": 16471.3370749772,
+      "sourceDateCell": "2008-02-29",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 104,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-03-01",
+      "value": 16821.765941829803,
+      "sourceDateCell": "2008-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 105,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-04-01",
+      "value": 17566.551419632196,
+      "sourceDateCell": "2008-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 106,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-05-01",
+      "value": 17969.607352739,
+      "sourceDateCell": "2008-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 107,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-06-01",
+      "value": 18088.2804645026,
+      "sourceDateCell": "2008-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 108,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-07-01",
+      "value": 18451.6417994431,
+      "sourceDateCell": "2008-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 109,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-08-01",
+      "value": 18841.5279379912,
+      "sourceDateCell": "2008-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 110,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-09-01",
+      "value": 19055.845229054103,
+      "sourceDateCell": "2008-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 111,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-10-01",
+      "value": 18796.8755718382,
+      "sourceDateCell": "2008-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 112,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-11-01",
+      "value": 18847.173216749503,
+      "sourceDateCell": "2008-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 113,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2008-12-01",
+      "value": 19460.302390129902,
+      "sourceDateCell": "2008-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 114,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-01-01",
+      "value": 19134.559112503102,
+      "sourceDateCell": "2009-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 115,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-02-01",
+      "value": 19120.659971128105,
+      "sourceDateCell": "2009-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 116,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-03-01",
+      "value": 19537.41113519071,
+      "sourceDateCell": "2009-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 117,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-04-01",
+      "value": 20088.796504248803,
+      "sourceDateCell": "2009-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 118,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-05-01",
+      "value": 20894.908434847206,
+      "sourceDateCell": "2009-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 119,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-06-01",
+      "value": 21316.061348851807,
+      "sourceDateCell": "2009-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 120,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-07-01",
+      "value": 21746.179080867707,
+      "sourceDateCell": "2009-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 121,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-08-01",
+      "value": 22108.268817110402,
+      "sourceDateCell": "2009-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 122,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-09-01",
+      "value": 22725.95171560841,
+      "sourceDateCell": "2009-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 123,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-10-01",
+      "value": 23282.72,
+      "sourceDateCell": "2009-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 124,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-11-01",
+      "value": 23887.88,
+      "sourceDateCell": "2009-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 125,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2009-12-01",
+      "value": 23991.52,
+      "sourceDateCell": "2009-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 126,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-01-01",
+      "value": 24152.21,
+      "sourceDateCell": "2010-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 127,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-02-01",
+      "value": 24245.91,
+      "sourceDateCell": "2010-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 128,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-03-01",
+      "value": 24470.84,
+      "sourceDateCell": "2010-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 129,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-04-01",
+      "value": 24905.12,
+      "sourceDateCell": "2010-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 130,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-05-01",
+      "value": 24395.06,
+      "sourceDateCell": "2010-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 131,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-06-01",
+      "value": 24542.75,
+      "sourceDateCell": "2010-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 132,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-07-01",
+      "value": 25388.94,
+      "sourceDateCell": "2010-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 133,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-08-01",
+      "value": 25478.38,
+      "sourceDateCell": "2010-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 134,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-09-01",
+      "value": 26483.03,
+      "sourceDateCell": "2010-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 135,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-10-01",
+      "value": 27608.99,
+      "sourceDateCell": "2010-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 136,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-11-01",
+      "value": 27678.99,
+      "sourceDateCell": "2010-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 137,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2010-12-01",
+      "value": 28473.38,
+      "sourceDateCell": "2010-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 138,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-01-01",
+      "value": 29316.74,
+      "sourceDateCell": "2011-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 139,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-02-01",
+      "value": 29913.86,
+      "sourceDateCell": "2011-02-28",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 140,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-03-01",
+      "value": 30446.74,
+      "sourceDateCell": "2011-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 141,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-04-01",
+      "value": 31458.43,
+      "sourceDateCell": "2011-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 142,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-05-01",
+      "value": 31659.97,
+      "sourceDateCell": "2011-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 143,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-06-01",
+      "value": 31974.91,
+      "sourceDateCell": "2011-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 144,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-07-01",
+      "value": 32452.83,
+      "sourceDateCell": "2011-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 145,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-08-01",
+      "value": 32624.99,
+      "sourceDateCell": "2011-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 146,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-09-01",
+      "value": 32016.83,
+      "sourceDateCell": "2011-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 147,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-10-01",
+      "value": 32737.96,
+      "sourceDateCell": "2011-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 148,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-11-01",
+      "value": 32209.07,
+      "sourceDateCell": "2011-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 149,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2011-12-01",
+      "value": 31811.48,
+      "sourceDateCell": "2011-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 150,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-01-01",
+      "value": 32536.31,
+      "sourceDateCell": "2012-01-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 151,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-02-01",
+      "value": 33096.57,
+      "sourceDateCell": "2012-02-29",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 152,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-03-01",
+      "value": 33049.71,
+      "sourceDateCell": "2012-03-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 153,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-04-01",
+      "value": 32989.13,
+      "sourceDateCell": "2012-04-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 154,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-05-01",
+      "value": 32061.09,
+      "sourceDateCell": "2012-05-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 155,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-06-01",
+      "value": 32400.05,
+      "sourceDateCell": "2012-06-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 156,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-07-01",
+      "value": 32399.52,
+      "sourceDateCell": "2012-07-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 157,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-08-01",
+      "value": 32729.01,
+      "sourceDateCell": "2012-08-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 158,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-09-01",
+      "value": 32850.95,
+      "sourceDateCell": "2012-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 159,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-10-01",
+      "value": 32874.26,
+      "sourceDateCell": "2012-10-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 160,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-11-01",
+      "value": 32976.71,
+      "sourceDateCell": "2012-11-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 161,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2012-12-01",
+      "value": 33115.89,
+      "sourceDateCell": "2012-12-31",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 162,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-01-01",
+      "value": 34100.61,
+      "sourceDateCell": "2013-01-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 163,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-02-01",
+      "value": 33954.18,
+      "sourceDateCell": "2013-02-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 164,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-03-01",
+      "value": 34426.49,
+      "sourceDateCell": "2013-03-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 165,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-04-01",
+      "value": 35344.82,
+      "sourceDateCell": "2013-04-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 166,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-05-01",
+      "value": 35148.01,
+      "sourceDateCell": "2013-05-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 167,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-06-01",
+      "value": 34966.86,
+      "sourceDateCell": "2013-06-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 168,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-07-01",
+      "value": 35478.1,
+      "sourceDateCell": "2013-07-02",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 169,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-08-01",
+      "value": 35530.43,
+      "sourceDateCell": "2013-08-03",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 170,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-09-01",
+      "value": 36626.62,
+      "sourceDateCell": "2013-09-04",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 171,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-10-01",
+      "value": 37365.87,
+      "sourceDateCell": "2013-10-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 172,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-11-01",
+      "value": 37894.51,
+      "sourceDateCell": "2013-11-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 173,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2013-12-01",
+      "value": 38213.15,
+      "sourceDateCell": "2013-12-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 174,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-01-01",
+      "value": 38666.41,
+      "sourceDateCell": "2014-01-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 175,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-02-01",
+      "value": 39137.39,
+      "sourceDateCell": "2014-02-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 176,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-03-01",
+      "value": 39480.97,
+      "sourceDateCell": "2014-03-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 177,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-04-01",
+      "value": 39787.95,
+      "sourceDateCell": "2014-04-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 178,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-05-01",
+      "value": 39838.9,
+      "sourceDateCell": "2014-05-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 179,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-06-01",
+      "value": 39932.13,
+      "sourceDateCell": "2014-06-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 180,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-07-01",
+      "value": 39662.67,
+      "sourceDateCell": "2014-07-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 181,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-08-01",
+      "value": 39688.25,
+      "sourceDateCell": "2014-08-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 182,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-09-01",
+      "value": 38877,
+      "sourceDateCell": "2014-09-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 183,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-10-01",
+      "value": 38529.18,
+      "sourceDateCell": "2014-10-02",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 184,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-11-01",
+      "value": 38473.54,
+      "sourceDateCell": "2014-11-03",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 185,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2014-12-01",
+      "value": 38430.18,
+      "sourceDateCell": "2014-12-04",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 186,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-01-01",
+      "value": 38134.14,
+      "sourceDateCell": "2015-01-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 187,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-02-01",
+      "value": 38015.03,
+      "sourceDateCell": "2015-02-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 188,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-03-01",
+      "value": 37300.38,
+      "sourceDateCell": "2015-03-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 189,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-04-01",
+      "value": 37481.42,
+      "sourceDateCell": "2015-04-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 190,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-05-01",
+      "value": 37111.43,
+      "sourceDateCell": "2015-05-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 191,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-06-01",
+      "value": 36938.38,
+      "sourceDateCell": "2015-06-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 192,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-07-01",
+      "value": 36513.1,
+      "sourceDateCell": "2015-07-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 193,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-08-01",
+      "value": 35573.81,
+      "sourceDateCell": "2015-08-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 194,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-09-01",
+      "value": 35141.2,
+      "sourceDateCell": "2015-09-30",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 195,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-10-01",
+      "value": 35255.07,
+      "sourceDateCell": "2015-10-01",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 196,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-11-01",
+      "value": 34382.84,
+      "sourceDateCell": "2015-11-02",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 197,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2015-12-01",
+      "value": 33303.62,
+      "sourceDateCell": "2015-12-03",
+      "sourceFile": "safe-reserves-199912-201512.xlsx",
+      "sourceRow": 198,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180424/54c96306b1e34961884fa455055c0357.xlsx"
+    },
+    {
+      "date": "2016-01-01",
+      "value": 32308.93,
+      "sourceDateCell": "2016-01-04",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 6,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-02-01",
+      "value": 32023.21,
+      "sourceDateCell": "2016-02-04",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 7,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-03-01",
+      "value": 32125.79,
+      "sourceDateCell": "2016-03-05",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 8,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-04-01",
+      "value": 32196.68,
+      "sourceDateCell": "2016-04-06",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 9,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-05-01",
+      "value": 31917.36,
+      "sourceDateCell": "2016-05-01",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 10,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-06-01",
+      "value": 32051.62,
+      "sourceDateCell": "2016-06-02",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 11,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-07-01",
+      "value": 32010.57,
+      "sourceDateCell": "2016-07-02",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 12,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-08-01",
+      "value": 31851.67,
+      "sourceDateCell": "2016-08-03",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 13,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-09-01",
+      "value": 31663.82,
+      "sourceDateCell": "2016-09-04",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 14,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-10-01",
+      "value": 31206.55,
+      "sourceDateCell": "2016-10-05",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 15,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-11-01",
+      "value": 30515.98,
+      "sourceDateCell": "2016-11-06",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 16,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2016-12-01",
+      "value": 30105.17,
+      "sourceDateCell": "2016-12-07",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 17,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-01-01",
+      "value": 29982.04,
+      "sourceDateCell": "2017-01-04",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 18,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-02-01",
+      "value": 30051.24,
+      "sourceDateCell": "2017-02-05",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 19,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-03-01",
+      "value": 30090.88,
+      "sourceDateCell": "2017-03-09",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 20,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-04-01",
+      "value": 30295.33,
+      "sourceDateCell": "2017-04-10",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 21,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-05-01",
+      "value": 30535.67,
+      "sourceDateCell": "2017-05-11",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 22,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-06-01",
+      "value": 30567.89,
+      "sourceDateCell": "2017-06-12",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 23,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-07-01",
+      "value": 30807.2,
+      "sourceDateCell": "2017-07-13",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 24,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-08-01",
+      "value": 30915.27,
+      "sourceDateCell": "2017-08-14",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 25,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-09-01",
+      "value": 31085.1,
+      "sourceDateCell": "2017-09-15",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 26,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-10-01",
+      "value": 31092.13,
+      "sourceDateCell": "2017-10-16",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 27,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-11-01",
+      "value": 31192.77,
+      "sourceDateCell": "2017-11-16",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 28,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2017-12-01",
+      "value": 31399.49,
+      "sourceDateCell": "2017-12-16",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 29,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    }
+  ],
+  "overlap": [
+    {
+      "date": "2018-01-01",
+      "value": 31614.57,
+      "sourceDateCell": "2018-01-04",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 30,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2018-02-01",
+      "value": 31344.82,
+      "sourceDateCell": "2018-02-28",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 31,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2018-03-01",
+      "value": 31428.2,
+      "sourceDateCell": "2018-03-01",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 32,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    },
+    {
+      "date": "2018-04-01",
+      "value": 31248.52,
+      "sourceDateCell": "2018-04-01",
+      "sourceFile": "safe-reserves-201601-201804.xlsx",
+      "sourceRow": 33,
+      "sourceUrl": "https://www.safe.gov.cn/safe/file/file/20180507/8b7e518218964677a0fca87ba08ef80c.xlsx"
+    }
+  ]
+}
